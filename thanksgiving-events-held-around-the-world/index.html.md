@@ -1,12 +1,12 @@
 ---
-title: "9 Thanksgiving Events 🦃Held around the World ..."
+title: "9 Thanksgiving Events Held around the World ..."
 description: "Macy’s Thanksgiving Day Parade; Thanksgiving Day Bash with Mike Carlson; Plimouth Plantation; Disney Family Thanksgiving Feast; Liquid Laundry"
 url: "https://travel.allwomenstalk.com/thanksgiving-events-held-around-the-world/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 9 Thanksgiving Events 🦃Held around the World ...
+# 9 Thanksgiving Events Held around the World ...
 
 Thanksgiving is a wonderful holiday in which Americans celebrate the relationship with Squanto and their new life in the colonies. Now it’s a traditional way to give thanks for the blessings that you have in your life. People typically get the day off from work and they share a huge feast, with turkey and mashed potatoes as the star of the show. Plus, it’s the official kickstart to the Christmas season. Give thanks with one of these events.
 

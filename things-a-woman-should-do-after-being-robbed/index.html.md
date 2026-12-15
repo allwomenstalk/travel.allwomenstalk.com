@@ -1,12 +1,12 @@
 ---
-title: "7️⃣ Smart Things a Woman Should do after She's Been Robbed ..."
+title: "Smart Things a Woman Should do after She's Been Robbed ..."
 description: "Cry out to the Waiter; Call the Police; Call Your Bank and CC Company; Curse and Cry; Call Your Hotel"
 url: "https://travel.allwomenstalk.com/things-a-woman-should-do-after-being-robbed/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 7️⃣ Smart Things a Woman Should do after She's Been Robbed ...
+# Smart Things a Woman Should do after She's Been Robbed ...
 
 So here's the situation: you're on the last day of your Asian trip and you're enjoying a great seafood meal when suddenly you realize that the bag you placed on your right-hand side is not there anymore! You, a woman who is enjoying the last leg of her vacation, just got robbed by some unknown gangsters! What do you do when that happens to you in a foreign country? Here are seven things you can do, lady!
 

@@ -1,12 +1,12 @@
 ---
-title: "Totally Fun Things 🤗 to do on a Road Trip with Your Partner ..."
+title: "Totally Fun Things to do on a Road Trip with Your Partner ..."
 description: "Trivia; Listening to Music; 21 Questions; DIY; Movies"
 url: "https://travel.allwomenstalk.com/fun-things-to-do-on-a-road-trip-with-your-partner/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# Totally Fun Things 🤗 to do on a Road Trip with Your Partner ...
+# Totally Fun Things to do on a Road Trip with Your Partner ...
 
 Are you looking for some **fun things to do on a road trip with your partner**? We all know road trips can be very boring, especially if they’re long. But it doesn’t have to be that way. I know sitting for hours isn't the ideal setting for fun, but you can always turn something boring into something fun if you put your mind to it. Here are some **fun things to do on a road trip with your partner**.
 

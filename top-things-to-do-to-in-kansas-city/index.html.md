@@ -1,12 +1,12 @@
 ---
-title: "4 Fun 🤗 Things to do in Kansas City ..."
+title: "4 Fun Things to do in Kansas City ..."
 description: "Worlds of Fun; Winstead's; Country Club Plaza; Museums"
 url: "https://travel.allwomenstalk.com/top-things-to-do-to-in-kansas-city/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 4 Fun 🤗 Things to do in Kansas City ...
+# 4 Fun Things to do in Kansas City ...
 
 Welcome to Kansas City! Wondering what are the **top things to do to in Kansas City**? The home of sensational barbecue and the 2015 World Series winners. I have lived in Kansas City so long I have seen Bannister Mall close as well as Skateland. Still not over that. Whether you're home visiting family or you just need something to do this weekend; I will give you some of the **top things to do to in Kansas City**.
 

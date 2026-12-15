@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Fun 🤗 Things to do in Toronto ..."
+title: "Top 10 Fun Things to do in Toronto ..."
 description: "CN Tower; Art Gallery of Ontario; Royal Ontario Museum; St. Lawrence Market; Distillery District"
 url: "https://travel.allwomenstalk.com/top-10-things-to-do-in-toronto/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# Top 10 Fun 🤗 Things to do in Toronto ...
+# Top 10 Fun Things to do in Toronto ...
 
 Wondering what the **top 10 things to do in Toronto** are? Got your passports or enhanced driver’s license? Ready to take on the road? Well, if you’re planning to go somewhere new, why not give Toronto a try? Affectionately called TO by locals in southern Ontario, this city is one place to definitely put on your bucket list. Here are the **top 10 things to do in Toronto**, whether you’re in town for the first time or the tenth time.
 

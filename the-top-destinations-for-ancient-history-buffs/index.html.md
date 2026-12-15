@@ -1,12 +1,12 @@
 ---
-title: "The Top 10 Destinations for Ancient History Buffs 🤓 ..."
+title: "The Top 10 Destinations for Ancient History Buffs ..."
 description: "Machu Picchu, Peru; Petra, Jordan; Angkor Wat, Cambodia; Chichen Itza, Mexico; Khajuraho, India"
 url: "https://travel.allwomenstalk.com/the-top-destinations-for-ancient-history-buffs/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# The Top 10 Destinations for Ancient History Buffs 🤓 ...
+# The Top 10 Destinations for Ancient History Buffs ...
 
 When I was young I harbored dreams of being an archaeologist. Although I didn’t make it my profession, I have never lost my love of ancient history. That means I’ve visited some of the world’s best ancient sites (still got loads on my bucket list though!) There are so many magnificent destinations so I’ve narrowed down the list for you.
 

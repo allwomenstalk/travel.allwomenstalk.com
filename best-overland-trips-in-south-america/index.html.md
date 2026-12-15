@@ -1,12 +1,12 @@
 ---
-title: "3 of the Best Overland Trips in South America for Girls Who Travel Solo 🆓 ..."
+title: "3 of the Best Overland Trips in South America for Girls Who Travel Solo ..."
 description: "Lima to Cusco via Arequipa - Peru; Salar De Uyuni from Bolivia to Chile; Ushuaia to Santiago, Chile"
 url: "https://travel.allwomenstalk.com/best-overland-trips-in-south-america/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 3 of the Best Overland Trips in South America for Girls Who Travel Solo 🆓 ...
+# 3 of the Best Overland Trips in South America for Girls Who Travel Solo ...
 
 Let's take a look at 3 of the **best overland trips in South America**.
 

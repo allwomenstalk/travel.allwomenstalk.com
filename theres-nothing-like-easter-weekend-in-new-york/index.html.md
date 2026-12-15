@@ -1,12 +1,12 @@
 ---
-title: "Exciting 🤗 Things to do in New York at Easter ..."
+title: "Exciting Things to do in New York at Easter ..."
 description: "Evening Cocktail & Craft: Natural Easter Egg Dyeing; Easter PArade and Bonnet Festival; Blooms and Cocktails at New York Botanical Garden Orchid Show"
 url: "https://travel.allwomenstalk.com/theres-nothing-like-easter-weekend-in-new-york/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# Exciting 🤗 Things to do in New York at Easter ...
+# Exciting Things to do in New York at Easter ...
 
 Whether you're a resident or just visiting, there are fabulous **things to do in New York at Easter**. What’s your idea of a great Easter? Chomping on piles of chocolate eggs? Enjoying a special dinner – maybe a huge Easter ham – with family? How about something more exciting? Well then – there’s nothing quite like **Easter in New York**.
 

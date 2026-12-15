@@ -1,12 +1,12 @@
 ---
-title: "8 Fun 🤗 Ideas for a Weekend Getaway ..."
+title: "8 Fun Ideas for a Weekend Getaway ..."
 description: "Road Trip; Staycation; Explore a Nearby City; Go Camping; Attend a Festival"
 url: "https://travel.allwomenstalk.com/fun-ideas-for-a-weekend-getaway/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 8 Fun 🤗 Ideas for a Weekend Getaway ...
+# 8 Fun Ideas for a Weekend Getaway ...
 
 Looking for some **fun ideas for a weekend getaway**?
 Everyone deserves to have a stress free weekend. Activities give you something to do and something to look back on. Want to get away this weekend? Here are eight **fun ideas for a weekend getaway**.

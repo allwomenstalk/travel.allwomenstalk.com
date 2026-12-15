@@ -1,12 +1,12 @@
 ---
-title: "7 Alternative Places to Spend Thanksgiving 🦃 ..."
+title: "7 Alternative Places to Spend Thanksgiving ..."
 description: "Turkey; Plymouth, England; Limerick, Ireland; Yam Island, Australia; Frobisher Bay, Canada"
 url: "https://travel.allwomenstalk.com/alternative-places-to-spend-thanksgiving/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# 7 Alternative Places to Spend Thanksgiving 🦃 ...
+# 7 Alternative Places to Spend Thanksgiving ...
 
 It’s traditional for families and friends to get together on the fourth Thursday of November, but if you’re hankering after something different, why not try one of these alternative places to spend Thanksgiving. I’ve looked for places that are associated with the festival of Thanksgiving rather than just places in the US. Okay, so there might be some tenuous links but trust me they are there! If you’re looking for some very alternative places to spend Thanksgiving check these out!
 

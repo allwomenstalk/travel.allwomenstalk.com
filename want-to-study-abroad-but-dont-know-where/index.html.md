@@ -1,12 +1,12 @@
 ---
-title: "Want to Study 🤓Abroad but Don't Know Where? 🤔 Check This out!"
+title: "Want to Study Abroad but Don't Know Where? Check This out!"
 description: "Cape Town, South Africa; Accra, Ghana; Dublin, Ireland; Hamburg, Germany; Buenos Aires, Argentina"
 url: "https://travel.allwomenstalk.com/want-to-study-abroad-but-dont-know-where/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# Want to Study 🤓Abroad but Don't Know Where? 🤔 Check This out!
+# Want to Study Abroad but Don't Know Where? Check This out!
 
 There’s no doubt that choosing a classic city like Rome, London or Paris would be an amazing study abroad experience but what if you’ve already been to those great cities? What if you fancy somewhere less classic? Somewhere different where the experience would be very unlike cities back home? Here are some very intriguing out-of-the-box options:
 

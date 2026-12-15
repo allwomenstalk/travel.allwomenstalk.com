@@ -1,12 +1,12 @@
 ---
-title: "Secret Places in New York Tourists Don't Know 🤔 about ..."
+title: "Secret Places in New York Tourists Don't Know about ..."
 description: "Secret Subway Exit in Brooklyn; World Trade Center Sphere; East Greenacre Park; Roosevelt Island Hospital; C-Squat"
 url: "https://travel.allwomenstalk.com/secret-places-in-new-york-tourists-dont-know/"
 category: "travel"
 last_updated: "2026-12-15"
 ---
 
-# Secret Places in New York Tourists Don't Know 🤔 about ...
+# Secret Places in New York Tourists Don't Know about ...
 
 The Statue of Liberty, The Empire State Building, Broadway, Central Park … there’s quite a list of familiar tourist attractions in New York that are everybody’s sightseeing list. But what are those streets and avenues hiding? If you want to get up close and personal and get and take a big juicy bite to get to the core of the Big Apple, where do you go?
 
