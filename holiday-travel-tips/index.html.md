@@ -3,7 +3,7 @@ title: "Holiday Travel Survival Guide: What to Pack and How to Handle Delays"
 description: "A holiday travel checklist for flying and driving, with TSA gift and food rules, ID requirements, winter packing and help with delays."
 url: "https://travel.allwomenstalk.com/holiday-travel-tips/"
 category: "travel"
-last_updated: "2026-12-13"
+last_updated: "2026-12-15"
 ---
 
 # Holiday Travel Survival Guide: What to Pack and How to Handle Delays

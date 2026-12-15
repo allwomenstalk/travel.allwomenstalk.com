@@ -3,7 +3,7 @@ title: "7 Made-over Neighborhoods Now Worth Visiting ..."
 description: "Shoreditch, London, England; Naka-Meguro, Tokyo, Japan; Williamsburg, Brooklyn, New York, USA; CBD/Newtown, Johannesburg, South Africa"
 url: "https://travel.allwomenstalk.com/made-over-neighborhoods-now-worth-visiting/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Made\-over Neighborhoods Now Worth Visiting ...
@@ -56,16 +56,16 @@ Neighborhoods that have had a makeover make an interesting detour from a major c
 
 ## Related Posts
 
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
-- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
-- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
-- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
-- [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
 - [book bench](https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/)
-- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
 - [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
+- [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
+- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
+- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
+- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
 - [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
 - [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
 

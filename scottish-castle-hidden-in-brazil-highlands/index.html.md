@@ -3,7 +3,7 @@ title: "A Scottish Castle in Brazil's Highlands, and You Won't Believe..."
 description: "Unveiling a European Fantasy; Indulge in Exquisite Luxury; A Retreat for the Soul; Crafting Unforgettable Memories; The Mystery and Magic of Discovery"
 url: "https://travel.allwomenstalk.com/scottish-castle-hidden-in-brazil-highlands/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # A Scottish Castle in Brazil's Highlands, and You Won't Believe...

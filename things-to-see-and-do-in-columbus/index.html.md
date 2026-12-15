@@ -3,7 +3,7 @@ title: "7 Things to See and do in Columbus ..."
 description: "Ohio Theatre; Ohio Stadium; The Brewery District; Franklin Park Conservatory; Columbus Museum of Art"
 url: "https://travel.allwomenstalk.com/things-to-see-and-do-in-columbus/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Things to See and do in Columbus ...
@@ -57,15 +57,15 @@ Interested in paying a visit to the Ohio state capital?
 ## Related Posts
 
 - [cyprus attractions](https://travel.allwomenstalk.com/top-attractions-of-cyprus/)
-- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
-- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
-- [important festivals of china](https://travel.allwomenstalk.com/traditional-festivals-in-china/)
-- [best gelato in cassis french riviera cote d'azur](https://travel.allwomenstalk.com/provence-bucket-list/)
-- [las vegas restaurants to try](https://travel.allwomenstalk.com/las-vegas-restaurants-you-must-try/)
-- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
-- [historical places in peru](https://travel.allwomenstalk.com/sites-of-ancient-ruins-in-peru-other-than-machu-picchu/)
 - [natural beauty switzerland](https://travel.allwomenstalk.com/stunning-natural-sights-of-switzerland/)
+- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
+- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
+- [important festivals of china](https://travel.allwomenstalk.com/traditional-festivals-in-china/)
 - [old time spring shops](https://travel.allwomenstalk.com/things-to-see-and-do-in-houston/)
+- [las vegas restaurants to try](https://travel.allwomenstalk.com/las-vegas-restaurants-you-must-try/)
+- [best gelato in cassis french riviera cote d'azur](https://travel.allwomenstalk.com/provence-bucket-list/)
+- [historical places in peru](https://travel.allwomenstalk.com/sites-of-ancient-ruins-in-peru-other-than-machu-picchu/)
+- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
 - [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
 - [8 Things to do in Boston ...](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
 

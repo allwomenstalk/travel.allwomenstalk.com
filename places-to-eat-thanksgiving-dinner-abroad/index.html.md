@@ -3,7 +3,7 @@ title: "7 Places to Eat Thanksgiving Dinner Abroad ..."
 description: "The Butchers Hall, London; The Starlite Diner, Moscow; Bourbon Street Restaurant, Bangkok; Joe Allen, Paris; Savoy Cabbage, Cape Town"
 url: "https://travel.allwomenstalk.com/places-to-eat-thanksgiving-dinner-abroad/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Places to Eat Thanksgiving Dinner Abroad ...
@@ -50,16 +50,16 @@ Are you having Thanksgiving at home this year or are you away? We’d love to he
 
 ## Related Posts
 
-- [unusual shopping near me](https://travel.allwomenstalk.com/cutest-independent-shops-in-edinburgh-youll-love/)
-- [attractions in bath uk](https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/)
-- [strangest landscapes on earth](https://travel.allwomenstalk.com/of-the-most-incredible-other-worldly-landscapes-on-earth/)
 - [bardstown carriage rides](https://travel.allwomenstalk.com/attractions-in-kentucky-that-you-cant-afford-to-miss/)
-- [must see wyoming](https://travel.allwomenstalk.com/wonderful-attractions-of-wyoming-the-equality-state/)
-- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
-- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
-- [do australians celebrate thanksgiving](https://travel.allwomenstalk.com/alternative-places-to-spend-thanksgiving/)
 - [christmas parade australia](https://travel.allwomenstalk.com/best-christmas-parades-around-the-world/)
+- [strangest landscapes on earth](https://travel.allwomenstalk.com/of-the-most-incredible-other-worldly-landscapes-on-earth/)
+- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
+- [unusual shopping near me](https://travel.allwomenstalk.com/cutest-independent-shops-in-edinburgh-youll-love/)
+- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
 - [9 Gorgeous Places to See before You Die ...](https://travel.allwomenstalk.com/gorgeous-places-to-see-before-you-die/)
+- [do australians celebrate thanksgiving](https://travel.allwomenstalk.com/alternative-places-to-spend-thanksgiving/)
+- [attractions in bath uk](https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/)
+- [must see wyoming](https://travel.allwomenstalk.com/wonderful-attractions-of-wyoming-the-equality-state/)
 - [7 Different Dining Experiences ...](https://allwomenstalk.com/7-different-dining-experiences/)
 - [7 Fabulous Food Festivals ...](https://travel.allwomenstalk.com/fabuolous-food-festivals/)
 

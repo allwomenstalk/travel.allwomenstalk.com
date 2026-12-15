@@ -3,7 +3,7 @@ title: "Villa San Michele's Hidden Corners and..."
 description: "A Journey Through History; A Fusion of Art and Nature; Enchanting Rooms and Suites; The Allure of the Guerlain Spa"
 url: "https://travel.allwomenstalk.com/villa-san-michele-florence-retreat/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Villa San Michele's Hidden Corners and...

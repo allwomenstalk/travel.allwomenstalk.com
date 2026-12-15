@@ -3,7 +3,7 @@ title: "4 of the Best Terrifying Haunted Attractions in the USA for 2017 ..."
 description: "The House of Shock; The Ghostly Manor; The Netherworld Haunted House; This is Real NYC"
 url: "https://travel.allwomenstalk.com/best-haunted-attractions-in-the-usa-for/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 4 of the Best Terrifying Haunted Attractions in the USA for 2017 ...
@@ -46,16 +46,16 @@ Ticket prices are $95 per person Tuesdays-Thursdays and on Sundays, and $110 per
 
 ## Related Posts
 
-- [st pattys day parade](https://travel.allwomenstalk.com/biggest-st-patricks-day-parades-in-the-usa/)
-- [prague underground history](https://travel.allwomenstalk.com/underground-attractions-in-prague/)
-- [wicklow to dublin](https://travel.allwomenstalk.com/best-places-to-visit-in-county-wicklow/)
-- [franklin's fountain philadelphia](https://travel.allwomenstalk.com/reasons-to-visit-franklin-fountain-in-philadelphia/)
-- [haunted niagara on the lake hotels](https://travel.allwomenstalk.com/things-to-do-in-niagara-on-the-lake/)
 - [best places to shop online black friday](https://money.allwomenstalk.com/best-places-for-black-friday-bargains/)
-- [10 places to visit in germany](https://travel.allwomenstalk.com/top-places-to-visit-in-germany/)
-- [chicago vegetarian restaurant](https://food.allwomenstalk.com/top-rated-vegan-restaurants-around-the-world/)
-- [places to go with dogs](https://travel.allwomenstalk.com/places-to-take-your-dog-in-newcastle/)
+- [st pattys day parade](https://travel.allwomenstalk.com/biggest-st-patricks-day-parades-in-the-usa/)
+- [wicklow to dublin](https://travel.allwomenstalk.com/best-places-to-visit-in-county-wicklow/)
 - [best mountain biking trails in the world](https://travel.allwomenstalk.com/the-best-mountain-bike-trails-in-the-world/)
+- [chicago vegetarian restaurant](https://food.allwomenstalk.com/top-rated-vegan-restaurants-around-the-world/)
+- [haunted niagara on the lake hotels](https://travel.allwomenstalk.com/things-to-do-in-niagara-on-the-lake/)
+- [franklin's fountain philadelphia](https://travel.allwomenstalk.com/reasons-to-visit-franklin-fountain-in-philadelphia/)
+- [prague underground history](https://travel.allwomenstalk.com/underground-attractions-in-prague/)
+- [places to go with dogs](https://travel.allwomenstalk.com/places-to-take-your-dog-in-newcastle/)
+- [10 places to visit in germany](https://travel.allwomenstalk.com/top-places-to-visit-in-germany/)
 - [7 Most Haunted Hotels from around the World ...](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
 - [8 Most Haunted Places from around the World ...](https://allwomenstalk.com/8-most-haunted-places-from-around-the-world/)
 

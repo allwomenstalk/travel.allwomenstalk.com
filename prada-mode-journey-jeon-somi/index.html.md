@@ -3,7 +3,7 @@ title: "Why Jeon Somi and Prada Mode Are a Match Made in Style Heaven"
 description: "A Love Letter to Nature: The Setting of Inujima; The Fashion Essentials: Highlighting Prada's Touch; Jeon Somi: The Perfect Muse"
 url: "https://travel.allwomenstalk.com/prada-mode-journey-jeon-somi/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Why Jeon Somi and Prada Mode Are a Match Made in Style Heaven

@@ -3,7 +3,7 @@ title: "10 Blue Plaques to Visit in London ..."
 description: "Charles Dickens; Lady Nancy Astor; JM Barrie; Emmeline Pankhurst; Benjamin Franklin"
 url: "https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 Blue Plaques to Visit in London ...
@@ -74,16 +74,16 @@ All sorts of people have Blue Plaques in London, from politicians, reformers, ar
 
 ## Related Posts
 
-- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
-- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
-- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
-- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
-- [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
-- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
-- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
 - [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
-- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
+- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
 - [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
+- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
+- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
+- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
+- [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
+- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
+- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
+- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
 - [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
 - [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
 

@@ -3,7 +3,7 @@ title: "7 Model Villages in the UK for a Fun Day out ..."
 description: "Bourton on the Water, Gloucestershire; Corfe Castle, Wareham, Dorset; Anglesey, Wales; Bekonscot, Buckinghamshire; Lakeland, Cumbria"
 url: "https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Model Villages in the UK for a Fun Day out ...
@@ -66,16 +66,16 @@ As I’ve grown older, I’ve always thought visiting model villages is like bei
 
 ## Related Posts
 
-- [best farmers market seattle](https://food.allwomenstalk.com/of-the-best-farmers-markets-in-the-us/)
-- [list of funiculars](https://travel.allwomenstalk.com/funiculars-around-the-world-for-a-fun-ride/)
-- [literary places to visit in england](https://travel.allwomenstalk.com/destinations-for-book-nerds-in-the-uk/)
-- [night sky netflix](https://travel.allwomenstalk.com/outstanding-sights-in-the-summer-night-sky/)
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
-- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
-- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
 - [nyc free concerts](https://music.allwomenstalk.com/free-concerts-in-new-york-city-in-the-near-future/)
+- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [night sky netflix](https://travel.allwomenstalk.com/outstanding-sights-in-the-summer-night-sky/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [literary places to visit in england](https://travel.allwomenstalk.com/destinations-for-book-nerds-in-the-uk/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
+- [best farmers market seattle](https://food.allwomenstalk.com/of-the-best-farmers-markets-in-the-us/)
+- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
+- [list of funiculars](https://travel.allwomenstalk.com/funiculars-around-the-world-for-a-fun-ride/)
 - [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 - [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 

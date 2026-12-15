@@ -3,7 +3,7 @@ title: "7 Fabulous Countries for Train Travel ..."
 description: "Canada; Scotland; India; Trans-Siberian Railway; Japan"
 url: "https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Fabulous Countries for Train Travel ...
@@ -57,15 +57,15 @@ So why not book a train trip and take a leisurely journey through some stunning 
 ## Related Posts
 
 - [how many bridges over the thames](https://travel.allwomenstalk.com/london-bridges-over-the-river-thames/)
-- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
-- [best body part for tattoo man](https://love.allwomenstalk.com/hottest-places-for-male-tattoos-that-we-love/)
-- [tallest building in panama city](https://lifestyle.allwomenstalk.com/interesting-skyscrapers-and-tall-builidngs/)
 - [new zealand sights](https://travel.allwomenstalk.com/breathtaking-sights-of-new-zealand/)
-- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
-- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
+- [tallest building in panama city](https://lifestyle.allwomenstalk.com/interesting-skyscrapers-and-tall-builidngs/)
 - [pod hotel 39 rooftop](https://travel.allwomenstalk.com/rooftop-bars-in-nyc-with-a-stunning-view/)
-- [britain castles](https://travel.allwomenstalk.com/british-castles-full-of-history/)
 - [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
+- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
+- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
+- [britain castles](https://travel.allwomenstalk.com/british-castles-full-of-history/)
+- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
+- [best body part for tattoo man](https://love.allwomenstalk.com/hottest-places-for-male-tattoos-that-we-love/)
 - [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 - [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
 

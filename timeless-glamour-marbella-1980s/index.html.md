@@ -3,7 +3,7 @@ title: "Why the 80s Were Marbella's Most Dazzling Decade..."
 description: "The 80s: A Symphony of Elegance and Opulence; Cars, Couture, and Captivating Nights; Festivals, Fêtes, and Moonlit Masquerades"
 url: "https://travel.allwomenstalk.com/timeless-glamour-marbella-1980s/"
 category: "travel"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Why the 80s Were Marbella's Most Dazzling Decade...
