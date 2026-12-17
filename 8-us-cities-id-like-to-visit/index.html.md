@@ -3,7 +3,7 @@ title: "8 US Cities I'd like to Visit ..."
 description: "Dallas; San Francisco; Seattle; Portland; Baltimore"
 url: "https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/"
 category: "travel"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 8 US Cities I'd like to Visit ...
@@ -46,16 +46,16 @@ Since the US is such a vast country, I’ll never manage to visit that much of i
 
 ## Related Posts
 
-- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
 - [7 wonders of egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
-- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
-- [8 Things I Want to See in Paris …](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
-- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
 - [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
+- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
+- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
+- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
+- [8 Things I Want to See in Paris …](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
 - [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
 - [8 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy/)
 

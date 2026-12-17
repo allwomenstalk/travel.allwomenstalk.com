@@ -3,7 +3,7 @@ title: "Unveiling Jamaica's Secrets with Novia McDonald-Whyte and Assouline..."
 description: "The Lush Landscapes of Jamaica; The Rich Tapestry of Jamaican Culture; A Love Affair with Round Hill Hotel and Villas"
 url: "https://travel.allwomenstalk.com/jamaica-vibes-assouline/"
 category: "travel"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Unveiling Jamaica's Secrets with Novia McDonald\-Whyte and Assouline...

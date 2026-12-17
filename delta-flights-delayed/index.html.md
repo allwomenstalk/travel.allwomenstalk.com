@@ -3,7 +3,7 @@ title: "Delta Flights Delayed Before Thanksgiving: What to Do"
 description: "Delta restored its system after Sunday’s outage. Check Thanksgiving flight delays, rebooking, refund rules and when to ask for a meal or hotel."
 url: "https://travel.allwomenstalk.com/delta-flights-delayed/"
 category: "travel"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Delta Flights Delayed Before Thanksgiving: What to Do

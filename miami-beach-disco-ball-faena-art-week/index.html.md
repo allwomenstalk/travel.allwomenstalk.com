@@ -3,7 +3,7 @@ title: "A 27-Foot Disco Ball Is Free to Visit on Miami Beach Through Sunday"
 description: "Christopher Joshua Benton’s A Lore Supreme is on Faena Beach from noon to 9 p.m. through Dec. 6."
 url: "https://travel.allwomenstalk.com/miami-beach-disco-ball-faena-art-week/"
 category: "travel"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # A 27\-Foot Disco Ball Is Free to Visit on Miami Beach Through Sunday

@@ -3,7 +3,7 @@ title: "8 Amazing Eco Friendly Hotels ..."
 description: "the Fairmont Royal York – Toronto, Ontario, Canada; the James – Chicago, Illinois, USA; Scandic Grand Place Brussels – Brussels, Belgium"
 url: "https://travel.allwomenstalk.com/amazing-eco-friendly-hotels/"
 category: "travel"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 8 Amazing Eco Friendly Hotels ...
@@ -48,16 +48,16 @@ Top Photo Credit: [Wolfiewolf](https://www.flickr.com/photos/herry/4457139893/)
 
 ## Related Posts
 
-- [8 Best Movie Destinations to Visit ...](https://travel.allwomenstalk.com/best-movie-destinations-to-visit/)
-- [7 Scenic, Informative and Just Downright Wonderful...](https://travel.allwomenstalk.com/scenic-informative-and-just-downright-wonderful-california-road-trips/)
-- [best solo vacation spots](https://travel.allwomenstalk.com/top-solo-travel-spots/)
-- [8 Romantic Cabin Locations ...](https://travel.allwomenstalk.com/8-romantic-cabin-locations/)
-- [romantic honeymoon destinations](https://wedding.allwomenstalk.com/great-sightseeing-honeymoon-destinations/)
-- [small towns with beaches](https://travel.allwomenstalk.com/terrific-little-beach-towns-in-america/)
-- [adventurist air](https://travel.allwomenstalk.com/air-adventure-experiences/)
 - [european vacations on a budget](https://travel.allwomenstalk.com/cheap-european-vacation-ideas-that-will-save-you-thousands/)
-- [Honeymoon Adventure in Japan: Guest Blogger Kristi...](https://wedding.allwomenstalk.com/honeymoon-adventure-in-japan-guest-blogger-kristin/)
 - [fun places to go to](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [Honeymoon Adventure in Japan: Guest Blogger Kristi...](https://wedding.allwomenstalk.com/honeymoon-adventure-in-japan-guest-blogger-kristin/)
+- [small towns with beaches](https://travel.allwomenstalk.com/terrific-little-beach-towns-in-america/)
+- [7 Scenic, Informative and Just Downright Wonderful...](https://travel.allwomenstalk.com/scenic-informative-and-just-downright-wonderful-california-road-trips/)
+- [adventurist air](https://travel.allwomenstalk.com/air-adventure-experiences/)
+- [romantic honeymoon destinations](https://wedding.allwomenstalk.com/great-sightseeing-honeymoon-destinations/)
+- [8 Romantic Cabin Locations ...](https://travel.allwomenstalk.com/8-romantic-cabin-locations/)
+- [8 Best Movie Destinations to Visit ...](https://travel.allwomenstalk.com/best-movie-destinations-to-visit/)
+- [best solo vacation spots](https://travel.allwomenstalk.com/top-solo-travel-spots/)
 - [10 Best Luxury Hotels in the World ...](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
 - [10 Best Green Hotels for Holidays ...](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
 
