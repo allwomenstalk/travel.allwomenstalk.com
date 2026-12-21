@@ -3,7 +3,7 @@ title: "7 Countries That Were Once Portuguese Colonies ..."
 description: "Angola; Brazil; Cape Verde; Equatorial Guinea; Mozambique"
 url: "https://travel.allwomenstalk.com/countries-that-were-once-portuguese-colonies/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Countries That Were Once Portuguese Colonies ...
@@ -42,15 +42,15 @@ It’s quite surprising that a country as small as Portugal could once have rule
 
 ## Related Posts
 
-- [traditions of mexican culture](https://travel.allwomenstalk.com/customs-and-traditions-of-mexico/)
-- [cheap places to christmas shop](https://travel.allwomenstalk.com/fabulous-places-for-christmas-shopping-in-europe/)
-- [most beautiful places in bolivia](https://travel.allwomenstalk.com/amazing-landscapes-of-bolivia/)
-- [natural attractions in europe](https://travel.allwomenstalk.com/magnificent-natural-wonders-of-france/)
-- [mia jewelry aventura mall](https://travel.allwomenstalk.com/amazing-reasons-to-visit-miami/)
-- [why is it rude to put elbows on table](https://travel.allwomenstalk.com/points-of-dining-etiquette-from-around-the-world/)
 - [world famous streets a to z](https://travel.allwomenstalk.com/most-famous-streets-in-the-world/)
-- [indian housewarming traditions](https://travel.allwomenstalk.com/customs-of-visiting-a-home-in-india/)
+- [natural attractions in europe](https://travel.allwomenstalk.com/magnificent-natural-wonders-of-france/)
+- [cheap places to christmas shop](https://travel.allwomenstalk.com/fabulous-places-for-christmas-shopping-in-europe/)
+- [why is it rude to put elbows on table](https://travel.allwomenstalk.com/points-of-dining-etiquette-from-around-the-world/)
 - [most beautiful places in iran](https://travel.allwomenstalk.com/amazing-sights-in-iran/)
+- [mia jewelry aventura mall](https://travel.allwomenstalk.com/amazing-reasons-to-visit-miami/)
+- [most beautiful places in bolivia](https://travel.allwomenstalk.com/amazing-landscapes-of-bolivia/)
+- [traditions of mexican culture](https://travel.allwomenstalk.com/customs-and-traditions-of-mexico/)
+- [indian housewarming traditions](https://travel.allwomenstalk.com/customs-of-visiting-a-home-in-india/)
 - [world's best](https://travel.allwomenstalk.com/of-the-best-shops-in-the-world/)
 - [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
 - [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)

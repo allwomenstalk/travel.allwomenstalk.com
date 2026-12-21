@@ -3,7 +3,7 @@ title: "7 Amtrak Day Trips That Are as a Good as a Vacation ..."
 description: "Lake Shore Limited – Massachusetts Section; Cardinal; Coast Starlight – Los Angeles-Oakland Section; The Pennsylvanian"
 url: "https://travel.allwomenstalk.com/amtrak-day-trips-that-are-as-a-good-as-a-vacation/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Amtrak Day Trips That Are as a Good as a Vacation ...
@@ -56,16 +56,16 @@ If you’ve never considered a scenic rail trip just for the sake of taking a tr
 
 ## Related Posts
 
-- [coral reef plants list](https://travel.allwomenstalk.com/wonders-of-the-coral-reef/)
-- [jenkin island andaman](https://travel.allwomenstalk.com/attractions-of-the-andaman-islands/)
+- [gold coast tourist attractions](https://travel.allwomenstalk.com/reasons-to-visit-gold-coast-in-australia/)
 - [coolest hotel lobbies](https://travel.allwomenstalk.com/spectacular-hotel-lobbies-to-check-out-that-will-make-you-want-to-check-in/)
+- [coral reef plants list](https://travel.allwomenstalk.com/wonders-of-the-coral-reef/)
+- [modern hotel bathrooms](https://travel.allwomenstalk.com/coolest-hotel-bathrooms-in-the-world/)
+- [lonely planet oakland](https://travel.allwomenstalk.com/us-destinations-for-as-recommended-by-lonely-planet/)
+- [island hopping in philippines](https://travel.allwomenstalk.com/reasons-to-go-island-hopping-in-the-philippines/)
+- [jenkin island andaman](https://travel.allwomenstalk.com/attractions-of-the-andaman-islands/)
+- [east canada ski resorts](https://travel.allwomenstalk.com/top-eastern-canada-ski-resorts-for/)
 - [guoliang tunnel accidents](https://travel.allwomenstalk.com/roads-highways-and-byways-that-just-call-to-be-driven/)
 - [you regularly make new friends.](https://lifestyle.allwomenstalk.com/places-to-meet-new-friends/)
-- [lonely planet oakland](https://travel.allwomenstalk.com/us-destinations-for-as-recommended-by-lonely-planet/)
-- [gold coast tourist attractions](https://travel.allwomenstalk.com/reasons-to-visit-gold-coast-in-australia/)
-- [modern hotel bathrooms](https://travel.allwomenstalk.com/coolest-hotel-bathrooms-in-the-world/)
-- [east canada ski resorts](https://travel.allwomenstalk.com/top-eastern-canada-ski-resorts-for/)
-- [island hopping in philippines](https://travel.allwomenstalk.com/reasons-to-go-island-hopping-in-the-philippines/)
 - [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 - [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
 

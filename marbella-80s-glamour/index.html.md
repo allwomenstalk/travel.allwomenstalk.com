@@ -3,7 +3,7 @@ title: "What Made Marbella the Ultimate 80s Hotspot"
 description: "An Oasis of Elegance; The Fashion Statement; Iconic Gatherings and Glorious Days; The Pulse of the Night; Unforgettable Experiences"
 url: "https://travel.allwomenstalk.com/marbella-80s-glamour/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # What Made Marbella the Ultimate 80s Hotspot

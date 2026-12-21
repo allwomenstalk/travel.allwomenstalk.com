@@ -3,7 +3,7 @@ title: "7 Smaller European Capitals You Must Visit ..."
 description: "VALLETTA; Tallinn; Reykjavik; Podgorica; Vaduz"
 url: "https://travel.allwomenstalk.com/smaller-european-capitals-you-must-visit/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Smaller European Capitals You Must Visit ...
@@ -52,16 +52,16 @@ So next time you're planning your travels, consider adding some of these smaller
 
 ## Related Posts
 
-- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
-- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
 - [famous prehistoric paintings](https://travel.allwomenstalk.com/places-to-see-prehistoric-cave-paintings/)
-- [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
-- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
 - [places in baltimore to visit](https://travel.allwomenstalk.com/places-to-visit-in-baltimore/)
 - [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
-- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
-- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
 - [in which african country can you find the acacus m...](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
+- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
+- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
+- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
+- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
+- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
+- [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
 - [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
 - [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
 

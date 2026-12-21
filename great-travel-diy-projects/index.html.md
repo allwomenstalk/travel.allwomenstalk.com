@@ -3,7 +3,7 @@ title: "10 Genius Travel DIY Projects and Crafts to Keep You Organized on the Go
 description: "Tech Organizer; Art Kit; Pocket + Hanger; Sewing Kit; Drawing Kit"
 url: "https://travel.allwomenstalk.com/great-travel-diy-projects/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 10 Genius Travel DIY Projects and Crafts to Keep You Organized on the Go
@@ -103,16 +103,16 @@ Which of these **travel DIY projects** will you be making before your next trip?
 
 ## Related Posts
 
-- [diy mini cake stand](https://cooking.allwomenstalk.com/creative-diy-cake-stands/)
 - [artistic cutlery](https://lifestyle.allwomenstalk.com/creative-cutlery-crafts/)
-- [roasting trivet](https://lifestyle.allwomenstalk.com/terrific-diy-trivets-to-make/)
-- [how to make hats](https://hair.allwomenstalk.com/video-tutorials-on-making-hats/)
 - [diy flowy skirt](https://lifestyle.allwomenstalk.com/sweet-diy-maxi-skirts-to-sew/)
-- [terry shower curtain](https://lifestyle.allwomenstalk.com/super-simple-diy-shower-curtains/)
-- [pretty craft.com](https://lifestyle.allwomenstalk.com/cute-craft-room-decor-ideas/)
-- [home made shelf ideas](https://lifestyle.allwomenstalk.com/simple-but-awesome-diy-shelf-ideas/)
-- [creative camping ideas](https://travel.allwomenstalk.com/fun-camping-diy-ideas/)
+- [how to make hats](https://hair.allwomenstalk.com/video-tutorials-on-making-hats/)
 - [suitcase cabinet](https://lifestyle.allwomenstalk.com/brilliant-ways-to-repurpose-a-suitcase/)
+- [creative camping ideas](https://travel.allwomenstalk.com/fun-camping-diy-ideas/)
+- [pretty craft.com](https://lifestyle.allwomenstalk.com/cute-craft-room-decor-ideas/)
+- [terry shower curtain](https://lifestyle.allwomenstalk.com/super-simple-diy-shower-curtains/)
+- [roasting trivet](https://lifestyle.allwomenstalk.com/terrific-diy-trivets-to-make/)
+- [home made shelf ideas](https://lifestyle.allwomenstalk.com/simple-but-awesome-diy-shelf-ideas/)
+- [diy mini cake stand](https://cooking.allwomenstalk.com/creative-diy-cake-stands/)
 - [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
 - [10 Cute Craft Gift Ideas ...](https://fashion.allwomenstalk.com/cute-craft-gift-ideas/)
 

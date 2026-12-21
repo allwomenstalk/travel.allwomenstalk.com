@@ -3,7 +3,7 @@ title: "29 Things to do in Australia before You Die ..."
 description: "Get the Hump in Broome; Do Some Jail Time at Port Arthur; Make like a Tourist in the Margaret River Valley; Watch the Penguin Parade on Phillip Island"
 url: "https://travel.allwomenstalk.com/things-to-do-in-australia-before-you-die/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 29 Things to do in Australia before You Die ...
@@ -189,12 +189,12 @@ Thanks for sticking it through to the end. Was your pick on the list?
 - [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
 - [great british cities](https://travel.allwomenstalk.com/british-cities-to-visit-when-you-are-in-the-uk/)
 - [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
+- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
 - [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
 - [pros and cons of living in the azores](https://travel.allwomenstalk.com/awesome-things-to-do-in-the-azores/)
-- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
 - [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
-- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
 - [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
+- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
 - [attractions in kl](https://travel.allwomenstalk.com/attractions-of-kuala-lumpur-for-a-true-taste-of-asia/)
 - [10 Trips to Take before You Die …](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
 - [7 Unique Things to do at the Beach ...](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)

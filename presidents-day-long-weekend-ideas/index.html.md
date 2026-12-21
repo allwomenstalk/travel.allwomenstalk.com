@@ -3,7 +3,7 @@ title: "Presidents’ Day Long Weekend Ideas: 18 Ways to Spend February 13–15,
 description: "Presidents' Day falls on Monday, February 15, 2027, making Saturday, February 13 through Monday, February 15 a potential three-day weekend. Valentine's Day is"
 url: "https://travel.allwomenstalk.com/presidents-day-long-weekend-ideas/"
 category: "travel"
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 ---
 
 # Presidents’ Day Long Weekend Ideas: 18 Ways to Spend February 13–15, 2027

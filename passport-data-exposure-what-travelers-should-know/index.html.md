@@ -3,7 +3,7 @@ title: "Passport Data Apparently Linked to Harry, Meghan and Angelina Jolie Was 
 description: "The U.K. is investigating after a researcher disclosed flaws in six countries’ immigration systems. Start with the agency that received your documents if you think your own information could be involved."
 url: "https://travel.allwomenstalk.com/passport-data-exposure-what-travelers-should-know/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Passport Data Apparently Linked to Harry, Meghan and Angelina Jolie Was Exposed. What Travelers Can Check

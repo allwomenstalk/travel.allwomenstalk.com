@@ -3,7 +3,7 @@ title: "7 Crater Lakes of Outstanding Beauty ..."
 description: "Nemrut Lake, Turkey; Crater Lake, Oregon; Blue Lake, South Australia; Lake Nyos, Western Cameroon; Ojos Del Salado Lake, Argentina-Chile"
 url: "https://travel.allwomenstalk.com/crater-lakes-of-outstanding-beauty/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Crater Lakes of Outstanding Beauty ...
@@ -56,13 +56,13 @@ Crater lakes are pretty and photogenic and anyone that enjoys water features and
 
 ## Related Posts
 
+- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
+- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
 - [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
 - [traditional art examples](https://travel.allwomenstalk.com/places-to-see-folk-art-around-the-world/)
-- [is living in london worth it](https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/)
-- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
-- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
-- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
 - [surreal places on earth](https://travel.allwomenstalk.com/seriously-surreal-places-to-visit/)
+- [is living in london worth it](https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/)
+- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
 - [winter sport destinations in europe](https://travel.allwomenstalk.com/top-winter-sports-locations-in-europe/)
 - [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
 - [driest part of australia](https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/)

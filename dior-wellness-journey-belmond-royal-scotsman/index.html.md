@@ -3,7 +3,7 @@ title: "Imagine a Train Ride Where Wellness Takes Center Stage..."
 description: "A Landmark Partnership; The Luxury of the Royal Scotsman; Immersive Outdoor Activities; On-Board Spa & Treatments; Culinary Indulgence"
 url: "https://travel.allwomenstalk.com/dior-wellness-journey-belmond-royal-scotsman/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Imagine a Train Ride Where Wellness Takes Center Stage...

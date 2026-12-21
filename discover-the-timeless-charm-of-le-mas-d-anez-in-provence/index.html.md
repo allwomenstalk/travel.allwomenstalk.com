@@ -3,7 +3,7 @@ title: "Where Time Stands Still at Le Mas d’Anez"
 description: "A Stroll Through History; Embracing Spectacular Scenery; Reflections of Nature and Comfort; Gathering Spaces That Speak; Dining in Elegance"
 url: "https://travel.allwomenstalk.com/discover-the-timeless-charm-of-le-mas-d-anez-in-provence/"
 category: "travel"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Where Time Stands Still at Le Mas d’Anez
