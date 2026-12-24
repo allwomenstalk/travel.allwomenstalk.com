@@ -1,12 +1,12 @@
 ---
-title: "7 East Coast Vacation Spots Not to Be Missed ..."
-description: "Orlando, Florida; Savannah, Georgia; Myrtle Beach, South Carolina; Outer Banks, North Carolina; Washington D.C"
+title: "7 East Coast Vacation Spots Not to Be Missed"
+description: "East coast vacation spots run the gamut-from fun and fabulous to breathtaking and beautiful."
 url: "https://travel.allwomenstalk.com/east-coast-vacation-spots-not-to-be-missed/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 East Coast Vacation Spots Not to Be Missed ...
+# 7 East Coast Vacation Spots Not to Be Missed
 
 East coast vacation spots run the gamut-from fun and fabulous to breathtaking and beautiful. If you have not been to the east coast, you are missing an opportunity to see a part of the country that has so much to offer in the way of vacations. Maybe this is why so many east coasters continue to stay at their favorite east coast vacation place year after year. While it is difficult to narrow it down to only a few, here are 7 East Coast vacation spots not to be missed.
 
@@ -40,22 +40,20 @@ If Washington D.C. is a lesson in politics, than Boston is one big history lesso
 
 An east coast vacation will always satisfy your urge to go somewhere different. There are so many great places to see and things to do, but these 7 East Coast vacation spots can’t be missed! The hardest part will be deciding which place to visit and what to do once you are there. Have you ever visited one of these great East Coast locations? What was your favorite part of the trip?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/16871502)
-
 ## Related Posts
 
-- [best spring destinations](https://travel.allwomenstalk.com/best-spring-destinations/)
 - [travelling jobs](https://travel.allwomenstalk.com/satisfying-but-highly-dangerous-travel-jobs/)
-- [fun spring break locations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
-- [A Honeymoon to Return to: Guest Blogger Krystal @ ...](https://wedding.allwomenstalk.com/a-honeymoon-to-return-to-guest-blogger-krystal-a-village-town/)
-- [7 Reasons Why Boutique Hotels Are Awesome ...](https://travel.allwomenstalk.com/7-reasons-why-boutique-hotels-are-awesome/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [A Honeymoon to Return to: Guest Blogger Krystal @ a Village Town](https://wedding.allwomenstalk.com/a-honeymoon-to-return-to-guest-blogger-krystal-a-village-town/)
+- [7 Reasons Why Boutique Hotels Are Awesome](https://travel.allwomenstalk.com/7-reasons-why-boutique-hotels-are-awesome/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [9 Best Diving Sites](https://travel.allwomenstalk.com/best-diving-sites/)
 - [iconic trip](https://travel.allwomenstalk.com/iconic-travel-trips/)
+- [best spring destinations](https://travel.allwomenstalk.com/best-spring-destinations/)
 - [beaches new england](https://travel.allwomenstalk.com/new-england-beaches-i-love/)
-- [7 Islands to See before You Die ...](https://travel.allwomenstalk.com/7-islands-to-see-before-you-die/)
-- [9 Best Diving Sites ...](https://travel.allwomenstalk.com/best-diving-sites/)
-- [7 East Coast Vacation Spots Not to Be Missed ...](https://travel.allwomenstalk.com/east-coast-vacation-spots-not-to-be-missed/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [fun spring break locations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
+- [7 Islands to See before You Die](https://travel.allwomenstalk.com/7-islands-to-see-before-you-die/)
+- [7 East Coast Vacation Spots Not to Be Missed](https://travel.allwomenstalk.com/east-coast-vacation-spots-not-to-be-missed/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
 
 ## Site Information
 
