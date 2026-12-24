@@ -3,7 +3,7 @@ title: "10 Best Green Hotels for Holidays"
 description: "Everything is going green. Eco-friendly tourism is really picking up and this isn’t just about conserving water and recycling programs."
 url: "https://travel.allwomenstalk.com/best-green-hotels-for-holidays/"
 category: "travel"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 10 Best Green Hotels for Holidays
