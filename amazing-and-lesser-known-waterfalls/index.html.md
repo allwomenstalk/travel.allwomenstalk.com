@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing and Lesser Known Waterfalls ..."
-description: "Burney Falls; Mc Cloud Three; Burstarse Falls; Hedge Creek Falls; Middle Fork Lytle Creek Falls"
+title: "7 Amazing and Lesser Known Waterfalls"
+description: "We have all heard about the Niagara Falls and the Angel Falls amongst other great waterfalls of the world."
 url: "https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Amazing and Lesser Known Waterfalls ...
+# 7 Amazing and Lesser Known Waterfalls
 
 We have all heard about the Niagara Falls and the Angel Falls amongst other great waterfalls of the world. But, many of us may never have the luxury to actually visit them. On the other hand, there are many little known waterfalls that are closer to us that we may be able to enjoy. Here is a list of 7 amazing and little known waterfalls.
 
@@ -40,22 +40,20 @@ The Fifth Water is a tributary of the Diamond Fork River and lies on the east of
 
 These are just 7 amazing and lesser known waterfalls. If you want to, you will be able to discover many more strewn across the country. Considering they are lesser known, they are not known as the main tourist attractions. You will have to give local guide books carefully to be able to find them. But trust me when I say, the effort is well worth it.
 
-Top image source: [fineartamerica.com](http://fineartamerica.com/images-medium/burney-falls-1-antonio-cayanan.jpg)
-
 ## Related Posts
 
-- [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
-- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
 - [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
-- [10 Fabulous Festivals Happening in February 2012 ....](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [10 Absolute Musts to do in Spain ...](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
-- [10 Top Places for Afternoon Tea in London ...](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [10 Incredibly Obscure but Amazing Places ...](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
-- [8 Amazing Bridges ...](https://lifestyle.allwomenstalk.com/amazing-bridges/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
+- [10 Fabulous Festivals Happening in February 2012](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [10 Top Places for Afternoon Tea in London](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
+- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
+- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
+- [10 Absolute Musts to do in Spain](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
+- [10 Incredibly Obscure but Amazing Places](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
+- [8 Amazing Bridges](https://lifestyle.allwomenstalk.com/amazing-bridges/)
 
 ## Site Information
 
