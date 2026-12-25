@@ -51,7 +51,7 @@ Prices: Free, bring your own skates or hire from Capital Skates - CAN$17 for 2 h
 
 I’ve been lucky enough to have been in Vienna a few days before Christmas and it was under a blanket of snow. It was one of the most romantic places ever! Although I’m sure the romantic festive atmosphere pervades, it’s not an intimate ice skating experience you’ll have at the city’s most famous outdoor ice rink. Known as Vienna Ice World, the rink at Rathausplatz (City Hall Square) covers a massive 5,400 square meters. There’s also curling rinks and a 750 meter skating trail. The only issue is that you have to wait until mid-January to skate here.
 Dates: 23 Jan. – 8 Mar. 2015
-Opening times: Daily 9 am �� 10 pm
+Opening times: Daily 9 am – 10 pm
 Prices: Free on opening and closing nights, other prices as advertised
 
 ## 6. Boston Common Frog Pond, Boston, USA
