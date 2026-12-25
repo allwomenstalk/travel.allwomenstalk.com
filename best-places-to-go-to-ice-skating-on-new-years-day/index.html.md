@@ -1,12 +1,12 @@
 ---
-title: "7 Best Places to Go to Ice Skating on New Year's Day ..."
-description: "Rockefeller Center, New York, USA; Somerset House, London, UK; Yosemite National Park, California, USA; Rideau Canal Skateway, Ottawa, Canada"
+title: "7 Best Places to Go to Ice Skating on New Year's Day"
+description: "With outdoor rinks popping up for the festive season in all sorts of locations, it’s hard to narrow down the best places to go ice skating on New Year’s…"
 url: "https://travel.allwomenstalk.com/best-places-to-go-to-ice-skating-on-new-years-day/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-25"
 ---
 
-# 7 Best Places to Go to Ice Skating on New Year's Day ...
+# 7 Best Places to Go to Ice Skating on New Year's Day
 
 With outdoor rinks popping up for the festive season in all sorts of locations, it’s hard to narrow down the best places to go ice skating on New Year’s Day. Slipping into some skates, but hopefully not slipping on your bottom, is a great way to revive the senses if you’ve partied all night on New Year’s Eve. It will certainly blow any festive fog from your brain! If you’re up for some blade action, here are some of the best places to go ice skating on New Year’s Day:
 
@@ -51,7 +51,7 @@ Prices: Free, bring your own skates or hire from Capital Skates - CAN$17 for 2 h
 
 I’ve been lucky enough to have been in Vienna a few days before Christmas and it was under a blanket of snow. It was one of the most romantic places ever! Although I’m sure the romantic festive atmosphere pervades, it’s not an intimate ice skating experience you’ll have at the city’s most famous outdoor ice rink. Known as Vienna Ice World, the rink at Rathausplatz (City Hall Square) covers a massive 5,400 square meters. There’s also curling rinks and a 750 meter skating trail. The only issue is that you have to wait until mid-January to skate here.
 Dates: 23 Jan. – 8 Mar. 2015
-Opening times: Daily 9 am – 10 pm
+Opening times: Daily 9 am �� 10 pm
 Prices: Free on opening and closing nights, other prices as advertised
 
 ## 6. Boston Common Frog Pond, Boston, USA
@@ -76,18 +76,18 @@ If you don’t do much on New Year’s Day – except maybe nurse a hangover –
 
 ## Related Posts
 
+- [creepypasts](https://travel.allwomenstalk.com/superb-lakes-with-creepy-pasts/)
+- [most beautiful capitals in europe](https://travel.allwomenstalk.com/smaller-european-capitals-you-must-visit/)
 - [famous prehistoric paintings](https://travel.allwomenstalk.com/places-to-see-prehistoric-cave-paintings/)
+- [places in baltimore to visit](https://travel.allwomenstalk.com/places-to-visit-in-baltimore/)
+- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
+- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
+- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
+- [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
 - [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
 - [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
-- [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
-- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
-- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
-- [places in baltimore to visit](https://travel.allwomenstalk.com/places-to-visit-in-baltimore/)
-- [most beautiful capitals in europe](https://travel.allwomenstalk.com/smaller-european-capitals-you-must-visit/)
-- [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
-- [creepypasts](https://travel.allwomenstalk.com/superb-lakes-with-creepy-pasts/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Wonderfully Awesome and Fabulous Destinations fo...](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Wonderfully Awesome and Fabulous Destinations for the Winter Holidays](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
 
 ## Site Information
 
