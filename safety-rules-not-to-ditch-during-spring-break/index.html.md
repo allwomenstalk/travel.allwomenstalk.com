@@ -1,12 +1,12 @@
 ---
-title: "9 Safety Rules Not to Ditch during Spring Break ..."
-description: "When You Go out, Go out in Groups and Keep Track of Each Other at All Times; Know What to do if Your Car Has Problems; Don't Go off with People You Don't Know"
+title: "9 Safety Rules Not to Ditch during Spring Break"
+description: "With as much pressure college students face today, it's no wonder they look forward to Spring Break."
 url: "https://travel.allwomenstalk.com/safety-rules-not-to-ditch-during-spring-break/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Safety Rules Not to Ditch during Spring Break ...
+# 9 Safety Rules Not to Ditch during Spring Break
 
 With as much pressure college students face today, it's no wonder they look forward to Spring Break. In my day, we would get onto our dinosaurs and go out to nightclubs to dance, flirt with guys and blow off steam. Alcohol was usually involved, but a lot of bars would water down the drinks so people would have to buy more if they wanted to get drunk. It's not hard to tell. Judging by some of the weirdos we'd meet, it worked. Drunk or not, it's very important to know how to conduct yourself in a manner that allows you and your friends to have fun without having to worry about anything bad happening. In the hopes of sparing you any unnecessary trouble, here are some of the most important safety rules not to ditch during Spring Break.
 
@@ -50,18 +50,18 @@ I hope I've given you something to think about when you make plans for Spring Br
 
 ## Related Posts
 
-- [7 Worst Date Ideas You Should Avoid at All Costs ....](https://funny.allwomenstalk.com/worst-date-ideas-you-should-avoid-at-all-costs/)
-- [Confidence Checklist - What Confident People Never...](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
-- [You'll Lose Friends if You Keep Doing These 7 Thin...](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
-- [loreal paris riche stylo eye pearl](https://inspiration.allwomenstalk.com/things-you-should-never-take-personally/)
-- [You Must Stop Wearing These Things when You Turn 3...](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
-- [Never do These 7 Things when You're Stressed ...](https://inspiration.allwomenstalk.com/never-do-these-things-when-youre-stressed/)
-- [7 Types of People You Need to Avoid at the Airport...](https://travel.allwomenstalk.com/types-of-people-you-need-to-avoid-at-the-airport/)
+- [7 Worst Date Ideas You Should Avoid at All Costs](https://funny.allwomenstalk.com/worst-date-ideas-you-should-avoid-at-all-costs/)
+- [7 Types of People You Need to Avoid at the Airport](https://travel.allwomenstalk.com/types-of-people-you-need-to-avoid-at-the-airport/)
 - [never ever emma twitter](https://apps.allwomenstalk.com/here-are-the-things-you-should-never-ever-do-on-twitter/)
-- [7 Things a Woman Doesn't Need to Be Successful ...](https://inspiration.allwomenstalk.com/things-a-woman-doesnt-need-to-be-successful/)
-- [What You Should Always do (and Never do) on a Firs...](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
-- [9 Things for a Mother to Remember on a Trip ...](https://travel.allwomenstalk.com/things-for-a-mother-to-remember-on-a-trip/)
-- [8 Things to Never Forget to Carry on a Trip ...](https://allwomenstalk.com/8-things-to-never-forget-to-carry-on-a-trip/)
+- [You Must Stop Wearing These Things when You Turn 30](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
+- [Confidence Checklist - What Confident People Never do](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
+- [You'll Lose Friends if You Keep Doing These 7 Things](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
+- [What You Should Always do (and Never do) on a First Date](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
+- [Never do These 7 Things when You're Stressed](https://inspiration.allwomenstalk.com/never-do-these-things-when-youre-stressed/)
+- [7 Things a Woman Doesn't Need to Be Successful](https://inspiration.allwomenstalk.com/things-a-woman-doesnt-need-to-be-successful/)
+- [loreal paris riche stylo eye pearl](https://inspiration.allwomenstalk.com/things-you-should-never-take-personally/)
+- [9 Things for a Mother to Remember on a Trip](https://travel.allwomenstalk.com/things-for-a-mother-to-remember-on-a-trip/)
+- [8 Things to Never Forget to Carry on a Trip](https://allwomenstalk.com/8-things-to-never-forget-to-carry-on-a-trip/)
 
 ## Site Information
 

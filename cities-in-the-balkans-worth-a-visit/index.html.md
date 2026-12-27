@@ -1,12 +1,12 @@
 ---
-title: "7 Cities in the Balkans Worth a Visit ..."
-description: "Pula, Croatia; Saranda, Albania; Maribor, Slovenia; Mostar, Bosnia and Herzegovina; Ohrid, Macedonia"
+title: "7 Cities in the Balkans Worth a Visit"
+description: "The countries of southeastern Europe all have wonderful capitals but there are other super cities in the Balkans for visitors to explore and enjoy."
 url: "https://travel.allwomenstalk.com/cities-in-the-balkans-worth-a-visit/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Cities in the Balkans Worth a Visit ...
+# 7 Cities in the Balkans Worth a Visit
 
 The countries of southeastern Europe all have wonderful capitals but there are other super cities in the Balkans for visitors to explore and enjoy. With 11 countries crowding the Balkan Peninsula there’s plenty for every kind of holidaymaker: those who love to lie on the beach all day; those who have a passion for ancient and modern history; nature lovers and culture vultures. Another great thing about cities in the Balkans is that they are among Europe’s cheaper destinations.
 
@@ -42,18 +42,18 @@ The Balkans is a fascinating and fabulous area of Europe well worth a visit. Any
 
 ## Related Posts
 
-- [hongkong activities](https://travel.allwomenstalk.com/top-tourist-activities-in-hong-kong/)
-- [7 Intriguing Small Towns in the US That You Should...](https://travel.allwomenstalk.com/intriguing-small-towns-in-the-us-that-you-should-visit/)
-- [Here Are 7 Fabulous Places to Celebrate the UN Yea...](https://travel.allwomenstalk.com/here-are-fabulous-places-to-celebrate-the-un-year-of-light/)
-- [Here Are the 52 Places the New York Times Says You...](https://travel.allwomenstalk.com/here-are-the-places-the-new-york-times-says-you-should-visit-in/)
-- [most famous hiking trails](https://travel.allwomenstalk.com/of-the-worlds-greatest-hiking-trails/)
-- [ancient cities to visit](https://travel.allwomenstalk.com/ancient-cities-that-will-take-you-back-in-time/)
-- [15 of the Most Happening Art and Culture Events in...](https://travel.allwomenstalk.com/of-the-most-happening-art-and-culture-events-in/)
-- [restaurant in norway epcot](https://travel.allwomenstalk.com/delicious-restaurants-in-epcot-youve-gotta-try/)
-- [37 Chinatowns to Visit for Chinese New Year ...](https://travel.allwomenstalk.com/chinatowns-to-visit-for-chinese-new-year/)
 - [Have You Visited These Unique Hotspots?](https://travel.allwomenstalk.com/unique-travel-destinations-to-check-out/)
-- [7 European Destinations to Consider Vacationing in...](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
+- [restaurant in norway epcot](https://travel.allwomenstalk.com/delicious-restaurants-in-epcot-youve-gotta-try/)
+- [ancient cities to visit](https://travel.allwomenstalk.com/ancient-cities-that-will-take-you-back-in-time/)
+- [Here Are the 52 Places the New York Times Says You Should Visit in 2015](https://travel.allwomenstalk.com/here-are-the-places-the-new-york-times-says-you-should-visit-in/)
+- [Here Are 7 Fabulous Places to Celebrate the UN Year of Light](https://travel.allwomenstalk.com/here-are-fabulous-places-to-celebrate-the-un-year-of-light/)
+- [hongkong activities](https://travel.allwomenstalk.com/top-tourist-activities-in-hong-kong/)
+- [7 Intriguing Small Towns in the US That You Should Visit](https://travel.allwomenstalk.com/intriguing-small-towns-in-the-us-that-you-should-visit/)
+- [37 Chinatowns to Visit for Chinese New Year](https://travel.allwomenstalk.com/chinatowns-to-visit-for-chinese-new-year/)
+- [most famous hiking trails](https://travel.allwomenstalk.com/of-the-worlds-greatest-hiking-trails/)
+- [15 of the Most Happening Art and Culture Events in 2015](https://travel.allwomenstalk.com/of-the-most-happening-art-and-culture-events-in/)
+- [7 European Destinations to Consider Vacationing in](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
 
 ## Site Information
 

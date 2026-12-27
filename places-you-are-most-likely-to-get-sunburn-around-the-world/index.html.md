@@ -1,12 +1,12 @@
 ---
-title: "7 Places You Are Most Likely to Get Sunburn around the World ..."
-description: "Australia; Hawaii; Patagonia; India; The Caribbean"
+title: "7 Places You Are Most Likely to Get Sunburn around the World"
+description: "I’m sure you know there are places you're most likely to get sunburn around the world – but do you know where?"
 url: "https://travel.allwomenstalk.com/places-you-are-most-likely-to-get-sunburn-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-02-19"
 ---
 
-# 7 Places You Are Most Likely to Get Sunburn around the World ...
+# 7 Places You Are Most Likely to Get Sunburn around the World
 
 I’m sure you know there are places you're most likely to get sunburn around the world – but do you know where? You don’t want to ruin a vacation because of sunburn, and even though we are savvier these days about the potential harm the sun can do, there are additional risk factors that we need to consider when we’re heading to certain destinations. These places you’re most likely to get sunburn are so because it’s more than just the beating sun that’s in play.
 
@@ -54,18 +54,18 @@ Whenever you’re outside you should protect your skin, and the level of protect
 
 ## Related Posts
 
-- [infinity pool on roof](https://travel.allwomenstalk.com/infinity-pools-that-youll-want-to-dive-right-into/)
-- [australia must go](https://travel.allwomenstalk.com/reasons-to-visit-the-west-coast-of-australia/)
 - [black sand spain](https://travel.allwomenstalk.com/spectacular-black-sand-beaches-around-the-world/)
 - [when is the summer in the philippines](https://travel.allwomenstalk.com/best-summer-destinations-in-the-philippines/)
-- [city breaks new york](https://travel.allwomenstalk.com/delightful-city-breaks-to-plan/)
-- [2nd honeymoon ideas](https://travel.allwomenstalk.com/destinations-for-your-second-honeymoon/)
 - [camping near warwick castle](https://travel.allwomenstalk.com/gorgeous-places-to-go-glamping/)
 - [great orme lighthouse](https://travel.allwomenstalk.com/lighthouses-you-can-sleep-in/)
+- [2nd honeymoon ideas](https://travel.allwomenstalk.com/destinations-for-your-second-honeymoon/)
 - [poster vacation](https://travel.allwomenstalk.com/fascinating-travel-posters-that-will-make-you-want-to-book-a-vacation/)
+- [australia must go](https://travel.allwomenstalk.com/reasons-to-visit-the-west-coast-of-australia/)
+- [city breaks new york](https://travel.allwomenstalk.com/delightful-city-breaks-to-plan/)
 - [world weird places](https://travel.allwomenstalk.com/unusual-places-to-go-surfing-around-the-world/)
-- [7 Ways to Treat a Sunburn ...](https://skincare.allwomenstalk.com/ways-to-treat-a-sunburn/)
-- [7 Foods to Protect from Sun Damage ...](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
+- [infinity pool on roof](https://travel.allwomenstalk.com/infinity-pools-that-youll-want-to-dive-right-into/)
+- [7 Ways to Treat a Sunburn](https://skincare.allwomenstalk.com/ways-to-treat-a-sunburn/)
+- [7 Foods to Protect from Sun Damage](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
 
 ## Site Information
 

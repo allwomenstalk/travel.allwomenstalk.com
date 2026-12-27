@@ -1,12 +1,12 @@
 ---
-title: "Summing up the Magic of New York City ..."
-description: "Sex and the City; All the Christmas Films; Breakfast at Tiffany’s; Sophie’s Choice; New York, New York – Frank Sinatra"
+title: "Summing up the Magic of New York City"
+description: "As it’s one of my favourite places in the entire world, I wanted to write a post on the things – the TV programmes, the films, the books – that sum up…"
 url: "https://travel.allwomenstalk.com/things-that-sum-up-the-magic-of-new-york/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-07"
 ---
 
-# Summing up the Magic of New York City ...
+# Summing up the Magic of New York City
 
 As it’s one of my favourite places in the entire world, I wanted to write a post on the things – the TV programmes, the films, the books – that sum up the magic of New York. I’ve been a couple of times before but I’m returning this December for the third time – and it’s the first time I’ve been there at Christmas. As you can imagine, I’m VERY excited. As with all of these places, it probably isn’t as magic if you actually live there but to me, it will always be special. So, here’s what, for me, sums up the magic of New York.
 
@@ -56,18 +56,18 @@ It’s always difficult to sum up a city in writing about it, especially in so l
 
 ## Related Posts
 
-- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
-- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
-- [new zealand sights](https://travel.allwomenstalk.com/breathtaking-sights-of-new-zealand/)
-- [tallest building in panama city](https://lifestyle.allwomenstalk.com/interesting-skyscrapers-and-tall-builidngs/)
-- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
-- [best body part for tattoo man](https://love.allwomenstalk.com/hottest-places-for-male-tattoos-that-we-love/)
-- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
-- [britain castles](https://travel.allwomenstalk.com/british-castles-full-of-history/)
-- [how many bridges over the thames](https://travel.allwomenstalk.com/london-bridges-over-the-river-thames/)
 - [countries near luxembourg by train](https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
-- [7 Things I Love about NYC ...](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
+- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
+- [best body part for tattoo man](https://love.allwomenstalk.com/hottest-places-for-male-tattoos-that-we-love/)
+- [tallest building in panama city](https://lifestyle.allwomenstalk.com/interesting-skyscrapers-and-tall-builidngs/)
+- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
+- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
+- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
+- [how many bridges over the thames](https://travel.allwomenstalk.com/london-bridges-over-the-river-thames/)
+- [new zealand sights](https://travel.allwomenstalk.com/breathtaking-sights-of-new-zealand/)
+- [britain castles](https://travel.allwomenstalk.com/british-castles-full-of-history/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [7 Things I Love about NYC](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Countries That Were Once Portuguese Colonies ..."
-description: "Angola; Brazil; Cape Verde; Equatorial Guinea; Mozambique"
+title: "7 Countries That Were Once Portuguese Colonies"
+description: "Despite the extent of the Portuguese Empire, it is quite tricky to find whole countries that were once Portuguese colonies."
 url: "https://travel.allwomenstalk.com/countries-that-were-once-portuguese-colonies/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# 7 Countries That Were Once Portuguese Colonies ...
+# 7 Countries That Were Once Portuguese Colonies
 
 Despite the extent of the Portuguese Empire, it is quite tricky to find whole countries that were once Portuguese colonies. Many former Portuguese colonies have today, been subsumed into modern day countries, with some areas having had their borders and maps redrawn a number of times throughout the last three or four centuries. Whatever their current status, as former Portuguese colonies they still retain some distinctive Portuguese culture, especially in language, religion and food. Here are 7 interesting former Portuguese colonies.
 
@@ -42,18 +42,18 @@ It’s quite surprising that a country as small as Portugal could once have rule
 
 ## Related Posts
 
-- [world famous streets a to z](https://travel.allwomenstalk.com/most-famous-streets-in-the-world/)
-- [natural attractions in europe](https://travel.allwomenstalk.com/magnificent-natural-wonders-of-france/)
-- [cheap places to christmas shop](https://travel.allwomenstalk.com/fabulous-places-for-christmas-shopping-in-europe/)
-- [why is it rude to put elbows on table](https://travel.allwomenstalk.com/points-of-dining-etiquette-from-around-the-world/)
-- [most beautiful places in iran](https://travel.allwomenstalk.com/amazing-sights-in-iran/)
-- [mia jewelry aventura mall](https://travel.allwomenstalk.com/amazing-reasons-to-visit-miami/)
-- [most beautiful places in bolivia](https://travel.allwomenstalk.com/amazing-landscapes-of-bolivia/)
-- [traditions of mexican culture](https://travel.allwomenstalk.com/customs-and-traditions-of-mexico/)
-- [indian housewarming traditions](https://travel.allwomenstalk.com/customs-of-visiting-a-home-in-india/)
 - [world's best](https://travel.allwomenstalk.com/of-the-best-shops-in-the-world/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [most beautiful places in iran](https://travel.allwomenstalk.com/amazing-sights-in-iran/)
+- [why is it rude to put elbows on table](https://travel.allwomenstalk.com/points-of-dining-etiquette-from-around-the-world/)
+- [cheap places to christmas shop](https://travel.allwomenstalk.com/fabulous-places-for-christmas-shopping-in-europe/)
+- [world famous streets a to z](https://travel.allwomenstalk.com/most-famous-streets-in-the-world/)
+- [most beautiful places in bolivia](https://travel.allwomenstalk.com/amazing-landscapes-of-bolivia/)
+- [natural attractions in europe](https://travel.allwomenstalk.com/magnificent-natural-wonders-of-france/)
+- [indian housewarming traditions](https://travel.allwomenstalk.com/customs-of-visiting-a-home-in-india/)
+- [traditions of mexican culture](https://travel.allwomenstalk.com/customs-and-traditions-of-mexico/)
+- [mia jewelry aventura mall](https://travel.allwomenstalk.com/amazing-reasons-to-visit-miami/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
 
 ## Site Information
 

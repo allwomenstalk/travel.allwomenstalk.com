@@ -1,12 +1,12 @@
 ---
-title: "Stars Wars Travel on Planet Earth ..."
-description: "Ajim, Tunisia; Caserta, Italy; Twenty Mule Team Canyon, Death Valley, USA; Hardangerjøkulen Glacier, Norway; Mount Etna, Italy"
+title: "Stars Wars Travel on Planet Earth"
+description: "It’s rare that I plan a trip to the movies in advance but I am so excited to see one of the biggest movie releases in a decade I might pee my pants the…"
 url: "https://travel.allwomenstalk.com/stars-wars-travel-on-planet-earth/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# Stars Wars Travel on Planet Earth ...
+# Stars Wars Travel on Planet Earth
 
 It’s rare that I plan a trip to the movies in advance but I am so excited to see one of the biggest movie releases in a decade I might pee my pants the night before. December 18 2015 is the day the new Star Wars movie is unleashed on Earth. One of the things I will look out for is the filming locations. – Because I am a Star Wars fan AND travel nut. Let’s get in the mood for the new movie with a tour of Star Wars movie filming locations – past and present.
 
@@ -164,18 +164,18 @@ Are you are excited for the release of the movie?
 
 ## Related Posts
 
-- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
 - [santa the barbarian snowpocalypse](https://travel.allwomenstalk.com/santas-rivals-around-the-world/)
-- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
-- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
 - [can an ulcer burst like downton abbey](https://movies.allwomenstalk.com/questions-we-want-answered-by-the-downton-abbey-finale/)
 - [bones vincent nigel murray death episode](https://movies.allwomenstalk.com/tv-deaths-that-left-us-heartbroken/)
-- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
-- [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
 - [squashed baby head meme](https://parenting.allwomenstalk.com/you-have-to-see-these-rice-ball-babies/)
+- [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
+- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
+- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
+- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
+- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
 - [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [8 Iconic Travel Trips to Help You on Adventures ar...](https://travel.allwomenstalk.com/iconic-travel-trips/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [8 Iconic Travel Trips to Help You on Adventures around the Globe](https://travel.allwomenstalk.com/iconic-travel-trips/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Interesting Facts about the Northern Lights ..."
-description: "Aurora Borealis Predictions; Inuit Beliefs and Legends; The Range of the Northern Lights; Northern Lights on Other Planets"
+title: "7 Interesting Facts about the Northern Lights"
+description: "Many now known facts about the Northern Lights used to be considered as the \"work of the gods\" in olden times."
 url: "https://travel.allwomenstalk.com/interesting-facts-about-the-northern-lights/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# 7 Interesting Facts about the Northern Lights ...
+# 7 Interesting Facts about the Northern Lights
 
 Many now known facts about the Northern Lights used to be considered as the "work of the gods" in olden times. What with science reaching farther than ever in explaining many strange phenomena, interesting discoveries have emerged that might be quite surprising. I’ve collected here some of the most fascinating facts about the Northern Lights that tell us more about their true nature, but also about their mysterious side.
 
@@ -51,17 +51,17 @@ Sources:
 ## Related Posts
 
 - [the grinch references](https://movies.allwomenstalk.com/funny-facts-about-the-grinch-that-stole-christmas/)
-- [pyramids closer to dinosaurs](https://lifestyle.allwomenstalk.com/puzzling-facts-about-time/)
-- [american horror story facts](https://movies.allwomenstalk.com/facts-about-american-horror-story-you-have-to-know/)
-- [define facial dysmorphia](https://health.allwomenstalk.com/need-to-know-facts-about-facial-dysmorphia/)
-- [pebble clouds](https://lifestyle.allwomenstalk.com/facts-about-cloud-formations-you-might-not-know-of/)
 - [polar bears information and facts](https://lifestyle.allwomenstalk.com/interesting-facts-about-polar-bears/)
-- [realmushrooms](https://lifestyle.allwomenstalk.com/magical-wild-mushrooms-you-wont-believe-are-real/)
-- [why are spider webs a popular christmas decoration...](https://lifestyle.allwomenstalk.com/interesting-facts-about-christmas-that-you-didnt-know/)
+- [why are spider webs a popular christmas decoration in poland?](https://lifestyle.allwomenstalk.com/interesting-facts-about-christmas-that-you-didnt-know/)
+- [pebble clouds](https://lifestyle.allwomenstalk.com/facts-about-cloud-formations-you-might-not-know-of/)
 - [christmas facts about reindeer](https://lifestyle.allwomenstalk.com/fascinating-facts-about-reindeer/)
+- [american horror story facts](https://movies.allwomenstalk.com/facts-about-american-horror-story-you-have-to-know/)
 - [do any mythical creatures exist](https://lifestyle.allwomenstalk.com/mythical-creatures-that-actually-existed/)
-- [7 Scariest Natural Phenomena ...](https://lifestyle.allwomenstalk.com/scariest-natural-phenomena/)
-- [10 Interesting Geography Facts ...](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [pyramids closer to dinosaurs](https://lifestyle.allwomenstalk.com/puzzling-facts-about-time/)
+- [realmushrooms](https://lifestyle.allwomenstalk.com/magical-wild-mushrooms-you-wont-believe-are-real/)
+- [define facial dysmorphia](https://health.allwomenstalk.com/need-to-know-facts-about-facial-dysmorphia/)
+- [7 Scariest Natural Phenomena](https://lifestyle.allwomenstalk.com/scariest-natural-phenomena/)
+- [10 Interesting Geography Facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
 
 ## Site Information
 

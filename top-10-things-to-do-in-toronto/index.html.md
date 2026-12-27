@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Fun Things to do in Toronto ..."
-description: "CN Tower; Art Gallery of Ontario; Royal Ontario Museum; St. Lawrence Market; Distillery District"
+title: "Top 10 Fun Things to do in Toronto"
+description: "Wondering what the top 10 things to do in Toronto are? Got your passports or enhanced driver’s license?"
 url: "https://travel.allwomenstalk.com/top-10-things-to-do-in-toronto/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Top 10 Fun Things to do in Toronto ...
+# Top 10 Fun Things to do in Toronto
 
 Wondering what the **top 10 things to do in Toronto** are? Got your passports or enhanced driver’s license? Ready to take on the road? Well, if you’re planning to go somewhere new, why not give Toronto a try? Affectionately called TO by locals in southern Ontario, this city is one place to definitely put on your bucket list. Here are the **top 10 things to do in Toronto**, whether you’re in town for the first time or the tenth time.
 
@@ -76,18 +76,18 @@ When visiting TO, start with an open air bus tour. Any of them are excellent and
 
 ## Related Posts
 
-- [quirky date ideas](https://love.allwomenstalk.com/offbeat-date-ideas/)
-- [good couple activities](https://love.allwomenstalk.com/fun-things-for-couples-to-do-together/)
+- [things to entertain yourself](https://lifestyle.allwomenstalk.com/fun-ways-to-entertain-yourself-when-bored/)
+- [things to do when you're lonely](https://lifestyle.allwomenstalk.com/things-to-do-when-youre-feeling-lonely/)
+- [ideas for long weekend getaways](https://travel.allwomenstalk.com/fun-ideas-for-a-weekend-getaway/)
 - [things to do on your phone when bored](https://lifestyle.allwomenstalk.com/things-to-do-when-youre-bored/)
 - [latin dancing nyc](https://music.allwomenstalk.com/learn-salsa-for-free-in-new-york-city/)
-- [2 people challenges](https://teen.allwomenstalk.com/challenges-to-do-with-friends/)
+- [good couple activities](https://love.allwomenstalk.com/fun-things-for-couples-to-do-together/)
 - [what to do on your 30th birthday](https://lifestyle.allwomenstalk.com/ways-to-celebrate-your-30th-birthday/)
-- [ideas for long weekend getaways](https://travel.allwomenstalk.com/fun-ideas-for-a-weekend-getaway/)
-- [things to do when you're lonely](https://lifestyle.allwomenstalk.com/things-to-do-when-youre-feeling-lonely/)
+- [quirky date ideas](https://love.allwomenstalk.com/offbeat-date-ideas/)
 - [road trip date ideas](https://travel.allwomenstalk.com/fun-things-to-do-on-a-road-trip-with-your-partner/)
-- [things to entertain yourself](https://lifestyle.allwomenstalk.com/fun-ways-to-entertain-yourself-when-bored/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [2 people challenges](https://teen.allwomenstalk.com/challenges-to-do-with-friends/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
 
 ## Site Information
 

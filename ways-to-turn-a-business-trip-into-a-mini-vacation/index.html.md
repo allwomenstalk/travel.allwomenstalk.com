@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Turn a Business Trip into a Mini Vacation ..."
-description: "Stay for the Weekend; Exercise; Bring Your Friend or Your Family; Catch up on Your Reading; Take Advantage of the Stopovers"
+title: "7 Ways to Turn a Business Trip into a Mini Vacation"
+description: "For those who don’t travel on business, it might seem glamorous, but when it’s a regular occurrence, it is no different to the daily grind without travel…"
 url: "https://travel.allwomenstalk.com/ways-to-turn-a-business-trip-into-a-mini-vacation/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Turn a Business Trip into a Mini Vacation ...
+# 7 Ways to Turn a Business Trip into a Mini Vacation
 
 For those who don’t travel on business, it might seem glamorous, but when it’s a regular occurrence, it is no different to the daily grind without travel – that is unless you know the ways to turn a business trip into a mini vacation. When your trip is a little longer than just getting off the plane, straight to the office for a meeting and then back on the plane home, take advantage of the great opportunities travel presents. Try these ways to turn a business trip into a mini vacation the next time you’re heading out of town.
 
@@ -42,18 +42,18 @@ If you see business trips as a chore, they will be. If you see them as a great w
 
 ## Related Posts
 
+- [what cruise line offers free alcohol](https://travel.allwomenstalk.com/ways-to-score-a-free-drink-on-your-travels/)
+- [hotel discount hacks](https://money.allwomenstalk.com/hotel-hacks-to-help-you-save-on-your-next-trip/)
+- [idyllic holidays](https://travel.allwomenstalk.com/ways-to-bring-paradise-home-after-an-idyllic-vacation/)
+- [luluelemon](https://fashion.allwomenstalk.com/this-is-what-you-need-to-wear-the-next-time-you-go-to-the-airport/)
+- [low budget high rollers](https://travel.allwomenstalk.com/how-to-fly-high-in-vegas-on-a-low-rollers-budget/)
 - [inspire staycation card](https://travel.allwomenstalk.com/cant-afford-a-vacation-then-take-a-special-staycation-with-these-trusted-tips/)
+- [best travel foods to pack](https://food.allwomenstalk.com/heres-what-to-pack-so-you-can-eat-well-on-your-road-trip/)
+- [beach vacation hacks](https://travel.allwomenstalk.com/vacation-hacks-for-better-beach-days/)
 - [vaycay hat](https://travel.allwomenstalk.com/taking-a-vaycay-beach-essentials-to-pack-in-your-bag/)
 - [disney world infographic](https://travel.allwomenstalk.com/make-your-disney-vacation-unforgettable-with-these-handy-infographics/)
-- [low budget high rollers](https://travel.allwomenstalk.com/how-to-fly-high-in-vegas-on-a-low-rollers-budget/)
-- [idyllic holidays](https://travel.allwomenstalk.com/ways-to-bring-paradise-home-after-an-idyllic-vacation/)
-- [hotel discount hacks](https://money.allwomenstalk.com/hotel-hacks-to-help-you-save-on-your-next-trip/)
-- [what cruise line offers free alcohol](https://travel.allwomenstalk.com/ways-to-score-a-free-drink-on-your-travels/)
-- [beach vacation hacks](https://travel.allwomenstalk.com/vacation-hacks-for-better-beach-days/)
-- [luluelemon](https://fashion.allwomenstalk.com/this-is-what-you-need-to-wear-the-next-time-you-go-to-the-airport/)
-- [best travel foods to pack](https://food.allwomenstalk.com/heres-what-to-pack-so-you-can-eat-well-on-your-road-trip/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Awesome Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Awesome Ways to Travel on a Budget](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
 
 ## Site Information
 

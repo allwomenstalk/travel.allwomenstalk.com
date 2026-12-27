@@ -1,12 +1,12 @@
 ---
-title: "10 Cities to Visit This Year ..."
-description: "New York, USA; Tangier, Morocco; Tel Aviv, Israel; Wellington, New Zealand; Valencia, Spain"
+title: "10 Cities to Visit This Year"
+description: "We all love a holiday, right?"
 url: "https://travel.allwomenstalk.com/10-cities-to-visit-this-year/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 10 Cities to Visit This Year ...
+# 10 Cities to Visit This Year
 
 We all love a holiday, right? When lists of places to visit are published it always contains lots of far-off places we can only dream of and there’s always way too many. Leaving the country is something beyond the means for many of us so I guess we just have to keep on dreaming. Well, here we go; here’s the list of cities chosen as the places to visit in 2011.
 
@@ -58,18 +58,18 @@ Top Photo Credit: [L.Brumm Photography and Design](https://www.flickr.com/photos
 
 ## Related Posts
 
-- [8 US Cities I'd like to Visit ...](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
-- [8 Things I Want to See in Paris …](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
 - [american towns with english names](https://travel.allwomenstalk.com/places-in-the-usa-named-after-british-towns/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [7 Things to See in London](https://travel.allwomenstalk.com/things-to-see-in-london/)
 - [buddhist temples around the world](https://travel.allwomenstalk.com/amazing-and-revered-buddhist-temples/)
-- [7 Things to See in London ...](https://travel.allwomenstalk.com/things-to-see-in-london/)
+- [famous french chateau](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
+- [7 Most Amazing European Capitals](https://travel.allwomenstalk.com/most-amazing-european-capitals/)
+- [8 US Cities I'd like to Visit](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
+- [8 Things I Want to See in Paris](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
 - [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
 - [7 wonders of egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [famous french chateau](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
-- [7 Most Amazing European Capitals ...](https://travel.allwomenstalk.com/most-amazing-european-capitals/)
-- [10 Retro Places to Visit ...](https://travel.allwomenstalk.com/retro-places-to-visit/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [10 Retro Places to Visit](https://travel.allwomenstalk.com/retro-places-to-visit/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
 
 ## Site Information
 

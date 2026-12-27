@@ -1,12 +1,12 @@
 ---
-title: "10 Places to Avoid the Olympics in London ..."
-description: "The Horniman Museum; Chelsea Physic Garden; Hampstead; Brick Lane; Geffrye Museum"
+title: "10 Places to Avoid the Olympics in London"
+description: "The 2012 London Olympics is great news for the UK, but it does mean that the very busy capital city is going to be even more crowded."
 url: "https://travel.allwomenstalk.com/places-to-avoid-the-olympics-in-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Places to Avoid the Olympics in London ...
+# 10 Places to Avoid the Olympics in London
 
 The 2012 London Olympics is great news for the UK, but it does mean that the very busy capital city is going to be even more crowded. If you are going to be in the city you may well be gripped by games fever, but you may also be overwhelmed by it all and want places where you can escape everything about the London Olympics. Everyone knows about the iconic sights of London, but these too will attract extra attention as visitors attending events of the London Olympics will undoubtedly be sightseeing inbetween times. London is full of interesting little known places that don’t attract crowds so here are 10 Places to Avoid the Olympics in London:
 
@@ -52,22 +52,20 @@ If you don’t mind a bit of a trip on the tube, Kew Gardens is the perfect retr
 
 London really doesn’t have to be all about the main sights that everyone knows. Escape the 2012 Olympics by discovering some of the city’s little known sights, and some of London’s best kept secrets.
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/13721973835101017/)
-
 ## Related Posts
 
-- [10 Places of Interest in NY Everyone Should See .....](https://travel.allwomenstalk.com/places-of-interest-in-ny-everyone-should-see/)
+- [10 Places of Interest in NY Everyone Should See](https://travel.allwomenstalk.com/places-of-interest-in-ny-everyone-should-see/)
 - [annabelle's ice cream portsmouth](https://travel.allwomenstalk.com/top-places-for-ice-cream-in-america/)
-- [8 Most Expensive Cities in the World 2012 ...](https://travel.allwomenstalk.com/most-expensive-cities-in-the-world/)
-- [caverns of sonora facts](https://travel.allwomenstalk.com/great-places-to-go-in-texas/)
-- [cool places in asia](https://travel.allwomenstalk.com/incredible-must-see-places-in-asia/)
 - [tantalizing turkish](https://travel.allwomenstalk.com/tantalising-places-to-visit-in-turkey/)
 - [us states with most national parks](https://travel.allwomenstalk.com/of-the-best-us-national-parks/)
+- [cool places in asia](https://travel.allwomenstalk.com/incredible-must-see-places-in-asia/)
 - [warsaw sights to see](https://travel.allwomenstalk.com/warsaw-sights-everyone-has-got-to-see/)
-- [7 Endangered American Landmarks ...](https://travel.allwomenstalk.com/endangered-american-landmarks/)
 - [attraction in moscow](https://travel.allwomenstalk.com/marvelous-moscow-attractions/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
-- [8 Things to do in Boston ...](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
+- [8 Most Expensive Cities in the World 2012](https://travel.allwomenstalk.com/most-expensive-cities-in-the-world/)
+- [7 Endangered American Landmarks](https://travel.allwomenstalk.com/endangered-american-landmarks/)
+- [caverns of sonora facts](https://travel.allwomenstalk.com/great-places-to-go-in-texas/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [8 Things to do in Boston](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
 
 ## Site Information
 

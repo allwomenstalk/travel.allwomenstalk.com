@@ -1,12 +1,12 @@
 ---
-title: "8 Mystical Places ..."
-description: "Troy; Avalon; Karakorum; Valley of the Kings; Shambhala"
+title: "8 Mystical Places"
+description: "Sometimes you hear a place name and you close your eyes and you are there, all from the comforts of your armchair."
 url: "https://travel.allwomenstalk.com/8-mystical-places/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Mystical Places ...
+# 8 Mystical Places
 
 Sometimes you hear a place name and you close your eyes and you are there, all from the comforts of your armchair. The names are places of myth, fable, legend and reality and their stories are usually pretty well known. Here are 7 mystical places to whisk you away from the cares of everyday life. Grab a coffee, read on and be transported to a land far, far, away...
 
@@ -82,18 +82,18 @@ Top Photo Credit: [Digital Lady Syd](https://www.flickr.com/photos/sydjohnson/70
 
 ## Related Posts
 
-- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
-- [10 Top Places for Afternoon Tea in London ...](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
 - [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
-- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
+- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
 - [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
-- [10 Fabulous Festivals Happening in February 2012 ....](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
-- [8 Places to Visit in the Far East ...](https://travel.allwomenstalk.com/places-to-visit-in-the-far-east/)
+- [10 Fabulous Festivals Happening in February 2012](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [10 Top Places for Afternoon Tea in London](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
+- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
+- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [8 Places to Visit in the Far East](https://travel.allwomenstalk.com/places-to-visit-in-the-far-east/)
 
 ## Site Information
 

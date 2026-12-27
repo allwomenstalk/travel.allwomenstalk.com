@@ -1,12 +1,12 @@
 ---
-title: "7 Destinations for Horror Movie Fans ..."
-description: "The Isle of Skye and Plockton, Scotland (from the Wicker Man); Bishops Park, England (from the Omen); The Stanley Hotel, USA (from the Shining)"
+title: "7 Destinations for Horror Movie Fans"
+description: "I think sometimes it’s fun to have a theme to your travel and if you’re a fan of things that make you scream and get your heart racing, there are some…"
 url: "https://travel.allwomenstalk.com/destinations-for-horror-movie-fans/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Destinations for Horror Movie Fans ...
+# 7 Destinations for Horror Movie Fans
 
 I think sometimes it’s fun to have a theme to your travel and if you’re a fan of things that make you scream and get your heart racing, there are some great destinations for horror movie fans. It should follow that the locations where movies were made are just as creepy as the movie and be so evocative as to rekindle the emotions that a good horrorfest gives rise to. So many movies are shot in studios these days because they require special effects, but there are destinations for horror movie fans featured in some classic and creepy box office hits.
 
@@ -56,18 +56,18 @@ If these destinations where horror movies were filmed don’t inspire you becaus
 
 ## Related Posts
 
-- [soelunking](https://travel.allwomenstalk.com/spectacular-spelunking-adventures-to-find-your-inner-cave-girl/)
-- [honeymoon in tunisia](https://travel.allwomenstalk.com/relaxing-honeymoon-destinations/)
-- [best luxury destinations](https://travel.allwomenstalk.com/luxury-destinations-when-you-want-to-splurge-on-a-vacation/)
-- [best places to visit after high school graduation](https://teen.allwomenstalk.com/unforgettable-ideas-for-a-senior-trip/)
-- [why travelling is overrated](https://travel.allwomenstalk.com/worldwide-destinations-that-are-overrated/)
-- [usa backpacking](https://travel.allwomenstalk.com/best-backpacking-loops-in-the-usa/)
-- [why should i visit austria](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-austria-on-your-next-vacation/)
 - [krubera cave](https://travel.allwomenstalk.com/cool-caves-for-cave-divers/)
-- [travel tours for couples](https://travel.allwomenstalk.com/fun-trips-to-take-with-other-couples/)
+- [usa backpacking](https://travel.allwomenstalk.com/best-backpacking-loops-in-the-usa/)
+- [honeymoon in tunisia](https://travel.allwomenstalk.com/relaxing-honeymoon-destinations/)
+- [soelunking](https://travel.allwomenstalk.com/spectacular-spelunking-adventures-to-find-your-inner-cave-girl/)
 - [eco friendly beach](https://travel.allwomenstalk.com/of-the-worlds-best-eco-friendly-beaches/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
+- [best places to visit after high school graduation](https://teen.allwomenstalk.com/unforgettable-ideas-for-a-senior-trip/)
+- [why should i visit austria](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-austria-on-your-next-vacation/)
+- [best luxury destinations](https://travel.allwomenstalk.com/luxury-destinations-when-you-want-to-splurge-on-a-vacation/)
+- [travel tours for couples](https://travel.allwomenstalk.com/fun-trips-to-take-with-other-couples/)
+- [why travelling is overrated](https://travel.allwomenstalk.com/worldwide-destinations-that-are-overrated/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [Top 7 Vacation Spots](https://travel.allwomenstalk.com/top-7-vacation-spots/)
 
 ## Site Information
 

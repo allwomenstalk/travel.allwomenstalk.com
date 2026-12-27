@@ -1,12 +1,12 @@
 ---
-title: "8 US Cities I'd like to Visit ..."
-description: "Dallas; San Francisco; Seattle; Portland; Baltimore"
+title: "8 US Cities I'd like to Visit"
+description: "I haven’t yet had the opportunity to visit the United States, though when watching TV I often see some beautiful scenery and think it would be a lovely…"
 url: "https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 US Cities I'd like to Visit ...
+# 8 US Cities I'd like to Visit
 
 I haven’t yet had the opportunity to visit the United States, though when watching TV I often see some beautiful scenery and think it would be a lovely country to visit. I’m a city girl though, and would love to visit some of the very different cities in the US. Here are eight places I’d like to see one day.
 
@@ -46,18 +46,18 @@ Since the US is such a vast country, I’ll never manage to visit that much of i
 
 ## Related Posts
 
-- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [8 Things I Want to See in Paris](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
 - [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
-- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
-- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
-- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [8 Things I Want to See in Paris …](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
 - [7 wonders of egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
 - [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [8 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy/)
+- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
+- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
+- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [8 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy/)
 
 ## Site Information
 

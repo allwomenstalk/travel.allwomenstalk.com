@@ -1,12 +1,12 @@
 ---
-title: "5 Must-see Places in Kiev ..."
-description: "Kiev Pechersk Lavra; Saint Sophia Cathedral; Babyn Jar; The National Museum of Chernobyl; Khreshchatyk Street"
+title: "5 Must-see Places in Kiev"
+description: "Most people, when they think of interesting cities to visit, wouldn’t put Kiev at the top of their list."
 url: "https://travel.allwomenstalk.com/must-see-places-in-kiev/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 5 Must\-see Places in Kiev ...
+# 5 Must\-see Places in Kiev
 
 Most people, when they think of interesting cities to visit, wouldn’t put Kiev at the top of their list. The city probably wouldn’t make the list at all, in fact. However, the Ukrainian capital is well worth visiting. With a history dating back to the fifth century, it’s one of the oldest centers of civilization in Eastern Europe.
 
@@ -60,16 +60,16 @@ Over weekends Kreshchatyk Street becomes a pedestrians-only street, closed to tr
 
 - [holi places in india](https://travel.allwomenstalk.com/awesome-places-to-celebrate-holi-in-india-in/)
 - [happy mothers day afternoon tea](https://lifestyle.allwomenstalk.com/best-afternoon-teas-in-the-uk-for-mothers-day/)
-- [Top 10 Literary Walking Tours of the World ...](https://travel.allwomenstalk.com/top-literary-walking-tours-of-the-world/)
-- [In Her Footsteps - Navigating Vatican City's Wonde...](https://allwomenstalk.com/vatican-city-travel-guide/)
-- [Top 10 Restaurants in the World in 2019 ...](https://food.allwomenstalk.com/top-restaurants-in-the-world-in/)
-- [30 Rome’s Most Significant Architectural Sights …](https://travel.allwomenstalk.com/rome-architectural-sights/)
-- [The Most Incredible Lakes in the World That You Ha...](https://travel.allwomenstalk.com/the-most-incredible-lakes-in-the-world-that-you-have-to-see-before-you-die/)
-- [Top 5 Must-Visit Historical Sites in Dunkirk and I...](https://allwomenstalk.com/dunkirk-must-visit-historical-sites/)
-- [Trend-Setting Restaurants in Rome You Can't Miss …](https://food.allwomenstalk.com/fashionable-restaurants-rome/)
-- [10 Best Architectural Marvels That Define the USA ...](https://travel.allwomenstalk.com/best-buildings-usa/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [7 Things to See in London ...](https://travel.allwomenstalk.com/things-to-see-in-london/)
+- [The Most Incredible Lakes in the World That You Have to See before You Die](https://travel.allwomenstalk.com/the-most-incredible-lakes-in-the-world-that-you-have-to-see-before-you-die/)
+- [Top 10 Literary Walking Tours of the World](https://travel.allwomenstalk.com/top-literary-walking-tours-of-the-world/)
+- [Top 10 Restaurants in the World in 2019](https://food.allwomenstalk.com/top-restaurants-in-the-world-in/)
+- [10 Best Architectural Marvels That Define the USA Skyline](https://travel.allwomenstalk.com/best-buildings-usa/)
+- [In Her Footsteps - Navigating Vatican City's Wonders with Confidence and Grace](https://allwomenstalk.com/vatican-city-travel-guide/)
+- [Top 5 Must-Visit Historical Sites in Dunkirk and Its Surroundings](https://allwomenstalk.com/dunkirk-must-visit-historical-sites/)
+- [30 Rome’s Most Significant Architectural Sights](https://travel.allwomenstalk.com/rome-architectural-sights/)
+- [Trend-Setting Restaurants in Rome You Can't Miss](https://food.allwomenstalk.com/fashionable-restaurants-rome/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to See in London](https://travel.allwomenstalk.com/things-to-see-in-london/)
 
 ## Site Information
 

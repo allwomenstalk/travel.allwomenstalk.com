@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Traveling Light ..."
-description: "Pick the Right Luggage; Set Limits; Wash and Dry; Choose Smart; Make a List"
+title: "7 Tips for Traveling Light"
+description: "I love to travel but at the same time I hate it … because of the dreaded packing process. I am really horrible about over packing."
 url: "https://travel.allwomenstalk.com/7-tips-for-traveling-light/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 7 Tips for Traveling Light ...
+# 7 Tips for Traveling Light
 
 I love to travel but at the same time I hate it … because of the dreaded packing process. I am really horrible about over packing. Like, I can manage to fill an entire ginormous suitcase to take a weekend trip to see my parents … who live all of four hours away. It's insane. I've gotten a little better – going there. When it comes to going anywhere else, I still tend to pack everything plus the kitchen sink. I need to learn to travel lighter. If you do too, then you might find these tips for traveling light as useful as I did.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [AlicePalice](https://www.flickr.com/photos/alicespix/26834246
 
 ## Related Posts
 
-- [7 Tips for First-Time Backpacking ...](https://travel.allwomenstalk.com/tips-for-first-time-backpacking/)
-- [7 Awesome Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
 - [hotel evaluation](https://travel.allwomenstalk.com/ways-to-evaluate-a-good-hotel-for-a-vacation/)
+- [7 Awesome Ways to Travel on a Budget](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
+- [7 Tips for First-Time Backpacking](https://travel.allwomenstalk.com/tips-for-first-time-backpacking/)
+- [7 Travel Tips You Should Know](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
+- [7 Tips to Book a Cheap Flight](https://travel.allwomenstalk.com/7-tips-to-book-a-cheap-flight/)
+- [8 Ways to Travel Light](https://travel.allwomenstalk.com/ways-to-travel-light/)
 - [what to bring on honeymoon](https://wedding.allwomenstalk.com/essential-items-to-take-on-your-honeymoon/)
-- [7 Items to Keep in Your Hand Luggage ...](https://travel.allwomenstalk.com/items-to-keep-in-your-hand-luggage/)
-- [10 Ways to Spend $1 around the World ...](https://travel.allwomenstalk.com/ways-to-spend-1-around-the-world/)
-- [7 Travel Tips You Should Know ...](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
-- [7 Tips to Book a Cheap Flight ...](https://travel.allwomenstalk.com/7-tips-to-book-a-cheap-flight/)
-- [8 Ways to Travel Light ...](https://travel.allwomenstalk.com/ways-to-travel-light/)
 - [train travel safety tips](https://travel.allwomenstalk.com/tips-for-safe-travel-by-train/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips to Help You Pack for Your Holiday ...](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
+- [7 Items to Keep in Your Hand Luggage](https://travel.allwomenstalk.com/items-to-keep-in-your-hand-luggage/)
+- [10 Ways to Spend $1 around the World](https://travel.allwomenstalk.com/ways-to-spend-1-around-the-world/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips to Help You Pack for Your Holiday](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
 
 ## Site Information
 

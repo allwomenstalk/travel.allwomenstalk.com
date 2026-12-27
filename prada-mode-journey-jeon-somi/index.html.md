@@ -1,9 +1,9 @@
 ---
 title: "Why Jeon Somi and Prada Mode Are a Match Made in Style Heaven"
-description: "A Love Letter to Nature: The Setting of Inujima; The Fashion Essentials: Highlighting Prada's Touch; Jeon Somi: The Perfect Muse"
+description: "In the heart of Japan’s Inujima Island, an evocative narrative unfolds."
 url: "https://travel.allwomenstalk.com/prada-mode-journey-jeon-somi/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2025-06-09"
 ---
 
 # Why Jeon Somi and Prada Mode Are a Match Made in Style Heaven

@@ -1,12 +1,12 @@
 ---
-title: "10 General Requirements to Be Cabin Crew ..."
-description: "Passport; Age; Health; Education; Second Language"
+title: "10 General Requirements to Be Cabin Crew"
+description: "These days the requirements to be cabin crew are somewhat rigorous."
 url: "https://travel.allwomenstalk.com/general-requirements-to-be-cabin-crew/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 10 General Requirements to Be Cabin Crew ...
+# 10 General Requirements to Be Cabin Crew
 
 These days the requirements to be cabin crew are somewhat rigorous. It used to be that little girls dreamed of being an “air hostess” when they grew up, but today we don’t even use that term anymore, and there’s also a very good chance that your flight attendant will be male. If you dream of taking to the skies and working in a customer service role, check out these requirements to be cabin crew (they are general and not specific to any particular airline, and will vary according to carrier).
 
@@ -54,18 +54,18 @@ Whatever changes the profession has gone through in the last couple of decades h
 
 ## Related Posts
 
-- [mini vacay](https://travel.allwomenstalk.com/ways-to-turn-a-business-trip-into-a-mini-vacation/)
-- [idyllic holidays](https://travel.allwomenstalk.com/ways-to-bring-paradise-home-after-an-idyllic-vacation/)
-- [must haves for honeymoon](https://wedding.allwomenstalk.com/honeymoon-essentials-you-cannot-forget-to-pack/)
-- [low budget high rollers](https://travel.allwomenstalk.com/how-to-fly-high-in-vegas-on-a-low-rollers-budget/)
-- [our first getaway](https://travel.allwomenstalk.com/tips-for-your-first-vacation-as-a-couple/)
-- [luluelemon](https://fashion.allwomenstalk.com/this-is-what-you-need-to-wear-the-next-time-you-go-to-the-airport/)
 - [how to attract tourists](https://travel.allwomenstalk.com/ways-to-be-a-good-tourist/)
+- [must haves for honeymoon](https://wedding.allwomenstalk.com/honeymoon-essentials-you-cannot-forget-to-pack/)
 - [easy airport](https://travel.allwomenstalk.com/tips-for-a-smooth-and-easy-airport-experience/)
+- [our first getaway](https://travel.allwomenstalk.com/tips-for-your-first-vacation-as-a-couple/)
+- [mini vacay](https://travel.allwomenstalk.com/ways-to-turn-a-business-trip-into-a-mini-vacation/)
 - [what cruise line offers free alcohol](https://travel.allwomenstalk.com/ways-to-score-a-free-drink-on-your-travels/)
 - [hotel discount hacks](https://money.allwomenstalk.com/hotel-hacks-to-help-you-save-on-your-next-trip/)
-- [9 Ways to Stay Comfortable on a Long Flight ...](https://travel.allwomenstalk.com/9-ways-to-stay-comfortable-on-a-long-flight/)
-- [8 Tips to Survive a Long Plane Journey ...](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
+- [idyllic holidays](https://travel.allwomenstalk.com/ways-to-bring-paradise-home-after-an-idyllic-vacation/)
+- [luluelemon](https://fashion.allwomenstalk.com/this-is-what-you-need-to-wear-the-next-time-you-go-to-the-airport/)
+- [low budget high rollers](https://travel.allwomenstalk.com/how-to-fly-high-in-vegas-on-a-low-rollers-budget/)
+- [9 Ways to Stay Comfortable on a Long Flight](https://travel.allwomenstalk.com/9-ways-to-stay-comfortable-on-a-long-flight/)
+- [8 Tips to Survive a Long Plane Journey](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
 
 ## Site Information
 

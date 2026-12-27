@@ -1,12 +1,12 @@
 ---
-title: "7 Essential Things to do in London at Christmas ..."
-description: "Visit Winter Wonderland; Listen to Festive Music; Go Ice Skating; See the Christmas Lights; See a Pantomime"
+title: "7 Essential Things to do in London at Christmas"
+description: "The UK capital is fabulous any time of year, but the things to do in London at Christmas make it even more special and one of the greatest places to go…"
 url: "https://travel.allwomenstalk.com/essential-things-to-do-in-london-at-christmas/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Essential Things to do in London at Christmas ...
+# 7 Essential Things to do in London at Christmas
 
 The UK capital is fabulous any time of year, but the things to do in London at Christmas make it even more special and one of the greatest places to go in the festive season. London simply oozes Christmas. It lives, eats, and breathes Christmas. Everyone will find plenty of things to do in London at Christmas whether you want to shop or enjoy some traditional festive entertainments.
 
@@ -54,18 +54,18 @@ I have convinced myself I need to visit London at Christmas again so I’ll be m
 
 ## Related Posts
 
-- [winter family activities](https://parenting.allwomenstalk.com/fun-family-winter-activities-to-do-together/)
-- [fun classes for couples](https://love.allwomenstalk.com/fun-classes-couples-should-take-together/)
-- [fun things to do at night with a friend](https://lifestyle.allwomenstalk.com/ideas-for-a-fun-night-in-with-friends/)
 - [hobbies to find friends](https://lifestyle.allwomenstalk.com/hobbies-for-making-new-friends/)
-- [have fun with your friends](https://lifestyle.allwomenstalk.com/awesome-ways-to-have-fun-with-your-friends-when-youre-totally-broke/)
 - [christmas day ideas](https://lifestyle.allwomenstalk.com/fun-and-festive-christmas-activities/)
 - [out of the box date night ideas at home](https://love.allwomenstalk.com/out-of-the-box-date-ideas-that-make-the-evening-pop/)
+- [fun classes for couples](https://love.allwomenstalk.com/fun-classes-couples-should-take-together/)
+- [fun things to do at night with a friend](https://lifestyle.allwomenstalk.com/ideas-for-a-fun-night-in-with-friends/)
+- [holiday theme party](https://lifestyle.allwomenstalk.com/absolutely-adorable-holiday-party-themes-to-try/)
+- [have fun with your friends](https://lifestyle.allwomenstalk.com/awesome-ways-to-have-fun-with-your-friends-when-youre-totally-broke/)
+- [winter family activities](https://parenting.allwomenstalk.com/fun-family-winter-activities-to-do-together/)
 - [bucket list couples ideas](https://love.allwomenstalk.com/things-you-and-your-significant-other-should-put-on-your-couples-bucket-list/)
 - [how to entertain yourself](https://teen.allwomenstalk.com/ways-to-entertain-yourself-when-you-are-home-alone/)
-- [holiday theme party](https://lifestyle.allwomenstalk.com/absolutely-adorable-holiday-party-themes-to-try/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [7 Cool Things to do in Paris ...](https://travel.allwomenstalk.com/things-to-do-in-paris/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [7 Cool Things to do in Paris](https://travel.allwomenstalk.com/things-to-do-in-paris/)
 
 ## Site Information
 

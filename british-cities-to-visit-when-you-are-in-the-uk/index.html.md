@@ -1,12 +1,12 @@
 ---
-title: "7 British Cities to Visit when You Are in the UK ..."
-description: "London; Manchester; Cardiff; Edinburgh; Bath"
+title: "7 British Cities to Visit when You Are in the UK"
+description: "As a UK native, I can easily forgive tourists for thinking that British cities to visit begin and end with London."
 url: "https://travel.allwomenstalk.com/british-cities-to-visit-when-you-are-in-the-uk/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 British Cities to Visit when You Are in the UK ...
+# 7 British Cities to Visit when You Are in the UK
 
 As a UK native, I can easily forgive tourists for thinking that British cities to visit begin and end with London. Because, let’s face it, aside from ‘Shameless’, most TV shows and films revolve around the place! The UK is about much more than that, so there are multiple British cities to visit if you are heading over here. London is on the list, but it’s a shame to miss out on the other six!
 
@@ -56,18 +56,18 @@ I live on a teeny island, which is why I believe it’s possible to see much mor
 
 ## Related Posts
 
-- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
-- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
-- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
-- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
-- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
-- [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
-- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
-- [abandoned places in new orleans](https://travel.allwomenstalk.com/haunted-places-in-louisiana-to-scare-the-living-daylights-out-of-you/)
 - [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
+- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
+- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
+- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
 - [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
+- [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
+- [abandoned places in new orleans](https://travel.allwomenstalk.com/haunted-places-in-louisiana-to-scare-the-living-daylights-out-of-you/)
+- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
+- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

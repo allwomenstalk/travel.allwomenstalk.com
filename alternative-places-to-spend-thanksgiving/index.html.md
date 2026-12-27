@@ -1,12 +1,12 @@
 ---
-title: "7 Alternative Places to Spend Thanksgiving ..."
-description: "Turkey; Plymouth, England; Limerick, Ireland; Yam Island, Australia; Frobisher Bay, Canada"
+title: "7 Alternative Places to Spend Thanksgiving"
+description: "It’s traditional for families and friends to get together on the fourth Thursday of November, but if you’re hankering after something different, why not…"
 url: "https://travel.allwomenstalk.com/alternative-places-to-spend-thanksgiving/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Alternative Places to Spend Thanksgiving ...
+# 7 Alternative Places to Spend Thanksgiving
 
 It’s traditional for families and friends to get together on the fourth Thursday of November, but if you’re hankering after something different, why not try one of these alternative places to spend Thanksgiving. I’ve looked for places that are associated with the festival of Thanksgiving rather than just places in the US. Okay, so there might be some tenuous links but trust me they are there! If you’re looking for some very alternative places to spend Thanksgiving check these out!
 
@@ -56,18 +56,18 @@ Well, was that some food for thought? Will you ever venture forth to these alter
 
 ## Related Posts
 
-- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
-- [must see wyoming](https://travel.allwomenstalk.com/wonderful-attractions-of-wyoming-the-equality-state/)
-- [bardstown carriage rides](https://travel.allwomenstalk.com/attractions-in-kentucky-that-you-cant-afford-to-miss/)
 - [unusual shopping near me](https://travel.allwomenstalk.com/cutest-independent-shops-in-edinburgh-youll-love/)
-- [attractions in bath uk](https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/)
 - [christmas parade australia](https://travel.allwomenstalk.com/best-christmas-parades-around-the-world/)
-- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
-- [9 Gorgeous Places to See before You Die ...](https://travel.allwomenstalk.com/gorgeous-places-to-see-before-you-die/)
-- [hill towns italy](https://travel.allwomenstalk.com/wonderful-hilltop-towns-in-tuscany/)
+- [bardstown carriage rides](https://travel.allwomenstalk.com/attractions-in-kentucky-that-you-cant-afford-to-miss/)
+- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
+- [9 Gorgeous Places to See before You Die](https://travel.allwomenstalk.com/gorgeous-places-to-see-before-you-die/)
+- [must see wyoming](https://travel.allwomenstalk.com/wonderful-attractions-of-wyoming-the-equality-state/)
 - [strangest landscapes on earth](https://travel.allwomenstalk.com/of-the-most-incredible-other-worldly-landscapes-on-earth/)
-- [7 Fun Vacation Ideas ...](https://travel.allwomenstalk.com/fun-vacation-ideas/)
-- [7 Ways to Celebrate Fall ...](https://allwomenstalk.com/7-ways-to-celebrate-fall/)
+- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
+- [attractions in bath uk](https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/)
+- [hill towns italy](https://travel.allwomenstalk.com/wonderful-hilltop-towns-in-tuscany/)
+- [7 Fun Vacation Ideas](https://travel.allwomenstalk.com/fun-vacation-ideas/)
+- [7 Ways to Celebrate Fall](https://allwomenstalk.com/7-ways-to-celebrate-fall/)
 
 ## Site Information
 

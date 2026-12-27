@@ -1,12 +1,12 @@
 ---
-title: "7 Brilliant Literary Walks to Follow in the Footsteps of Greatness ..."
-description: "Bath, England; Paris, France; Melbourne, Australia; Stockholm, Sweden; Boston, USA"
+title: "7 Brilliant Literary Walks to Follow in the Footsteps of Greatness"
+description: "You can lose yourself in the deepest recesses of a book. Movies and TV can bring your favorite fictional characters to life."
 url: "https://travel.allwomenstalk.com/brilliant-literary-walks-to-follow-in-the-footsteps-of-greatness/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Brilliant Literary Walks to Follow in the Footsteps of Greatness ...
+# 7 Brilliant Literary Walks to Follow in the Footsteps of Greatness
 
 You can lose yourself in the deepest recesses of a book. Movies and TV can bring your favorite fictional characters to life. Or, you can travel in actuality to the places that inspired authors, places they lived, or places where their stories were played out.
 
@@ -56,18 +56,18 @@ Which author’s footsteps would you want to tread in? Do you have a favorite li
 
 ## Related Posts
 
-- [7 Literary Inspired Dates Bookworms Will Love ...](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
-- [You Won't Want to Sleep Once You Start Reading The...](https://books.allwomenstalk.com/you-wont-want-to-sleep-once-you-start-reading-these-mind-blowing-scifi-novels/)
-- [Celeb Autobiographies You Need on Your Coffee Tabl...](https://books.allwomenstalk.com/live-the-life-of-a-star-celeb-autobiographies-you-need-on-your-shelf/)
-- [Love the Divergent Series? then You'll Love These ...](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
-- [7 Struggles of Being a Bookworm ...](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
-- [7 Books to Read to Inspire You about Being a Woman...](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
-- [Want to Be a Writer? Here's How to Publish Your Ow...](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
+- [7 Thrilling Novels Gone Girl Fans Will Adore](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
+- [7 Struggles of Being a Bookworm](https://funny.allwomenstalk.com/struggles-of-being-a-bookworm/)
+- [7 Books to Read to Inspire You about Being a Woman in the Workplace](https://books.allwomenstalk.com/books-to-read-to-inspire-you-about-being-a-woman-in-the-workplace/)
 - [books every college student should read](https://books.allwomenstalk.com/essential-books-that-every-college-student-should-read/)
 - [literature classic romance novels](https://books.allwomenstalk.com/classic-books-about-love-every-girl-should-read-at-least-once/)
-- [7 Thrilling Novels Gone Girl Fans Will Adore ...](https://books.allwomenstalk.com/thrilling-novels-gone-girl-fans-will-adore/)
-- [5 Great Ideas for Bookworms ...](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
-- [7 Places to Find Writing Inspiration ...](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
+- [Want to Be a Writer? Here's How to Publish Your Own E-Book](https://books.allwomenstalk.com/want-to-be-a-writer-heres-how-to-publish-your-own-e-book/)
+- [7 Literary Inspired Dates Bookworms Will Love](https://love.allwomenstalk.com/literary-inspired-dates-bookworms-will-love/)
+- [Love the Divergent Series? then You'll Love These Books, Too](https://books.allwomenstalk.com/love-the-divergent-series-then-youll-love-these-books-too/)
+- [You Won't Want to Sleep Once You Start Reading These Mind Blowing Scifi Novels](https://books.allwomenstalk.com/you-wont-want-to-sleep-once-you-start-reading-these-mind-blowing-scifi-novels/)
+- [Celeb Autobiographies You Need on Your Coffee Table](https://books.allwomenstalk.com/live-the-life-of-a-star-celeb-autobiographies-you-need-on-your-shelf/)
+- [5 Great Ideas for Bookworms](https://allwomenstalk.com/5-great-ideas-for-bookworms/)
+- [7 Places to Find Writing Inspiration](https://allwomenstalk.com/7-places-to-find-writing-inspiration/)
 
 ## Site Information
 

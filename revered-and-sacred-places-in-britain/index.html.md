@@ -1,12 +1,12 @@
 ---
-title: "7 Revered and Sacred Places in Britain ..."
-description: "Canterbury Cathedral, Kent; Glastonbury Tor, Somerset; West Kennet Longbarrow, Wiltshire; Avebury Stone Circle"
+title: "7 Revered and Sacred Places in Britain"
+description: "I love living in a country that has such a massive breadth of history much of which we can still visit, and among some of the most fascinating sites are…"
 url: "https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Revered and Sacred Places in Britain ...
+# 7 Revered and Sacred Places in Britain
 
 I love living in a country that has such a massive breadth of history much of which we can still visit, and among some of the most fascinating sites are the sacred places in Britain. This country has seen it all when it comes to belief systems, from the worship of the elements by the earliest Brits, Druidism, Catholicism, the Reformation to today where our country is so culturally diverse that we have some large non-Christian worship buildings sitting alongside our traditional churches and cathedrals. But, the sacred sites in Britain are not restricted to religious buildings which you’ll find out if you carry on reading.
 
@@ -58,16 +58,16 @@ If you want to visit sacred places in Britain there are so many – even if you 
 
 - [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
 - [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
-- [places i should visit before i die](https://travel.allwomenstalk.com/places-you-must-visit-before-you-die/)
-- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
 - [traditional art examples](https://travel.allwomenstalk.com/places-to-see-folk-art-around-the-world/)
-- [loreal paris riche le stylo plum](https://travel.allwomenstalk.com/geological-formations-that-you-must-see-to-believe/)
-- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
-- [driest part of australia](https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/)
-- [surreal places on earth](https://travel.allwomenstalk.com/seriously-surreal-places-to-visit/)
 - [is living in london worth it](https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/)
-- [8 Mystical Places ...](https://travel.allwomenstalk.com/8-mystical-places/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
+- [surreal places on earth](https://travel.allwomenstalk.com/seriously-surreal-places-to-visit/)
+- [driest part of australia](https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/)
+- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
+- [places i should visit before i die](https://travel.allwomenstalk.com/places-you-must-visit-before-you-die/)
+- [loreal paris riche le stylo plum](https://travel.allwomenstalk.com/geological-formations-that-you-must-see-to-believe/)
+- [8 Mystical Places](https://travel.allwomenstalk.com/8-mystical-places/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
 
 ## Site Information
 

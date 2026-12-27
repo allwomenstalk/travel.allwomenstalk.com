@@ -1,12 +1,12 @@
 ---
-title: "7 Green Hotels in the USA for Eco-tourists ..."
-description: "Montage Deer Valley, Park City, Utah; The Lenox Hotel, Boston, Massachusetts; Holiday Inn Express Inverness, Lecanto, Florida"
+title: "7 Green Hotels in the USA for Eco-tourists"
+description: "I have been glad to read that sustainable travel is growing in popularity among Americans and this means the number of green hotels in the US is also…"
 url: "https://travel.allwomenstalk.com/green-hotels-in-the-usa-for-eco-tourists/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Green Hotels in the USA for Eco\-tourists ...
+# 7 Green Hotels in the USA for Eco\-tourists
 
 I have been glad to read that sustainable travel is growing in popularity among Americans and this means the number of green hotels in the US is also increasing. As well as beautiful locations and excellent facilities, environmentally-conscious travelers look for energy-efficient accommodation with towel and linen reuse programs, water-efficient bathrooms, recycling bins and use of local produce and products. If this sounds right up your street, here are some of the best green hotels in the US.
 
@@ -56,18 +56,18 @@ It’s becoming easier to find green hotels in the US and rest assured, they are
 
 ## Related Posts
 
-- [remote islands to visit](https://travel.allwomenstalk.com/gorgeous-remote-islands-to-visit/)
-- [7 Travel Anniversaries to Celebrate in 2014 ...](https://travel.allwomenstalk.com/travel-anniversaries-to-celebrate-in/)
-- [wild weekend escapes](https://travel.allwomenstalk.com/best-us-cities-for-a-wild-weekend/)
+- [46 Beach Inspirations You've Got to See](https://travel.allwomenstalk.com/beach-inspirations-youve-got-to-see/)
+- [7 U.S. Beaches to Inspire Your Next Vacation](https://travel.allwomenstalk.com/u-s-beaches-to-inspire-your-next-vacation/)
 - [life changing vacations](https://travel.allwomenstalk.com/life-changing-getaways-youll-remember-forever/)
-- [7 Offbeat Hotels Quirky Girls Should Book into Now...](https://travel.allwomenstalk.com/of-the-most-uncanny-hotels-in-the-world/)
+- [7 Travel Anniversaries to Celebrate in 2014](https://travel.allwomenstalk.com/travel-anniversaries-to-celebrate-in/)
+- [remote islands to visit](https://travel.allwomenstalk.com/gorgeous-remote-islands-to-visit/)
+- [wild weekend escapes](https://travel.allwomenstalk.com/best-us-cities-for-a-wild-weekend/)
+- [7 Offbeat Hotels Quirky Girls Should Book into Now](https://travel.allwomenstalk.com/of-the-most-uncanny-hotels-in-the-world/)
 - [best tahiti island](https://travel.allwomenstalk.com/islands-in-tahiti-to-explore/)
-- [7 U.S. Beaches to Inspire Your Next Vacation ...](https://travel.allwomenstalk.com/u-s-beaches-to-inspire-your-next-vacation/)
 - [england student trips](https://travel.allwomenstalk.com/epic-trips-for-students-in-the-uk/)
-- [50 Beautiful Places That Will Fill You with Wander...](https://travel.allwomenstalk.com/beautiful-places-that-will-fill-you-with-wanderlust/)
-- [46 Beach Inspirations You've Got to See ...](https://travel.allwomenstalk.com/beach-inspirations-youve-got-to-see/)
-- [7 Places to Travel on a Budget ...](https://travel.allwomenstalk.com/7-places-to-travel-on-a-budget/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [50 Beautiful Places That Will Fill You with Wanderlust](https://travel.allwomenstalk.com/beautiful-places-that-will-fill-you-with-wanderlust/)
+- [7 Places to Travel on a Budget](https://travel.allwomenstalk.com/7-places-to-travel-on-a-budget/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 
 ## Site Information
 

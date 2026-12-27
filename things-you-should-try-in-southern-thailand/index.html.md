@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Should Try in Southern Thailand ..."
-description: "SNORKELING on Koh Tao; Visit Koh Phi Phi/James Bond Island; Take a Longtail Boat Trip; The Half-moon Party; Eat Seafood on a Beachfront Restaurant"
+title: "9 Things You Should Try in Southern Thailand"
+description: "For selfish reasons, I decided to write a post this week on the things I want to do in Southern Thailand."
 url: "https://travel.allwomenstalk.com/things-you-should-try-in-southern-thailand/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Things You Should Try in Southern Thailand ...
+# 9 Things You Should Try in Southern Thailand
 
 For selfish reasons, I decided to write a post this week on the things I want to do in Southern Thailand. I'm about to go there and travel round the islands for a couple of weeks, so I've been researching the best things to do and see. So, whilst it is for selfish reasons, I hope the following list is useful to you if you're going and if you're not, I hope it inspires you to take a trip over there. This is what I can't wait to do and see in Southern Thailand.
 
@@ -68,18 +68,18 @@ How amazing does all that sound?! I've wanted to go for years and I'm so excited
 
 ## Related Posts
 
-- [7 Underrated Worldwide Destinations You Should Add...](https://travel.allwomenstalk.com/underrated-worldwide-destinations-you-should-add-to-your-list/)
 - [places to visit in hill country sri lanka](https://travel.allwomenstalk.com/ways-to-enjoy-sri-lankas-hill-country/)
-- [7 Top Worldwide Budget Destinations for 2014 ...](https://travel.allwomenstalk.com/top-budget-destinations-for/)
-- [7 Space Travel Destinations out of This World ...](https://travel.allwomenstalk.com/space-travel-destinations-out-of-this-world/)
-- [7 Trips to Plan with Your Girlfriends ...](https://travel.allwomenstalk.com/trips-to-plan-with-your-girlfriends/)
-- [7 Hot Springs Worth Springing into ...](https://travel.allwomenstalk.com/hot-springs-worth-springing-into/)
-- [9 Top Countries for Solo Travel ...](https://travel.allwomenstalk.com/top-countries-for-solo-travel/)
+- [7 Underrated Worldwide Destinations You Should Add to Your List](https://travel.allwomenstalk.com/underrated-worldwide-destinations-you-should-add-to-your-list/)
+- [9 Top Countries for Solo Travel](https://travel.allwomenstalk.com/top-countries-for-solo-travel/)
+- [7 Space Travel Destinations out of This World](https://travel.allwomenstalk.com/space-travel-destinations-out-of-this-world/)
+- [7 Top Worldwide Budget Destinations for 2014](https://travel.allwomenstalk.com/top-budget-destinations-for/)
+- [7 Amazing Travel Experiences to Have in Mongolia](https://travel.allwomenstalk.com/amazing-travel-experiences-to-have-in-mongolia/)
+- [7 Trails to Hike in Yosemite](https://travel.allwomenstalk.com/trails-to-hike-in-yosemite/)
+- [7 Trips to Plan with Your Girlfriends](https://travel.allwomenstalk.com/trips-to-plan-with-your-girlfriends/)
+- [7 Hot Springs Worth Springing into](https://travel.allwomenstalk.com/hot-springs-worth-springing-into/)
 - [new england scenic drive](https://travel.allwomenstalk.com/gloriously-scenic-road-trips-in-new-england/)
-- [7 Trails to Hike in Yosemite ...](https://travel.allwomenstalk.com/trails-to-hike-in-yosemite/)
-- [7 Amazing Travel Experiences to Have in Mongolia ....](https://travel.allwomenstalk.com/amazing-travel-experiences-to-have-in-mongolia/)
-- [10 Fun Things to do at Home ...](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
-- [10 New Things to Try in Bed ...](https://allwomenstalk.com/10-new-things-to-try-in-bed/)
+- [10 Fun Things to do at Home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
+- [10 New Things to Try in Bed](https://allwomenstalk.com/10-new-things-to-try-in-bed/)
 
 ## Site Information
 

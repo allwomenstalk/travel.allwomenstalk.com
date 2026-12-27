@@ -1,12 +1,12 @@
 ---
-title: "7 Attractions of Nottingham, the City of Robin Hood ..."
-description: "Nottingham Castle; Nottingham Castle Caves; The Lace Market; The Oldest Pub in England; The Arboretum"
+title: "7 Attractions of Nottingham, the City of Robin Hood"
+description: "If you ever find yourself in the East Midlands, you might want to check out some of the attractions of Nottingham."
 url: "https://travel.allwomenstalk.com/attractions-of-nottingham-the-city-of-robin-hood/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Attractions of Nottingham, the City of Robin Hood ...
+# 7 Attractions of Nottingham, the City of Robin Hood
 
 If you ever find yourself in the East Midlands, you might want to check out some of the attractions of Nottingham. You might not have heard much about the city but it is a popular tourist destination, and is in fact the 6th most visited city in the UK. You will of course know it as the home of the legend of Robin Hood, but there are plenty more attractions of Nottingham besides the outlaws of Sherwood Forest.
 
@@ -56,18 +56,18 @@ I love to go to Nottingham for shopping as it is only just over an hour’s driv
 
 ## Related Posts
 
-- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
-- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
-- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
-- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
-- [countries near luxembourg by train](https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/)
-- [magicians in new york](https://travel.allwomenstalk.com/things-that-sum-up-the-magic-of-new-york/)
-- [natural world wonders](https://travel.allwomenstalk.com/pink-natural-wonders-of-the-world/)
 - [the sights of london](https://travel.allwomenstalk.com/iconic-sights-of-london-for-a-visitors-itinerary/)
+- [natural world wonders](https://travel.allwomenstalk.com/pink-natural-wonders-of-the-world/)
+- [magicians in new york](https://travel.allwomenstalk.com/things-that-sum-up-the-magic-of-new-york/)
+- [countries near luxembourg by train](https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/)
+- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
 - [best body part for tattoo man](https://love.allwomenstalk.com/hottest-places-for-male-tattoos-that-we-love/)
 - [tallest building in panama city](https://lifestyle.allwomenstalk.com/interesting-skyscrapers-and-tall-builidngs/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [7 Things to See in London ...](https://travel.allwomenstalk.com/things-to-see-in-london/)
+- [sights of india](https://travel.allwomenstalk.com/wonderful-sights-of-india/)
+- [estes park fall colors](https://travel.allwomenstalk.com/jaw-dropping-places-in-colorado-to-see-fall-leaves/)
+- [best expat cities in the world](https://travel.allwomenstalk.com/fun-cities-with-large-expat-communities/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [7 Things to See in London](https://travel.allwomenstalk.com/things-to-see-in-london/)
 
 ## Site Information
 

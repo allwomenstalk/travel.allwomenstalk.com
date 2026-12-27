@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Things to do in Washington DC This Summer ..."
-description: "Visit Smithsonian Museums; Tour the Monuments at Night; Check out the National Zoo; Take a River Cruise; Enjoy a Movie or Show Outdoors"
+title: "7 Fun Things to do in Washington DC This Summer"
+description: "While it’s hard to believe that the cooler days of fall are already approaching, there are still plenty of fun things to do in Washington DC this summer…"
 url: "https://travel.allwomenstalk.com/fun-things-to-do-in-washington-dc-this-summer/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-10-18"
 ---
 
-# 7 Fun Things to do in Washington DC This Summer ...
+# 7 Fun Things to do in Washington DC This Summer
 
 While it’s hard to believe that the cooler days of fall are already approaching, there are still plenty of fun things to do in Washington DC this summer before the leaves start to turn. Didn’t have a chance to visit this year? It’s never too early to start planning next summer’s vacation, so read on for a look at just seven of the many fun things to do in Washington DC all season long.
 
@@ -57,17 +57,17 @@ Have you recently visited our nation’s capital? What are some of your top reco
 ## Related Posts
 
 - [need something to look forward to](https://lifestyle.allwomenstalk.com/wonderful-things-to-look-forward-to-in-fall/)
+- [beach snacks healthy](https://diet.allwomenstalk.com/guilt-free-beach-snacks-to-keep-fit-with-this-summer/)
+- [projects for summer](https://lifestyle.allwomenstalk.com/super-fun-projects-for-summer-to-pass-time-with/)
 - [balloons tunes and bbq](https://lifestyle.allwomenstalk.com/tips-for-throwing-a-summer-bbq-that-is-awesome-in-every-way/)
 - [things to do on vacation](https://travel.allwomenstalk.com/tips-on-how-to-spend-your-summer-vacation-at-home-without-getting-bored/)
 - [cinnamon stick necklace mosquito repellent](https://diy.allwomenstalk.com/smart-diys-to-get-you-through-the-rest-of-summer/)
 - [what makes something a fruit?](https://food.allwomenstalk.com/genius-ways-to-use-summer-fruit-to-make-something-tasty/)
-- [reconnect with friends](https://lifestyle.allwomenstalk.com/ways-to-reconnect-with-friends-after-the-summer-2/)
 - [non-dairy popsicle recipes](https://food.allwomenstalk.com/dairy-free-popsicle-recipes-to-beat-the-summer-heat/)
-- [beach snacks healthy](https://diet.allwomenstalk.com/guilt-free-beach-snacks-to-keep-fit-with-this-summer/)
+- [reconnect with friends](https://lifestyle.allwomenstalk.com/ways-to-reconnect-with-friends-after-the-summer-2/)
 - [skinny salad](https://food.allwomenstalk.com/summer-salads-to-help-you-slim-down/)
-- [projects for summer](https://lifestyle.allwomenstalk.com/super-fun-projects-for-summer-to-pass-time-with/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
 
 ## Site Information
 

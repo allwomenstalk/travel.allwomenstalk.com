@@ -1,12 +1,12 @@
 ---
-title: "Weird US Attractions Worth a Side Trip ..."
-description: "Bonnie and Clyde’s Death Car in Primm, Nevada; Giant Couch Complete with Couch Potatoes in Austin, Texas"
+title: "Weird US Attractions Worth a Side Trip"
+description: "Every country has a wealth of weird attractions that you wouldn’t make a dedicated trip to see but if you happen to be in the area, they are worth a visit."
 url: "https://travel.allwomenstalk.com/weird-us-attractions-worth-a-side-trip/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-08-11"
 ---
 
-# Weird US Attractions Worth a Side Trip ...
+# Weird US Attractions Worth a Side Trip
 
 Every country has a wealth of weird attractions that you wouldn’t make a dedicated trip to see but if you happen to be in the area, they are worth a visit. And the USA is no exception. The country is well known for its bizarre roadside attractions – especially those along Route 66, but there are also plenty tucked away in all sorts of locations. Here are some weird US attractions I’d like to visit. Fancy coming with me?
 
@@ -56,18 +56,18 @@ Where shall we head first?
 
 ## Related Posts
 
-- [santa paid a visit](https://travel.allwomenstalk.com/the-best-places-to-pay-a-visit-to-santa/)
-- [instagrammed](https://travel.allwomenstalk.com/the-most-instagrammed-place-in-your-state/)
-- [places to see before they disappear](https://travel.allwomenstalk.com/places-you-have-to-visit-before-they-disappear/)
 - [best town to live in the us](https://lifestyle.allwomenstalk.com/is-your-hometown-here-check-out-time-magazines-best-places-to-live/)
 - [jacob's ladder scenic byway photos](https://travel.allwomenstalk.com/states50-scenic-drives/)
 - [natural wonders in the us](https://travel.allwomenstalk.com/natural-wonders-from-all-50-states/)
-- [hames turrell](https://travel.allwomenstalk.com/these-cool-museums-are-not-for-your-grandma/)
-- [best places to travel for history buffs](https://travel.allwomenstalk.com/the-top-destinations-for-ancient-history-buffs/)
+- [instagrammed](https://travel.allwomenstalk.com/the-most-instagrammed-place-in-your-state/)
+- [places to see before they disappear](https://travel.allwomenstalk.com/places-you-have-to-visit-before-they-disappear/)
 - [parades on thanksgiving day](https://travel.allwomenstalk.com/thanksgiving-events-held-around-the-world/)
 - [bolzano christmas markets location](https://travel.allwomenstalk.com/lesser-known-but-fabulous-european-christmas-markets/)
-- [10 Fascinating and Intriguing Stops on Route 66 .....](https://travel.allwomenstalk.com/fascinating-and-intriguing-stops-on-route-66/)
-- [7 Cities You Must Visit in the U.S ...](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
+- [santa paid a visit](https://travel.allwomenstalk.com/the-best-places-to-pay-a-visit-to-santa/)
+- [hames turrell](https://travel.allwomenstalk.com/these-cool-museums-are-not-for-your-grandma/)
+- [best places to travel for history buffs](https://travel.allwomenstalk.com/the-top-destinations-for-ancient-history-buffs/)
+- [10 Fascinating and Intriguing Stops on Route 66](https://travel.allwomenstalk.com/fascinating-and-intriguing-stops-on-route-66/)
+- [7 Cities You Must Visit in the U.S](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
 
 ## Site Information
 

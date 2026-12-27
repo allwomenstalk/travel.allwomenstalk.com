@@ -1,12 +1,12 @@
 ---
-title: "7 Smaller European Capitals You Must Visit ..."
-description: "VALLETTA; Tallinn; Reykjavik; Podgorica; Vaduz"
+title: "7 Smaller European Capitals You Must Visit"
+description: "You may have visited the major European capitals such as Paris or Rome, and they're certainly worth visiting."
 url: "https://travel.allwomenstalk.com/smaller-european-capitals-you-must-visit/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Smaller European Capitals You Must Visit ...
+# 7 Smaller European Capitals You Must Visit
 
 You may have visited the major European capitals such as Paris or Rome, and they're certainly worth visiting. But have you considered checking out some of the smaller capitals? They may be less well known, but they offer a much less crowded experience than major capitals. And they've got many interesting sights to visit. Here are some of the smaller European capitals you must visit at least once …
 
@@ -54,16 +54,16 @@ So next time you're planning your travels, consider adding some of these smaller
 
 - [famous prehistoric paintings](https://travel.allwomenstalk.com/places-to-see-prehistoric-cave-paintings/)
 - [places in baltimore to visit](https://travel.allwomenstalk.com/places-to-visit-in-baltimore/)
-- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
-- [in which african country can you find the acacus m...](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
-- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
-- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
-- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
 - [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
+- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
 - [missouri town 1855 photos](https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/)
 - [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
+- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
+- [in which african country can you find the acacus mountains?](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
+- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
 
 ## Site Information
 

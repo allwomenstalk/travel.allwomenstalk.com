@@ -1,12 +1,12 @@
 ---
-title: "9 off the Beaten Tracks Places to Visit This Year ..."
-description: "Myanmar; Chile; Sibiu, Romania; San Sebastián; Vanuatu"
+title: "9 off the Beaten Tracks Places to Visit This Year"
+description: "I think everyone who enjoys travelling gets a particular thrill from 'discovering' somewhere that hasn't been explored before."
 url: "https://travel.allwomenstalk.com/off-the-beaten-tracks-places-to-visit-this-year/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-03-02"
 ---
 
-# 9 off the Beaten Tracks Places to Visit This Year ...
+# 9 off the Beaten Tracks Places to Visit This Year
 
 I think everyone who enjoys travelling gets a particular thrill from 'discovering' somewhere that hasn't been explored before. You won't find it in every travel brochure, it’s not full of tourists and you won't be able to find anywhere that serves a full English breakfast (there'll probably be an Irish pub though - there's an Irish pub at the end of the world). If you want to really get away from everything for your holidays this year, take a look at the places below - and visit them before they're on every magazine and blog 'must-see' list.
 
@@ -69,17 +69,17 @@ I hope that list inspires you to book somewhere a little different from a beach 
 ## Related Posts
 
 - [hotel pools near me](https://travel.allwomenstalk.com/best-hotel-pools-in-los-angeles/)
-- [valentines day getaway](https://travel.allwomenstalk.com/gorgeous-destinations-for-a-valentines-weekend-getaway/)
-- [sri lankan twinks](https://travel.allwomenstalk.com/adventures-this-is-what-to-see-and-do-in-sri-lanka/)
-- [travel trends 2015](https://travel.allwomenstalk.com/exciting-travel-trends-for/)
 - [maldives hammock over water](https://travel.allwomenstalk.com/reasons-the-maldives-is-paradise-on-earth/)
 - [lesser known travel destinations](https://travel.allwomenstalk.com/lesser-known-destinations-that-you-should-visit/)
 - [safe cities to travel alone](https://travel.allwomenstalk.com/of-the-safest-cities-for-women-to-travel-to-alone/)
-- [best massages in the world](https://travel.allwomenstalk.com/travel-around-the-world-for-different-massages/)
-- [falkland islands cities](https://travel.allwomenstalk.com/could-there-possibly-be-any-reasons-to-visit-the-falkland-islands-hell-yeah/)
+- [valentines day getaway](https://travel.allwomenstalk.com/gorgeous-destinations-for-a-valentines-weekend-getaway/)
+- [travel trends 2015](https://travel.allwomenstalk.com/exciting-travel-trends-for/)
 - [alaska ice dragon](https://lifestyle.allwomenstalk.com/ice-sculptures-that-thrill-not-chill/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [9 Exciting Spring Break Destinations ...](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
+- [best massages in the world](https://travel.allwomenstalk.com/travel-around-the-world-for-different-massages/)
+- [sri lankan twinks](https://travel.allwomenstalk.com/adventures-this-is-what-to-see-and-do-in-sri-lanka/)
+- [falkland islands cities](https://travel.allwomenstalk.com/could-there-possibly-be-any-reasons-to-visit-the-falkland-islands-hell-yeah/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [9 Exciting Spring Break Destinations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
 
 ## Site Information
 

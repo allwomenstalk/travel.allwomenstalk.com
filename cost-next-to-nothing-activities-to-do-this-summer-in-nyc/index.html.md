@@ -1,12 +1,12 @@
 ---
-title: "7 Cost-Next-to-Nothing Activities to do This Summer in NYC ..."
-description: "The Downtown Boathouse's Free Kayaking; Pier 25 Miniature Golf; SummerStage Concerts and More; NYC Park outside Movie Screenings; Stop by a Beach at Night"
+title: "7 Cost-Next-to-Nothing Activities to do This Summer in NYC"
+description: "Oh summer, the time of the year when you can explore the outdoors, soak up some Vitamin D and enjoy activities that aren’t available during other times…"
 url: "https://travel.allwomenstalk.com/cost-next-to-nothing-activities-to-do-this-summer-in-nyc/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Cost\-Next\-to\-Nothing Activities to do This Summer in NYC ...
+# 7 Cost\-Next\-to\-Nothing Activities to do This Summer in NYC
 
 Oh summer, the time of the year when you can explore the outdoors, soak up some Vitamin D and enjoy activities that aren’t available during other times of the year, but… there is one thing standing in the way, and that’s money. Let’s face it, summer is in fact quite expensive. Frequent ventures outside take a toll on your budget! However, this doesn’t mean that you should spend the sunny afternoon stuck between four walls because there are numerous cheap and cost effective ways to enjoy your summer to the fullest.
 
@@ -56,18 +56,18 @@ The best things in life are free, or almost free! So don’t be discouraged abou
 
 ## Related Posts
 
-- [Super-Fun Things All Girls Should Tick off Their B...](https://lifestyle.allwomenstalk.com/fun-things-to-squeeze-in-before-summer-ends/)
-- [7 Outdoor Cinemas Where You Should Spend Your Summ...](https://movies.allwomenstalk.com/outdoor-cinemas-where-you-should-spend-your-summer/)
-- [7 Ways to Cool Your Skin down in the Summer Heat ....](https://skincare.allwomenstalk.com/ways-to-cool-your-skin-down-in-the-summer-heat/)
+- [How to Kick It up with Your Besties This Summer Break](https://lifestyle.allwomenstalk.com/how-to-kick-it-up-with-your-besties-this-summer-break/)
+- [How to Avoid Getting a Bad Sunburn This Summer](https://skincare.allwomenstalk.com/how-to-avoid-getting-a-bad-sunburn-this-summer/)
+- [7 Outdoor Cinemas Where You Should Spend Your Summer](https://movies.allwomenstalk.com/outdoor-cinemas-where-you-should-spend-your-summer/)
+- [This is Why Healthy Girls Love Summer so Much](https://health.allwomenstalk.com/the-health-benefits-of-summer-you-did-not-know-about/)
+- [Super-Fun Things All Girls Should Tick off Their Bucket List before Summer Ends](https://lifestyle.allwomenstalk.com/fun-things-to-squeeze-in-before-summer-ends/)
+- [7 Ways to Cool Your Skin down in the Summer Heat](https://skincare.allwomenstalk.com/ways-to-cool-your-skin-down-in-the-summer-heat/)
+- [You Don't Have to Wait until Fall to Enjoy These 7 Things](https://lifestyle.allwomenstalk.com/you-dont-have-to-wait-until-fall-to-enjoy-these-things/)
+- [Incredible Tips for Girls Who Want to Extend Their Summer Tan Well into Fall](https://beauty.allwomenstalk.com/how-to-make-your-tan-last-as-long-as-it-can/)
 - [best islands to visit in the summer](https://travel.allwomenstalk.com/the-best-us-islands-to-visit-this-summer/)
-- [How to Avoid Getting a Bad Sunburn This Summer ...](https://skincare.allwomenstalk.com/how-to-avoid-getting-a-bad-sunburn-this-summer/)
-- [10 Shows on Netflix You Should Binge Watch This Su...](https://movies.allwomenstalk.com/shows-on-netflix-you-should-bingewatch-this-summer/)
-- [You Don't Have to Wait until Fall to Enjoy These 7...](https://lifestyle.allwomenstalk.com/you-dont-have-to-wait-until-fall-to-enjoy-these-things/)
-- [Incredible Tips for Girls Who Want to Extend Their...](https://beauty.allwomenstalk.com/how-to-make-your-tan-last-as-long-as-it-can/)
-- [This is Why Healthy Girls Love Summer so Much ...](https://health.allwomenstalk.com/the-health-benefits-of-summer-you-did-not-know-about/)
-- [How to Kick It up with Your Besties This Summer Br...](https://lifestyle.allwomenstalk.com/how-to-kick-it-up-with-your-besties-this-summer-break/)
-- [10 Best Summer Activities ...](https://allwomenstalk.com/10-summer-activities/)
-- [10 Great Activities for Summer ...](https://allwomenstalk.com/10-great-activities-for-summer/)
+- [10 Shows on Netflix You Should Binge Watch This Summer](https://movies.allwomenstalk.com/shows-on-netflix-you-should-bingewatch-this-summer/)
+- [10 Best Summer Activities](https://allwomenstalk.com/10-summer-activities/)
+- [10 Great Activities for Summer](https://allwomenstalk.com/10-great-activities-for-summer/)
 
 ## Site Information
 

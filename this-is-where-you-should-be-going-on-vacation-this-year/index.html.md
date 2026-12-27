@@ -1,12 +1,12 @@
 ---
-title: "This is Where You Should Be Going on Vacation This Year ..."
-description: "Lyon, France; Oslo, Norway; Fez, Morocco; Zanzibar, Tanzania; Havana, Cuba"
+title: "This is Where You Should Be Going on Vacation This Year"
+description: "I love the cusp of the old year and new year because all the travel experts wade into the debate about which are the best destinations for the coming year."
 url: "https://travel.allwomenstalk.com/this-is-where-you-should-be-going-on-vacation-this-year/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-06-30"
 ---
 
-# This is Where You Should Be Going on Vacation This Year ...
+# This is Where You Should Be Going on Vacation This Year
 
 I love the cusp of the old year and new year because all the travel experts wade into the debate about which are the best destinations for the coming year. It’s fascinating to see how many disparities there are between the various lists but hard to identify specific trends. I’ve been reading the lists of up and coming destinations for 2016 – here are the results.
 
@@ -56,18 +56,18 @@ Do any of these sound like your dream destination for 2016 or have you already d
 
 ## Related Posts
 
-- [This Tropical Destination is Closer than You Think...](https://travel.allwomenstalk.com/this-tropical-destination-is-closer-than-you-think/)
-- [These Pictures of Paradise Will Give You #TravelGo...](https://travel.allwomenstalk.com/these-pictures-of-paradise-will-give-you-travelgoals/)
-- [Landscape Prints That'll Satisfy Your Wanderlust ....](https://travel.allwomenstalk.com/landscape-prints-thatll-satisfy-your-wanderlust/)
-- [Charming French Villages Francophile Travelers Wil...](https://travel.allwomenstalk.com/charming-french-villages-francophile-travelers-will-love/)
-- [relaxing destinations in usa](https://travel.allwomenstalk.com/the-most-relaxing-us-destinations-for-laid-back-girls/)
+- [Affordable Hotels That Will Help You Meet #Travel Goals](https://travel.allwomenstalk.com/affordable-hotels-that-will-help-you-meet-travel-goals/)
+- [Charming French Villages Francophile Travelers Will Love](https://travel.allwomenstalk.com/charming-french-villages-francophile-travelers-will-love/)
+- [Landscape Prints That'll Satisfy Your Wanderlust](https://travel.allwomenstalk.com/landscape-prints-thatll-satisfy-your-wanderlust/)
 - [capsule hotel the hague](https://travel.allwomenstalk.com/take-your-next-vacation-at-one-of-these-tiny-hotels/)
+- [These Pictures of Paradise Will Give You #TravelGoals](https://travel.allwomenstalk.com/these-pictures-of-paradise-will-give-you-travelgoals/)
+- [This Tropical Destination is Closer than You Think](https://travel.allwomenstalk.com/this-tropical-destination-is-closer-than-you-think/)
+- [Alternative European Destinations You'll Want to Visit](https://travel.allwomenstalk.com/alternative-european-destinations-youll-want-to-visit/)
 - [alkobil ec 25](https://travel.allwomenstalk.com/these-places-should-be-on-every-womans-travel-list/)
+- [relaxing destinations in usa](https://travel.allwomenstalk.com/the-most-relaxing-us-destinations-for-laid-back-girls/)
 - [thatve](https://travel.allwomenstalk.com/romantic-destinations-for-couples-thatve-been-together-for-5-years/)
-- [Alternative European Destinations You'll Want to V...](https://travel.allwomenstalk.com/alternative-european-destinations-youll-want-to-visit/)
-- [Affordable Hotels That Will Help You Meet #Travel ...](https://travel.allwomenstalk.com/affordable-hotels-that-will-help-you-meet-travel-goals/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
-- [10 Places to Escape to This Weekend ...](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [10 Places to Escape to This Weekend](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
 
 ## Site Information
 

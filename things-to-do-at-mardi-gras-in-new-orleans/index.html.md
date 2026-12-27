@@ -1,12 +1,12 @@
 ---
-title: "Things to do at Mardi Gras in New Orleans ..."
-description: "Linger a While in Jackson Square; Grab a Coffee at Café Du Monde; You Can’t Have a Cup of Coffee without a Beignet; Perambulate along Bourbon Street"
+title: "Things to do at Mardi Gras in New Orleans"
+description: "If you’re heading to New Orleans for Mardi Gras, it would be a shame to just party and see the parades."
 url: "https://travel.allwomenstalk.com/things-to-do-at-mardi-gras-in-new-orleans/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# Things to do at Mardi Gras in New Orleans ...
+# Things to do at Mardi Gras in New Orleans
 
 If you’re heading to New Orleans for Mardi Gras, it would be a shame to just party and see the parades. Sure, you’ll go home with an amazing collection of beads and memories, but The Big Easy is such a fabulous place, there is so much to see and do. Don’t just party hard. Try these **things to do in Mardi Gras in New Orleans**.
 
@@ -66,18 +66,18 @@ If you want to see what’s happening, where and when, look on the official New 
 
 ## Related Posts
 
-- [Away Day - Take a Walk around My Cottage ...](https://allwomenstalk.com/away-day-take-a-walk-around-my-cottage/)
 - [things to do for free when bored](https://lifestyle.allwomenstalk.com/free-things-to-do-for-fun-when-youre-bored-on-a-budget/)
-- [Graffiti Does Invitations Too ...](https://allwomenstalk.com/graffiti-does-invitations-too/)
-- [It’s Spring, a Time when This Mother’s Thoughts Tu...](https://allwomenstalk.com/its-spring-a-time-when-this-mothers-thoughts-turn-to-birthday-parties/)
-- [Something to Remember: April 22 - Earth's Day ...](https://allwomenstalk.com/something-to-remember-april-22-earths-day/)
-- [Ten Things to do before You Die ...](https://allwomenstalk.com/ten-things-to-do-before-you-die/)
-- [memories with family](https://allwomenstalk.com/make-family-memories/)
-- [Weekend Time Wasters](https://allwomenstalk.com/weekend-time-wasters-the-blemish/)
-- [everyday hobbies](https://allwomenstalk.com/7-everyday-fun-hobbies/)
 - [occupy your time](https://lifestyle.allwomenstalk.com/ways-to-occupy-your-time-during-stay-at-home-order/)
-- [7 Things to do in NJ ...](https://travel.allwomenstalk.com/things-to-do-in-nj/)
-- [7 Fun Things to do in Chicago ...](https://allwomenstalk.com/7-fun-things-to-do-in-chicago/)
+- [memories with family](https://allwomenstalk.com/make-family-memories/)
+- [It’s Spring, a Time when This Mother’s Thoughts Turn to… Birthday Parties](https://allwomenstalk.com/its-spring-a-time-when-this-mothers-thoughts-turn-to-birthday-parties/)
+- [Something to Remember: April 22 - Earth's Day](https://allwomenstalk.com/something-to-remember-april-22-earths-day/)
+- [Weekend Time Wasters](https://allwomenstalk.com/weekend-time-wasters-the-blemish/)
+- [Graffiti Does Invitations Too](https://allwomenstalk.com/graffiti-does-invitations-too/)
+- [Away Day - Take a Walk around My Cottage](https://allwomenstalk.com/away-day-take-a-walk-around-my-cottage/)
+- [Ten Things to do before You Die](https://allwomenstalk.com/ten-things-to-do-before-you-die/)
+- [everyday hobbies](https://allwomenstalk.com/7-everyday-fun-hobbies/)
+- [7 Things to do in NJ](https://travel.allwomenstalk.com/things-to-do-in-nj/)
+- [7 Fun Things to do in Chicago](https://allwomenstalk.com/7-fun-things-to-do-in-chicago/)
 
 ## Site Information
 

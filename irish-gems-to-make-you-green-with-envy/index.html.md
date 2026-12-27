@@ -1,12 +1,12 @@
 ---
-title: "7 Irish Gems to Make You Green with Envy ..."
-description: "The Cliffs of Moher; Boyne Valley; Giant’s Causeway; Ring of Kerry; Guinness Storehouse"
+title: "7 Irish Gems to Make You Green with Envy"
+description: "With St Patrick’s Day upon us, I thought I would get you in the mood for all things green, with some Irish gems."
 url: "https://travel.allwomenstalk.com/irish-gems-to-make-you-green-with-envy/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Irish Gems to Make You Green with Envy ...
+# 7 Irish Gems to Make You Green with Envy
 
 With St Patrick’s Day upon us, I thought I would get you in the mood for all things green, with some Irish gems. The attractions of Ireland are superbly rich and enchanting, and it’s no wonder many American Irish feel close to their ancestral roots. Ireland is almost obscenely green. It is called the Emerald Isle and there are claims that the countryside features 40 different shades of green. But it isn’t just the patchwork of green that is so alluring; rugged scenery abounds as do castles and ruins, all woven in a tapestry of myth and legend. You’ll see what I mean as I introduce you to these Irish gems.
 
@@ -56,18 +56,18 @@ This is such a scant list that barely does justice to the attractions of Ireland
 
 ## Related Posts
 
-- [the charm bracelet movie](https://jewelry.allwomenstalk.com/fairy-tale-inspired-charm-bracelet-ideas/)
-- [woman wearing jewelry](https://jewelry.allwomenstalk.com/interesting-things-your-jewelry-says-about-you/)
-- [alternatives to tiffany jewelry](https://jewelry.allwomenstalk.com/antique-engagement-rings-that-are-great-alternatives-to-modern-versions/)
-- [julie vos earrings](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-your-wardrobe/)
-- [online jewelry boutiques](https://jewelry.allwomenstalk.com/best-online-jewellery-boutiques-for-amazing-finds/)
-- [rainbow coours](https://lifestyle.allwomenstalk.com/colors-of-the-rainbow-and-what-they-symbolize/)
-- [classic drama](https://jewelry.allwomenstalk.com/period-drama-jewelry-pieces-you-can-own-today/)
-- [hair part jewelry](https://jewelry.allwomenstalk.com/everyday-hair-jewelry-pieces-you-should-try/)
-- [square sunglasses face shape](https://fashion.allwomenstalk.com/styles-of-sunglasses-for-different-face-shapes/)
 - [timeless jewelry trends](https://jewelry.allwomenstalk.com/classic-jewelry-trends-that-will-never-go-out-of-style/)
-- [7 Fabulously Stunning and Unique Engagement Rings ...](https://wedding.allwomenstalk.com/fabulously-stunning-and-unique-engagement-rings/)
-- [7 Beautiful Flowers ...](https://gardening.allwomenstalk.com/7-beautiful-flowers/)
+- [square sunglasses face shape](https://fashion.allwomenstalk.com/styles-of-sunglasses-for-different-face-shapes/)
+- [the charm bracelet movie](https://jewelry.allwomenstalk.com/fairy-tale-inspired-charm-bracelet-ideas/)
+- [alternatives to tiffany jewelry](https://jewelry.allwomenstalk.com/antique-engagement-rings-that-are-great-alternatives-to-modern-versions/)
+- [hair part jewelry](https://jewelry.allwomenstalk.com/everyday-hair-jewelry-pieces-you-should-try/)
+- [julie vos earrings](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-your-wardrobe/)
+- [woman wearing jewelry](https://jewelry.allwomenstalk.com/interesting-things-your-jewelry-says-about-you/)
+- [classic drama](https://jewelry.allwomenstalk.com/period-drama-jewelry-pieces-you-can-own-today/)
+- [rainbow coours](https://lifestyle.allwomenstalk.com/colors-of-the-rainbow-and-what-they-symbolize/)
+- [online jewelry boutiques](https://jewelry.allwomenstalk.com/best-online-jewellery-boutiques-for-amazing-finds/)
+- [7 Fabulously Stunning and Unique Engagement Rings](https://wedding.allwomenstalk.com/fabulously-stunning-and-unique-engagement-rings/)
+- [7 Beautiful Flowers](https://gardening.allwomenstalk.com/7-beautiful-flowers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Give Back when You Travel ..."
-description: "Make a Considered Choice; Stay with a Family; Visit Local Markets; Dine Locally; Donate"
+title: "7 Ways to Give Back when You Travel"
+description: "Did you know that there are some easy ways to give back when you travel?"
 url: "https://travel.allwomenstalk.com/ways-to-give-back-when-you-travel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Give Back when You Travel ...
+# 7 Ways to Give Back when You Travel
 
 Did you know that there are some easy ways to give back when you travel? We’ve been hearing the plight of the world’s less fortunate for many years now, and yes, each time we hear another sad story we do feel guilty … however, with our busy lives, we quickly forget these awful issues until the next terrible story of suffering emerges in the news. But this time the seed has taken root in your mind - you are ready to make a difference. That’s great news as even one person can help change daily lives for the better, so just what are some of the ways to give back when you travel?
 
@@ -42,18 +42,18 @@ If you believe you can make a difference, you will. Injecting money through tour
 
 ## Related Posts
 
-- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
-- [how to prepare for an overnight flight](https://travel.allwomenstalk.com/simple-tips-for-surviving-overnight-flights/)
-- [ipad for travel](https://travel.allwomenstalk.com/tips-for-traveling-with-an-ipad/)
-- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
-- [travel freebies](https://travel.allwomenstalk.com/best-travel-freebies/)
-- [florence souvenirs](https://travel.allwomenstalk.com/unique-souvenirs-to-get-abroad/)
-- [travel questions and answers](https://travel.allwomenstalk.com/most-common-travel-questions-and-answers/)
-- [exercises on airplane](https://travel.allwomenstalk.com/in-flight-exercises-for-every-time-you-fly/)
-- [tips for hitchhiking](https://travel.allwomenstalk.com/essential-tips-for-hitchhikers/)
 - [is it safe to meet someone at a hotel](https://travel.allwomenstalk.com/tips-for-staying-safe-when-meeting-other-travelers/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Awesome Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
+- [travel freebies](https://travel.allwomenstalk.com/best-travel-freebies/)
+- [how to prepare for an overnight flight](https://travel.allwomenstalk.com/simple-tips-for-surviving-overnight-flights/)
+- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
+- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
+- [ipad for travel](https://travel.allwomenstalk.com/tips-for-traveling-with-an-ipad/)
+- [tips for hitchhiking](https://travel.allwomenstalk.com/essential-tips-for-hitchhikers/)
+- [exercises on airplane](https://travel.allwomenstalk.com/in-flight-exercises-for-every-time-you-fly/)
+- [travel questions and answers](https://travel.allwomenstalk.com/most-common-travel-questions-and-answers/)
+- [florence souvenirs](https://travel.allwomenstalk.com/unique-souvenirs-to-get-abroad/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Awesome Ways to Travel on a Budget](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
 
 ## Site Information
 

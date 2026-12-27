@@ -1,12 +1,12 @@
 ---
-title: "7 of Many New York Bridges to Cross ..."
-description: "Brooklyn Bridge; Manhattan Bridge; Bow Bridge; Verrazano-Narrows Bridge; George Washington Bridge"
+title: "7 of Many New York Bridges to Cross"
+description: "The New York bridges must be among the most overlooked attractions in the Big Apple."
 url: "https://travel.allwomenstalk.com/of-many-new-york-bridges-to-cross/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 of Many New York Bridges to Cross ...
+# 7 of Many New York Bridges to Cross
 
 The New York bridges must be among the most overlooked attractions in the Big Apple. New York is one of the world’s greatest cities and it is packed with so many things to see and do that often, the things that help it function and do what it does, to make it what it is, just sit there, happily existing for many years, grateful for those times when the tourist spotlight falls on them. Did you know that there are more than 2,000 New York bridges and tunnels? I’m certainly not suggesting you should pay attention to even a fraction of them, but there are 7 New York bridges that are easily included in a tour itinerary.
 
@@ -66,8 +66,8 @@ I must admit on my few trips, I haven’t paid much attention to the bridges of 
 - [anglers newport maine](https://food.allwomenstalk.com/maine-seafood-restaurants-youve-got-to-try-in-your-lifetime/)
 - [communes around the world](https://travel.allwomenstalk.com/arty-communes-around-the-world/)
 - [attractions in. brazil](https://travel.allwomenstalk.com/brilliant-places-to-visit-in-brazil/)
-- [7 Things I Love about NYC ...](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things I Love about NYC](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
 
 ## Site Information
 

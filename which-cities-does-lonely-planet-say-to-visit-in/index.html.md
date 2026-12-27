@@ -1,9 +1,9 @@
 ---
 title: "Which Cities Does Lonely Planet Say to Visit this year ?"
-description: "Nashville, USA; Quito, Ecuador; Kotor, Croatia; Dublin, Republic of Ireland; Rotterdam, the Netherlands"
+description: "Are you thinking of a city destination for your vacation rather than a beach? Tehn take your cue from Lonely Planet."
 url: "https://travel.allwomenstalk.com/which-cities-does-lonely-planet-say-to-visit-in/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-01-21"
 ---
 
 # Which Cities Does Lonely Planet Say to Visit this year ?
@@ -67,17 +67,17 @@ Do any of these cities ignite your travel passion?
 ## Related Posts
 
 - [spring break trips](https://travel.allwomenstalk.com/spring-break-trips-for-fun-loving-girls/)
-- [tennis court on top of building](https://travel.allwomenstalk.com/secret-places-in-los-angeles-for-girls-who-like-to-go-off-the-beaten-track/)
 - [asia travel bucket list](https://travel.allwomenstalk.com/your-ultimate-travel-bucket-list-for-asia/)
 - [private meet and greet with disney characters](https://travel.allwomenstalk.com/disney-park-secrets-thatll-make-your-vacation-better-than-ever/)
 - [iceland national motto](https://travel.allwomenstalk.com/destinations-where-the-motto-is-chillax/)
-- [macaroni beach](https://travel.allwomenstalk.com/secluded-beaches-where-you-really-can-get-away-from-it-all/)
 - [exotic islands that start with k](https://travel.allwomenstalk.com/secret-islands-if-you-want-a-really-exotic-destination/)
-- [indian mounds wilderness](https://travel.allwomenstalk.com/best-wilderness-spots-for-girls-who-love-the-outdoors/)
 - [best vacation spots for millennials](https://travel.allwomenstalk.com/the-best-money-saving-travel-websites-for-millennials/)
+- [macaroni beach](https://travel.allwomenstalk.com/secluded-beaches-where-you-really-can-get-away-from-it-all/)
+- [indian mounds wilderness](https://travel.allwomenstalk.com/best-wilderness-spots-for-girls-who-love-the-outdoors/)
+- [tennis court on top of building](https://travel.allwomenstalk.com/secret-places-in-los-angeles-for-girls-who-like-to-go-off-the-beaten-track/)
 - [party animals health bar](https://music.allwomenstalk.com/25-hottest-clubs-in-the-world-that-are-every-party-animals-dream/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [9 European Cities Not to Miss ...](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [9 European Cities Not to Miss](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
 
 ## Site Information
 

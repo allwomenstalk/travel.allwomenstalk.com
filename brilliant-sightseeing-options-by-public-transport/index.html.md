@@ -1,12 +1,12 @@
 ---
-title: "7 Brilliant Sightseeing Options by Public Transport ..."
-description: "Brussels’s Trams; Bangkok’s Water Taxis; Chicago’s Elevated Train; London’s Double Decker Buses; Hong Kong’s Star Ferry"
+title: "7 Brilliant Sightseeing Options by Public Transport"
+description: "It was only when I recently advised a friend to take the open top bus tour in Oxford when they come over to the UK this summer, that I realized there are…"
 url: "https://travel.allwomenstalk.com/brilliant-sightseeing-options-by-public-transport/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-02-27"
 ---
 
-# 7 Brilliant Sightseeing Options by Public Transport ...
+# 7 Brilliant Sightseeing Options by Public Transport
 
 It was only when I recently advised a friend to take the open top bus tour in Oxford when they come over to the UK this summer, that I realized there are some really excellent options for sightseeing by public transport around the world. Generally when we travel, we use public transport as a means to get from attraction to attraction, sight to sight, and to and from our hotel, but rarely do we think of actually going sightseeing ON public transport. You don’t have to always make your own way, trawl a destination’s streets on foot, or go on an organized tour. Go sightseeing on public transport – both as a means to get to your chosen attraction and during the journey.
 
@@ -42,18 +42,18 @@ The next time you are planning a travel itinerary, don’t just write a list of 
 
 ## Related Posts
 
-- [8 Things to do and See in Seattle ...](https://travel.allwomenstalk.com/things-to-do-and-see-in-seattle/)
-- [29 Superb Things to do in South Africa ...](https://travel.allwomenstalk.com/superb-things-to-do-in-south-africa/)
-- [best places to visit in peloponnese greece](https://travel.allwomenstalk.com/places-to-visit-in-the-peloponnese/)
+- [7 Livable Cities to Emigrate to](https://travel.allwomenstalk.com/livable-cities-to-emigrate-to/)
+- [8 Things to do and See in Seattle](https://travel.allwomenstalk.com/things-to-do-and-see-in-seattle/)
+- [Breathtaking World Heritage Sites in Europe That You've Got to Visit](https://travel.allwomenstalk.com/world-heritage-sites-in-europe-that-youve-got-to-visit/)
 - [2 wheeling](https://travel.allwomenstalk.com/bike-friendly-cities-for-two-wheeling-tourists/)
-- [7 Things You Should See and do in Chicago ...](https://travel.allwomenstalk.com/things-you-should-see-and-do-in-chicago/)
-- [7 famous landmarks](https://travel.allwomenstalk.com/national-landmarks-you-must-see-at-least-once/)
-- [Breathtaking World Heritage Sites in Europe That Y...](https://travel.allwomenstalk.com/world-heritage-sites-in-europe-that-youve-got-to-visit/)
+- [7 Outstanding Tours You Shouldn't Miss](https://travel.allwomenstalk.com/outstanding-tours-you-shouldnt-miss/)
+- [best places to visit in peloponnese greece](https://travel.allwomenstalk.com/places-to-visit-in-the-peloponnese/)
+- [29 Superb Things to do in South Africa](https://travel.allwomenstalk.com/superb-things-to-do-in-south-africa/)
 - [volunteering in south america](https://travel.allwomenstalk.com/volunteer-opportunities-in-south-america/)
-- [7 Livable Cities to Emigrate to ...](https://travel.allwomenstalk.com/livable-cities-to-emigrate-to/)
-- [7 Outstanding Tours You Shouldn't Miss ...](https://travel.allwomenstalk.com/outstanding-tours-you-shouldnt-miss/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Sights to See in Germany ...](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
+- [7 Things You Should See and do in Chicago](https://travel.allwomenstalk.com/things-you-should-see-and-do-in-chicago/)
+- [7 famous landmarks](https://travel.allwomenstalk.com/national-landmarks-you-must-see-at-least-once/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Sights to See in Germany](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
 
 ## Site Information
 

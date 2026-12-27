@@ -1,12 +1,12 @@
 ---
-title: "7 Wonders of Egypt ..."
-description: "The Temple of Karnak; The Great Sphinx; The Great Pyramid; The Temple of Luxor; Abu Simbel"
+title: "7 Wonders of Egypt"
+description: "Whenever you think of Egypt inevitably you throw in the word ancient."
 url: "https://travel.allwomenstalk.com/7-wonders-of-egypt/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Wonders of Egypt ...
+# 7 Wonders of Egypt
 
 Whenever you think of Egypt inevitably you throw in the word ancient. Anything modern in this country really has to fight for attention alongside the sites and sights of antiquity that are instantly recognisable the world over. Here are 7 wonders of Egypt.
 
@@ -72,18 +72,18 @@ Top Photo Credit: [Fouad GM](https://www.flickr.com/photos/fouadgm/3955281629/)
 
 ## Related Posts
 
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
-- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
-- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
 - [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
+- [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
+- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
+- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
 
 ## Site Information
 

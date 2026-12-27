@@ -1,12 +1,12 @@
 ---
-title: "Around the States in 50 National Parks and Preserves ..."
-description: "Alabama – Little River Canyon Preserve; Alaska - Lake Clark National Park; Arizona - Saguero National Park; Arkansas – Hot Springs National Park"
+title: "Around the States in 50 National Parks and Preserves"
+description: "You’ve probably all heard of Yellowstone, The Everglades, Denali and Rocky Mountain National Park but how about some of the smaller, less known gems…"
 url: "https://travel.allwomenstalk.com/around-the-states-in-national-parks-and-preserves/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# Around the States in 50 National Parks and Preserves ...
+# Around the States in 50 National Parks and Preserves
 
 You’ve probably all heard of Yellowstone, The Everglades, Denali and Rocky Mountain National Park but how about some of the smaller, less known gems around the country. There’s a wealth of national park country out there, just waiting for you to discover it. Here are some of the lesser known and smaller gems:
 
@@ -216,18 +216,18 @@ If you want to find out more about what’s local to your home state, visit the 
 
 ## Related Posts
 
-- [happiest province in canada](https://travel.allwomenstalk.com/named-the-happiest-countries-in-the-world-for/)
-- [Treat Yourself to a Ticket for These Fabulous Fest...](https://travel.allwomenstalk.com/treat-yourself-to-a-ticket-for-these-fabulous-festivals-around-the-world/)
+- [7 U.S. Running Trails You Have to Try Once in Your Life](https://running.allwomenstalk.com/u-s-running-trails-you-have-to-try-once-in-your-life/)
 - [why visit the lake district](https://travel.allwomenstalk.com/compelling-reasons-to-visit-the-english-lake-district/)
-- [7 U.S. Running Trails You Have to Try Once in Your...](https://running.allwomenstalk.com/u-s-running-trails-you-have-to-try-once-in-your-life/)
-- [vinopolis london bridge](https://travel.allwomenstalk.com/the-choice-london-hotels-for-all-budgets/)
 - [best kid friendly european cities](https://travel.allwomenstalk.com/european-cities-where-families-travelling-with-kids-feel-at-home/)
-- [finding neverland playbill](https://music.allwomenstalk.com/going-to-nyc-make-your-way-to-broadway-to-see-these-spectacular-shows/)
-- [Reasons to Visit the Capital: the Best Annual Even...](https://travel.allwomenstalk.com/reasons-to-visit-the-capital-the-best-annual-events-in-washington-dc/)
 - [unesco world heritage sites in canada](https://travel.allwomenstalk.com/natural-unesco-world-heritage-sites-in-canada/)
-- [Are These the Best Museums in the USA? Trip Adviso...](https://travel.allwomenstalk.com/are-these-the-best-museums-in-the-usa-trip-advisor-members-think-so/)
-- [7 Amazing Places to Backpack in America ...](https://travel.allwomenstalk.com/7-amazing-places-to-backpack-in-america/)
-- [10 Retro Places to Visit ...](https://travel.allwomenstalk.com/retro-places-to-visit/)
+- [Are These the Best Museums in the USA? Trip Advisor Members Think so](https://travel.allwomenstalk.com/are-these-the-best-museums-in-the-usa-trip-advisor-members-think-so/)
+- [Reasons to Visit the Capital: the Best Annual Events in Washington DC](https://travel.allwomenstalk.com/reasons-to-visit-the-capital-the-best-annual-events-in-washington-dc/)
+- [finding neverland playbill](https://music.allwomenstalk.com/going-to-nyc-make-your-way-to-broadway-to-see-these-spectacular-shows/)
+- [Treat Yourself to a Ticket for These Fabulous Festivals around the World](https://travel.allwomenstalk.com/treat-yourself-to-a-ticket-for-these-fabulous-festivals-around-the-world/)
+- [vinopolis london bridge](https://travel.allwomenstalk.com/the-choice-london-hotels-for-all-budgets/)
+- [happiest province in canada](https://travel.allwomenstalk.com/named-the-happiest-countries-in-the-world-for/)
+- [7 Amazing Places to Backpack in America](https://travel.allwomenstalk.com/7-amazing-places-to-backpack-in-america/)
+- [10 Retro Places to Visit](https://travel.allwomenstalk.com/retro-places-to-visit/)
 
 ## Site Information
 

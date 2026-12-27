@@ -1,12 +1,12 @@
 ---
-title: "7 Infamous and Famous Lost Cities of the World ..."
-description: "Troy; Angkor; Petra; Pompeii; Machu Picchu"
+title: "7 Infamous and Famous Lost Cities of the World"
+description: "The lost cities of the world are an enigmatic collection of reality and myth."
 url: "https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Infamous and Famous Lost Cities of the World ...
+# 7 Infamous and Famous Lost Cities of the World
 
 The lost cities of the world are an enigmatic collection of reality and myth. For some, there is genuine and very real evidence that these places once existed, while for others, their stories are forever shrouded in myth, and are still waiting to be discovered. Some lost cities were abandoned and left to go to ruin and decay, while others may have suffered at the hands of a disaster. Whether still lost or rediscovered, the lost cities of the world have long been a source of fascination for historians, archaeologists and travelers.
 
@@ -56,18 +56,18 @@ Do the world’s lost cities fire your imagination? Having been to Pompeii, Troy
 
 ## Related Posts
 
+- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
+- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
 - [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
 - [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
-- [abandoned places in new orleans](https://travel.allwomenstalk.com/haunted-places-in-louisiana-to-scare-the-living-daylights-out-of-you/)
-- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
-- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
-- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
-- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
 - [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
-- [sights in san francisco](https://travel.allwomenstalk.com/sights-youve-got-to-see-in-san-francisco/)
+- [abandoned places in new orleans](https://travel.allwomenstalk.com/haunted-places-in-louisiana-to-scare-the-living-daylights-out-of-you/)
+- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
+- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
 - [mountain climbing places](https://travel.allwomenstalk.com/amazing-places-to-go-rock-climbing/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [7 Most Infamous Criminals in History ...](https://allwomenstalk.com/7-most-infamous-criminals-in-history/)
+- [sights in san francisco](https://travel.allwomenstalk.com/sights-youve-got-to-see-in-san-francisco/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [7 Most Infamous Criminals in History](https://allwomenstalk.com/7-most-infamous-criminals-in-history/)
 
 ## Site Information
 

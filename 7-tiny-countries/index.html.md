@@ -1,12 +1,12 @@
 ---
-title: "7 Tiny Countries ..."
-description: "Monaco; The Marshall Islands; San Marino; Nauru; St. Kitts and Nevis"
+title: "7 Tiny Countries"
+description: "As the world shrinks in terms of travel opportunities, we’re running out of new places to discover."
 url: "https://travel.allwomenstalk.com/7-tiny-countries/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Tiny Countries ...
+# 7 Tiny Countries
 
 As the world shrinks in terms of travel opportunities, we’re running out of new places to discover. Whilst the big countries of the world hawk their charms, the little lands get lost in the mêlée but some of these tiny countries are fascinating places that make them worthy of their name on the map. Here are 8 tiny countries you may have never heard mention of before but I hope you find them all of interest.
 
@@ -74,18 +74,18 @@ Top Photo Credit: [fsse8info](https://www.flickr.com/photos/fsse-info/2792355658
 
 ## Related Posts
 
-- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
+- [10 Top Places for Afternoon Tea in London](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
 - [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
-- [12 Photos of "Despicable Me" in London ...](https://celebs.allwomenstalk.com/despicable-me-in-london/)
-- [best oysters in united states](https://food.allwomenstalk.com/outstanding-places-to-eat-oysters-in-america/)
-- [10 Top Places for Afternoon Tea in London ...](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
-- [cuba road illinois](https://paranormal.allwomenstalk.com/7-haunted-places-to-visit-in-illinois/)
-- [5 Most Haunted Places ...](https://twilight.allwomenstalk.com/5-most-haunted-places/)
-- [10 Absolute Musts to do in Spain ...](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
-- [where did harry potter film](https://travel.allwomenstalk.com/wickedly-wizardly-places-where-harry-potter-was-filmed/)
+- [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
+- [10 Absolute Musts to do in Spain](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
 - [why visit vienna](https://travel.allwomenstalk.com/enthusiastic-and-convincing-reasons-to-visit-vienna/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
-- [10 Really Cool Small Towns in America ...](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [5 Most Haunted Places](https://twilight.allwomenstalk.com/5-most-haunted-places/)
+- [cuba road illinois](https://paranormal.allwomenstalk.com/7-haunted-places-to-visit-in-illinois/)
+- [where did harry potter film](https://travel.allwomenstalk.com/wickedly-wizardly-places-where-harry-potter-was-filmed/)
+- [12 Photos of "Despicable Me" in London](https://celebs.allwomenstalk.com/despicable-me-in-london/)
+- [best oysters in united states](https://food.allwomenstalk.com/outstanding-places-to-eat-oysters-in-america/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [10 Really Cool Small Towns in America](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
 
 ## Site Information
 

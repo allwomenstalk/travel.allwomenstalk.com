@@ -1,12 +1,12 @@
 ---
-title: "7 Hipster Havens to Get Your Groove on ..."
-description: "San Francisco; Amsterdam, Netherlands; East London, U.K; Melbourne, Australia; Mexico City, Mexico"
+title: "7 Hipster Havens to Get Your Groove on"
+description: "Hipster havens, are in a word – fun! They have such a supercool vibe."
 url: "https://travel.allwomenstalk.com/hipster-havens-to-get-your-groove-on/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Hipster Havens to Get Your Groove on ...
+# 7 Hipster Havens to Get Your Groove on
 
 Hipster havens, are in a word – fun! They have such a supercool vibe. Everyone is super-relaxed (even though detractors would probably say they’re “spaced out”), the pace is seemingly slow yet there’s a lot going on, and pretty much, most of the time, anything goes. If you really want to get your groove on you next trip, head for one of these hipster havens.
 
@@ -56,18 +56,18 @@ So my supercool hipster chicks, any of these hipster havens sing out to you?
 
 ## Related Posts
 
-- [hard rock pump up songs](https://music.allwomenstalk.com/workout-songs-that-will-seriously-get-you-pumped/)
-- [songs that help you study](https://music.allwomenstalk.com/songs-to-keep-you-focused-while-studying/)
+- [feel good musicals](https://movies.allwomenstalk.com/fun-musicals-that-i-love-and-you-will-too/)
 - [biggest edm artists](https://music.allwomenstalk.com/amazing-edm-artists-youve-got-to-listen-to/)
+- [hard rock pump up songs](https://music.allwomenstalk.com/workout-songs-that-will-seriously-get-you-pumped/)
 - [greg holden the lost boy chords](https://music.allwomenstalk.com/amazing-songs-from-tv-shows-that-youve-got-to-listen-to/)
 - [taylor swift autotune](https://music.allwomenstalk.com/amazing-singers-who-really-dont-need-autotune/)
 - [lee macdougall](https://music.allwomenstalk.com/songs-by-lee-macdougall-that-you-have-to-listen-to/)
-- [lead singer of twisted sister](https://music.allwomenstalk.com/shock-rockers-who-spark-controversy/)
+- [songs that help you study](https://music.allwomenstalk.com/songs-to-keep-you-focused-while-studying/)
 - [does rolling stone magazine still exist](https://music.allwomenstalk.com/music-magazines-to-read-for-the-latest-scoop/)
-- [feel good musicals](https://movies.allwomenstalk.com/fun-musicals-that-i-love-and-you-will-too/)
+- [lead singer of twisted sister](https://music.allwomenstalk.com/shock-rockers-who-spark-controversy/)
 - [hard core workout](https://music.allwomenstalk.com/hardcore-rock-songs-to-workout-to/)
-- [7 Ways to Travel in Style ...](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
-- [7 Best Celebs with Indie Style ...](https://allwomenstalk.com/7-best-celebs-with-indie-style/)
+- [7 Ways to Travel in Style](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
+- [7 Best Celebs with Indie Style](https://allwomenstalk.com/7-best-celebs-with-indie-style/)
 
 ## Site Information
 

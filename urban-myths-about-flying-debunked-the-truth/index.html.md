@@ -1,9 +1,9 @@
 ---
 title: "9 Urban Myths about Flying Debunked: the Truth!"
-description: "Falling Waste; Gadgets Cause Crashes; Air Sickness; The Food Sucks!; Doors Open"
+description: "The urban myths about flying are enough to put anyone who doesn’t like the idea of being 30,000 feet in the air off the whole idea of even stepping onto…"
 url: "https://travel.allwomenstalk.com/urban-myths-about-flying-debunked-the-truth/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2013-08-21"
 ---
 
 # 9 Urban Myths about Flying Debunked: the Truth!
@@ -52,18 +52,18 @@ Did you believe in any of these urban myths about flying before I debunked them?
 
 ## Related Posts
 
-- [9 Unusual Facts about the Human Body ...](https://lifestyle.allwomenstalk.com/unusual-facts-about-the-human-body/)
-- [7 Super Neat Facts about Breastfeeding You Probabl...](https://parenting.allwomenstalk.com/super-neat-facts-about-breastfeeding-you-probably-didnt-know/)
-- [animal abuse in the food industry](https://food.allwomenstalk.com/fascinating-things-to-know-about-whole-foods/)
-- [facts about speech pathology](https://health.allwomenstalk.com/interesting-facts-about-speech-disorders-and-their-effects-on-people/)
-- [weird british facts](https://travel.allwomenstalk.com/bizarre-facts-about-great-britain-even-the-british-dont-know/)
+- [7 Things You Never Knew about Where Your Groceries Come from](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
 - [black shadow in room](https://paranormal.allwomenstalk.com/things-you-need-to-know-about-shadow-people/)
-- [7 Fun Facts about Halloween You Might Not Know ...](https://lifestyle.allwomenstalk.com/fun-facts-about-halloween-you-might-not-know/)
+- [facts about speech pathology](https://health.allwomenstalk.com/interesting-facts-about-speech-disorders-and-their-effects-on-people/)
+- [animal abuse in the food industry](https://food.allwomenstalk.com/fascinating-things-to-know-about-whole-foods/)
 - [weird honey](https://health.allwomenstalk.com/quite-weird-and-pretty-awesome-uses-for-honey-you-didnt-know-about/)
-- [7 Interesting and True Things Your Boss Will Never...](https://money.allwomenstalk.com/interesting-and-true-things-your-boss-will-never-tell-you/)
-- [7 Things You Never Knew about Where Your Groceries...](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
-- [5 Facts on UFO's ...](https://twilight.allwomenstalk.com/5-facts-on-ufos/)
-- [10 Little Known Facts about 9/11 ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
+- [weird british facts](https://travel.allwomenstalk.com/bizarre-facts-about-great-britain-even-the-british-dont-know/)
+- [7 Interesting and True Things Your Boss Will Never Tell You](https://money.allwomenstalk.com/interesting-and-true-things-your-boss-will-never-tell-you/)
+- [7 Fun Facts about Halloween You Might Not Know](https://lifestyle.allwomenstalk.com/fun-facts-about-halloween-you-might-not-know/)
+- [7 Super Neat Facts about Breastfeeding You Probably Didn't Know](https://parenting.allwomenstalk.com/super-neat-facts-about-breastfeeding-you-probably-didnt-know/)
+- [9 Unusual Facts about the Human Body](https://lifestyle.allwomenstalk.com/unusual-facts-about-the-human-body/)
+- [5 Facts on UFO's](https://twilight.allwomenstalk.com/5-facts-on-ufos/)
+- [10 Little Known Facts about 9/11](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
 
 ## Site Information
 

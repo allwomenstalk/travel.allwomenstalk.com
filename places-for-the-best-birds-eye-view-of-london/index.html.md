@@ -1,12 +1,12 @@
 ---
-title: "7 Places for the Best Bird's Eye View of London ..."
-description: "London Eye; O2 Arena; The Shard; Parliament Hill; Greenwich Observatory"
+title: "7 Places for the Best Bird's Eye View of London"
+description: "I love to visit places to get a bird’s eye view of London."
 url: "https://travel.allwomenstalk.com/places-for-the-best-birds-eye-view-of-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Places for the Best Bird's Eye View of London ...
+# 7 Places for the Best Bird's Eye View of London
 
 I love to visit places to get a bird’s eye view of London. Looking down and across the city you get to see what you can’t appreciate at street level, and that is the diversity of the architecture, plus how packed the city is, yet how much is given over to its green spaces. Want to know the best places for the best bird’s eye view of London … coming right up!
 
@@ -56,18 +56,18 @@ These are the main places to get a bird’s eye view of London and they provide 
 
 ## Related Posts
 
-- [neighborhoods now](https://travel.allwomenstalk.com/made-over-neighborhoods-now-worth-visiting/)
-- [shoes in northampton](https://shoes.allwomenstalk.com/interesting-exhibits-at-the-northampton-shoe-museum/)
-- [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
-- [book bench](https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/)
-- [places to visit in harmony](https://travel.allwomenstalk.com/places-where-nature-and-spirituality-meet-in-harmony/)
-- [the xianren bridge is located in guangxi province ...](https://travel.allwomenstalk.com/wondrous-natural-arches-around-the-world/)
-- [coromandel peninsula things to do](https://travel.allwomenstalk.com/places-of-beauty-and-attractions-of-the-coromandel-peninsula-nz/)
+- [the xianren bridge is located in guangxi province china](https://travel.allwomenstalk.com/wondrous-natural-arches-around-the-world/)
 - [best place to visit cotswolds](https://travel.allwomenstalk.com/places-to-visit-in-the-cotswolds/)
+- [shoes in northampton](https://shoes.allwomenstalk.com/interesting-exhibits-at-the-northampton-shoe-museum/)
 - [seeing the world from a different angle](https://travel.allwomenstalk.com/ways-to-see-the-world-from-a-different-angle/)
+- [places to visit in harmony](https://travel.allwomenstalk.com/places-where-nature-and-spirituality-meet-in-harmony/)
 - [bizarre the coffee bar](https://travel.allwomenstalk.com/bizarre-bars-around-the-world-you-need-to-visit/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [coromandel peninsula things to do](https://travel.allwomenstalk.com/places-of-beauty-and-attractions-of-the-coromandel-peninsula-nz/)
+- [neighborhoods now](https://travel.allwomenstalk.com/made-over-neighborhoods-now-worth-visiting/)
+- [book bench](https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/)
+- [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

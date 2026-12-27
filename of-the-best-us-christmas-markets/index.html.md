@@ -1,12 +1,12 @@
 ---
-title: "9 of the Best US Christmas Markets ..."
-description: "The Great Dickens Christmas Fair in San Francisco, California; Winter Village in New York City, New York; Christkindlmarket in Bethlehem, Pennsylvania"
+title: "9 of the Best US Christmas Markets"
+description: "If the Christmas markets in the US are anything like the European Christmas markets, I highly recommend you visit one."
 url: "https://travel.allwomenstalk.com/of-the-best-us-christmas-markets/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-28"
 ---
 
-# 9 of the Best US Christmas Markets ...
+# 9 of the Best US Christmas Markets
 
 If the Christmas markets in the US are anything like the European Christmas markets, I highly recommend you visit one. The atmosphere, the sights and sounds, the wonderful smells so redolent of the season, the things to do, the things to buy as well as all the delicious food and warming drinks really make for a magical experience. Where to go?
 
@@ -68,18 +68,18 @@ They sound great don’t they? If you haven’t got the seasonal feels yet, a vi
 
 ## Related Posts
 
+- [The Best Places in the World for Runners to Hit the Ground and See the Sights](https://running.allwomenstalk.com/the-best-places-in-the-world-to-go-for-a-run/)
+- [The Very Best Places to See in the New Year](https://travel.allwomenstalk.com/the-very-best-places-to-see-in-the-new-year/)
+- [17 New Tourist Attractions for 2016](https://travel.allwomenstalk.com/new-tourist-attractions-for/)
+- [The Best Places to Drink Beer on St. Patrick's Day](https://travel.allwomenstalk.com/the-best-places-to-drink-beer-on-st-patricks-day/)
+- [green landmarks](https://travel.allwomenstalk.com/iconic-landmarks-that-celebrate-st-patricks-day-by-going-green/)
+- [The European Refugee Crisis in Pictures](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
 - [paris for art lovers](https://travel.allwomenstalk.com/places-in-paris-for-art-lovers-other-than-the-louvre/)
 - [remarkable sculptures](https://travel.allwomenstalk.com/worlds-most-astonishing-sculptures-every-cultured-girl-must-see/)
-- [7 Green Places to Visit if You Want to Find Inner ...](https://inspiration.allwomenstalk.com/green-spaces-to-find-inner-peace/)
-- [The European Refugee Crisis in Pictures ...](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
-- [17 New Tourist Attractions for 2016 ...](https://travel.allwomenstalk.com/new-tourist-attractions-for/)
-- [The Best Places to Drink Beer on St. Patrick's Day...](https://travel.allwomenstalk.com/the-best-places-to-drink-beer-on-st-patricks-day/)
 - [best places to watch solar eclipse](https://travel.allwomenstalk.com/of-the-best-places-in-america-to-watch-the-total-solar-eclipse-this-august/)
-- [The Very Best Places to See in the New Year ...](https://travel.allwomenstalk.com/the-very-best-places-to-see-in-the-new-year/)
-- [green landmarks](https://travel.allwomenstalk.com/iconic-landmarks-that-celebrate-st-patricks-day-by-going-green/)
-- [The Best Places in the World for Runners to Hit th...](https://running.allwomenstalk.com/the-best-places-in-the-world-to-go-for-a-run/)
-- [10 Absolutely Fabulous Christmas Markets for Festi...](https://travel.allwomenstalk.com/absolutely-fabulous-christmas-markets-for-festive-cheer-and-revelry/)
-- [The 10 Best American Cities to Visit in Winter ...](https://travel.allwomenstalk.com/the10-best-american-cities-to-visit-in-winter/)
+- [7 Green Places to Visit if You Want to Find Inner Peace in Life](https://inspiration.allwomenstalk.com/green-spaces-to-find-inner-peace/)
+- [10 Absolutely Fabulous Christmas Markets for Festive Cheer and Revelry](https://travel.allwomenstalk.com/absolutely-fabulous-christmas-markets-for-festive-cheer-and-revelry/)
+- [The 10 Best American Cities to Visit in Winter](https://travel.allwomenstalk.com/the10-best-american-cities-to-visit-in-winter/)
 
 ## Site Information
 

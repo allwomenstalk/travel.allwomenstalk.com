@@ -1,12 +1,12 @@
 ---
-title: "10 Survival Tips for Holiday Travel ..."
-description: "Be Internet Savvy; No Luggage; Get to the Airport Early; Have a Back up Plan; Bored Children"
+title: "10 Survival Tips for Holiday Travel"
+description: "Holiday travel can sound exciting – either travelling to be with family or getting away for a special Christmas."
 url: "https://travel.allwomenstalk.com/survival-tips-for-holiday-travel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Survival Tips for Holiday Travel ...
+# 10 Survival Tips for Holiday Travel
 
 Holiday travel can sound exciting – either travelling to be with family or getting away for a special Christmas. But, traveling for the holidays can end up being stressful when things go wrong. Holiday travel with difficult companions or when plans go awry can end up in tears – usually yours. Here are 10 Survival Tips for Holiday Travel.
 
@@ -52,22 +52,20 @@ Look around you – everyone is in the same boat. You all want to get to whereve
 
 Holiday travel is a fun an exciting time and can be stress free if you just take the time to plan a bit beforehand. Which one of these 10 Survival tips for holiday travel will you use?
 
-Top Image Source: _marcusmam.com_
-
 ## Related Posts
 
+- [8 Tips for Affordable Ski Vacations](https://travel.allwomenstalk.com/tips-for-affordable-ski-vacations/)
 - [travel style tips](https://fashion.allwomenstalk.com/tips-for-traveling-in-style/)
-- [8 Tips for Affordable Ski Vacations ...](https://travel.allwomenstalk.com/tips-for-affordable-ski-vacations/)
-- [10 Travel Tips for Vegetarians and Vegans ...](https://travel.allwomenstalk.com/travel-tips-for-vegetarians-and-vegans/)
-- [a road trip to remember](https://travel.allwomenstalk.com/tips-for-planning-a-road-trip-to-remember/)
-- [8 Tips to Keep You Healthy While Flying ...](https://health.allwomenstalk.com/tips-to-keep-you-healthy-while-flying/)
+- [7 Excellent Tips for Staycations](https://travel.allwomenstalk.com/excellent-tips-for-staycations/)
+- [9 Tips for Surviving Travel Emergencies](https://travel.allwomenstalk.com/tips-for-surviving-travel-emergencies/)
+- [10 Travel Tips for Vegetarians and Vegans](https://travel.allwomenstalk.com/travel-tips-for-vegetarians-and-vegans/)
+- [7 Tips on Packing to Study Abroad](https://travel.allwomenstalk.com/tips-on-packing-to-study-abroad/)
+- [7 Tips on How to save on Last-Minute Travel](https://money.allwomenstalk.com/tips-on-how-to-save-on-last-minute-travel/)
 - [adventure planning](https://travel.allwomenstalk.com/tips-for-planning-adventure-trips/)
-- [9 Tips for Surviving Travel Emergencies ...](https://travel.allwomenstalk.com/tips-for-surviving-travel-emergencies/)
-- [7 Excellent Tips for Staycations ...](https://travel.allwomenstalk.com/excellent-tips-for-staycations/)
-- [7 Tips on How to save on Last-Minute Travel ...](https://money.allwomenstalk.com/tips-on-how-to-save-on-last-minute-travel/)
-- [7 Tips on Packing to Study Abroad ...](https://travel.allwomenstalk.com/tips-on-packing-to-study-abroad/)
-- [7 Tips to Help You Pack for Your Holiday ...](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
-- [7 Planning Tips for Your Next Road Trip ...](https://travel.allwomenstalk.com/planning-tips-for-your-next-road-trip/)
+- [8 Tips to Keep You Healthy While Flying](https://health.allwomenstalk.com/tips-to-keep-you-healthy-while-flying/)
+- [a road trip to remember](https://travel.allwomenstalk.com/tips-for-planning-a-road-trip-to-remember/)
+- [7 Tips to Help You Pack for Your Holiday](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
+- [7 Planning Tips for Your Next Road Trip](https://travel.allwomenstalk.com/planning-tips-for-your-next-road-trip/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Smart Ways to Get Air Miles without Flying ..."
-description: "Shopping; Car Rental; Dining out; Say It with Flowers; Stay in a Hotel"
+title: "8 Smart Ways to Get Air Miles without Flying"
+description: "Air miles are great if you are frequent flyer."
 url: "https://travel.allwomenstalk.com/smart-ways-to-get-air-miles-without-flying/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 8 Smart Ways to Get Air Miles without Flying ...
+# 8 Smart Ways to Get Air Miles without Flying
 
 Air miles are great if you are frequent flyer. The rewards can add up quite significantly, especially if you have a credit card with an air miles rewards program. Things are even rosier if you know **how to get air miles without needing to** board a plane. If you want to build up air miles to save them for a special trip there are some creative and practical ways to increase air miles balance. Here are 8 Smart Ways to Get Air Miles Without Flying:
 
@@ -50,18 +50,18 @@ Top Photo Credit: [etrnlsuns](http://etrnlsuns.blogspot.com/2011/12/skorea-plaid
 
 ## Related Posts
 
-- [7 Smart Ways to Spend Less ...](https://money.allwomenstalk.com/smart-ways-to-spend-less/)
-- [7 Little Known Ways to save Money ...](https://money.allwomenstalk.com/little-known-ways-to-save-money/)
-- [8 Great Ways to save Money on Textbooks ...](https://money.allwomenstalk.com/great-ways-to-save-money-on-textbooks/)
-- [cut the check restaurant](https://food.allwomenstalk.com/ways-to-cut-restaurant-bills/)
-- [10 Pragmatic Ways to Be Better at Saving Money ...](https://money.allwomenstalk.com/pragmatic-ways-to-be-better-at-saving-money/)
-- [8 Smart Ways to Bag a Book Bargain ...](https://lifestyle.allwomenstalk.com/smart-ways-to-bag-a-book-bargain/)
-- [how to make grocery shopping easier](https://food.allwomenstalk.com/useful-tips-to-make-grocery-shopping-easier/)
-- [7 Techniques to Reduce Your Daily Spendings ...](https://money.allwomenstalk.com/techniques-to-reduce-your-daily-spendings/)
-- [7 Smart Ways to save Money on Beauty and Still Loo...](https://money.allwomenstalk.com/smart-ways-to-save-money-on-beauty-and-still-look-gorgeous/)
 - [being a cheapskate](https://money.allwomenstalk.com/advantages-of-being-a-cheapskate/)
-- [9 Ways to Get the Cheapest Airfare ...](https://travel.allwomenstalk.com/ways-to-get-the-cheapest-airfare/)
-- [9 Fabulous Ways to Be Paid to Travel ...](https://travel.allwomenstalk.com/fabulous-ways-to-be-paid-to-travel/)
+- [8 Great Ways to save Money on Textbooks](https://money.allwomenstalk.com/great-ways-to-save-money-on-textbooks/)
+- [7 Little Known Ways to save Money](https://money.allwomenstalk.com/little-known-ways-to-save-money/)
+- [10 Pragmatic Ways to Be Better at Saving Money](https://money.allwomenstalk.com/pragmatic-ways-to-be-better-at-saving-money/)
+- [8 Smart Ways to Bag a Book Bargain](https://lifestyle.allwomenstalk.com/smart-ways-to-bag-a-book-bargain/)
+- [7 Smart Ways to save Money on Beauty and Still Look Gorgeous](https://money.allwomenstalk.com/smart-ways-to-save-money-on-beauty-and-still-look-gorgeous/)
+- [cut the check restaurant](https://food.allwomenstalk.com/ways-to-cut-restaurant-bills/)
+- [7 Smart Ways to Spend Less](https://money.allwomenstalk.com/smart-ways-to-spend-less/)
+- [7 Techniques to Reduce Your Daily Spendings](https://money.allwomenstalk.com/techniques-to-reduce-your-daily-spendings/)
+- [how to make grocery shopping easier](https://food.allwomenstalk.com/useful-tips-to-make-grocery-shopping-easier/)
+- [9 Ways to Get the Cheapest Airfare](https://travel.allwomenstalk.com/ways-to-get-the-cheapest-airfare/)
+- [9 Fabulous Ways to Be Paid to Travel](https://travel.allwomenstalk.com/fabulous-ways-to-be-paid-to-travel/)
 
 ## Site Information
 

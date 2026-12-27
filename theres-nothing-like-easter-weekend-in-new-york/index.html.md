@@ -1,12 +1,12 @@
 ---
-title: "Exciting Things to do in New York at Easter ..."
-description: "Evening Cocktail & Craft: Natural Easter Egg Dyeing; Easter PArade and Bonnet Festival; Blooms and Cocktails at New York Botanical Garden Orchid Show"
+title: "Exciting Things to do in New York at Easter"
+description: "Whether you're a resident or just visiting, there are fabulous things to do in New York at Easter . What’s your idea of a great Easter?"
 url: "https://travel.allwomenstalk.com/theres-nothing-like-easter-weekend-in-new-york/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Exciting Things to do in New York at Easter ...
+# Exciting Things to do in New York at Easter
 
 Whether you're a resident or just visiting, there are fabulous **things to do in New York at Easter**. What’s your idea of a great Easter? Chomping on piles of chocolate eggs? Enjoying a special dinner – maybe a huge Easter ham – with family? How about something more exciting? Well then – there’s nothing quite like **Easter in New York**.
 
@@ -49,18 +49,18 @@ Spend Easter in New York and it will certainly be like no other Easter. Where ar
 
 ## Related Posts
 
-- [Have an Egg-cellent Easter with These Fun Ideas fo...](https://parenting.allwomenstalk.com/have-an-egg-cellent-easter-with-these-fun-ideas-for-the-family/)
-- [riche stylo unforgettable](https://lifestyle.allwomenstalk.com/how-to-make-any-birthday-bash-unforgettable/)
-- [Make Your Mama Smile on Mother's Day with These Sw...](https://lifestyle.allwomenstalk.com/make-your-mama-smile-on-mothers-day-with-these-sweet-activities/)
-- [7 Things to do in with the Colors in Your Palette ...](https://makeup.allwomenstalk.com/things-to-do-in-with-the-colors-in-your-palette-that-arent-your-faves/)
-- [Summer Activities Parents Will Enjoy as Much as Th...](https://parenting.allwomenstalk.com/summer-activities-parents-will-enjoy-as-much-as-their-kids/)
+- [Have an Egg-cellent Easter with These Fun Ideas for the Family](https://parenting.allwomenstalk.com/have-an-egg-cellent-easter-with-these-fun-ideas-for-the-family/)
 - [things to do with boyfriend](https://love.allwomenstalk.com/things-thatre-more-fun-when-you-do-them-with-your-boyfriend/)
-- [Alternative Things to do when You CanNot Be Drinki...](https://lifestyle.allwomenstalk.com/alternative-things-to-do-when-you-can-not-be-drinking-at-a-party/)
+- [11 Awesome Ideas to Add to Your Couple's Bucket List](https://love.allwomenstalk.com/awesome-ideas-to-add-to-your-couples-bucket-list/)
+- [riche stylo unforgettable](https://lifestyle.allwomenstalk.com/how-to-make-any-birthday-bash-unforgettable/)
 - [seattle in 24 hours](https://travel.allwomenstalk.com/how-to-spend-hours-in-seattle/)
-- [11 Awesome Ideas to Add to Your Couple's Bucket Li...](https://love.allwomenstalk.com/awesome-ideas-to-add-to-your-couples-bucket-list/)
-- [Banish Boredom - Take up a New Hobby ...](https://lifestyle.allwomenstalk.com/banish-boredom-take-up-a-new-hobby/)
-- [There's an Interesting Story in Yesterday's New Yo...](https://allwomenstalk.com/theres-an-interesting-story-in-yesterdays-new-yo/)
-- [There's an Interesting Story in Yesterday's New Yo...](https://allwomenstalk.com/theres-an-interesting-story-in-yesterdays-new-yo-snarkspot/)
+- [Make Your Mama Smile on Mother's Day with These Sweet Activities](https://lifestyle.allwomenstalk.com/make-your-mama-smile-on-mothers-day-with-these-sweet-activities/)
+- [7 Things to do in with the Colors in Your Palette That Aren't Your Faves](https://makeup.allwomenstalk.com/things-to-do-in-with-the-colors-in-your-palette-that-arent-your-faves/)
+- [Alternative Things to do when You CanNot Be Drinking at a Party](https://lifestyle.allwomenstalk.com/alternative-things-to-do-when-you-can-not-be-drinking-at-a-party/)
+- [Summer Activities Parents Will Enjoy as Much as Their Kids](https://parenting.allwomenstalk.com/summer-activities-parents-will-enjoy-as-much-as-their-kids/)
+- [Banish Boredom - Take up a New Hobby](https://lifestyle.allwomenstalk.com/banish-boredom-take-up-a-new-hobby/)
+- [There's an Interesting Story in Yesterday's New Yo](https://allwomenstalk.com/theres-an-interesting-story-in-yesterdays-new-yo/)
+- [There's an Interesting Story in Yesterday's New Yo](https://allwomenstalk.com/theres-an-interesting-story-in-yesterdays-new-yo-snarkspot/)
 
 ## Site Information
 

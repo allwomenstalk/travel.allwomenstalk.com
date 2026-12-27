@@ -1,12 +1,12 @@
 ---
-title: "7 Islands to See before You Die ..."
-description: "Bora Bora; Vancouver Island; Ischia; Island of the Gods; Easter Island"
+title: "7 Islands to See before You Die"
+description: "I’ve been to a few different islands in my time, but only one of them is on this list of 7 islands to see before you die."
 url: "https://travel.allwomenstalk.com/7-islands-to-see-before-you-die/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 7 Islands to See before You Die ...
+# 7 Islands to See before You Die
 
 I’ve been to a few different islands in my time, but only one of them is on this list of 7 islands to see before you die. I hope to get a chance to visit the rest of these islands and take my family to see them as well. Even if you don’t get the chance to actually visit each place described below, I recommend at least checking out some pictures of each one on line. They are all very unique!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [18%_silver](https://www.flickr.com/photos/8448777@N03/4861906
 
 ## Related Posts
 
-- [canada winter holidays](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
 - [backpack america](https://travel.allwomenstalk.com/7-amazing-places-to-backpack-in-america/)
-- [10 Best Budget Destinations for 2012 ...](https://travel.allwomenstalk.com/best-budget-destinations-for/)
-- [7 Best Beaches in the USA ...](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
-- [7 European Destinations to Consider Vacationing in...](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
-- [21 mind blowing trips of a lifetime](https://travel.allwomenstalk.com/river-trips-of-a-lifetime/)
-- [top winter sports](https://travel.allwomenstalk.com/top-destinations-for-winter-sports/)
-- [8 Amazingly Spectacular Places to Enjoy a Soak ...](https://travel.allwomenstalk.com/amazingly-spectacular-places-to-enjoy-a-soak/)
-- [5 Places to Travel on Your Honeymoon in Italy ...](https://wedding.allwomenstalk.com/5-places-to-travel-on-your-honeymoon-in-italy/)
+- [10 Best Budget Destinations for 2012](https://travel.allwomenstalk.com/best-budget-destinations-for/)
 - [the breathtaking view](https://travel.allwomenstalk.com/breathtaking-views-from-an-airplane/)
-- [10 Trips to Take before You Die …](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
-- [7 Places to Visit before They Disappear ...](https://travel.allwomenstalk.com/places-to-visit-before-they-disappear/)
+- [top winter sports](https://travel.allwomenstalk.com/top-destinations-for-winter-sports/)
+- [8 Amazingly Spectacular Places to Enjoy a Soak](https://travel.allwomenstalk.com/amazingly-spectacular-places-to-enjoy-a-soak/)
+- [7 Best Beaches in the USA](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
+- [7 European Destinations to Consider Vacationing in](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
+- [21 mind blowing trips of a lifetime](https://travel.allwomenstalk.com/river-trips-of-a-lifetime/)
+- [canada winter holidays](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
+- [5 Places to Travel on Your Honeymoon in Italy](https://wedding.allwomenstalk.com/5-places-to-travel-on-your-honeymoon-in-italy/)
+- [10 Trips to Take before You Die](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
+- [7 Places to Visit before They Disappear](https://travel.allwomenstalk.com/places-to-visit-before-they-disappear/)
 
 ## Site Information
 

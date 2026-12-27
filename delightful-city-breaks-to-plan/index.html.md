@@ -1,12 +1,12 @@
 ---
-title: "17 Delightful City Breaks to Plan ..."
-description: "London; Paris; New York; Berlin; Prague"
+title: "17 Delightful City Breaks to Plan"
+description: "If there's anything I love and would encourage absolutely everyone to do, it's to travel, and city breaks are a great way to start seeing the world…"
 url: "https://travel.allwomenstalk.com/delightful-city-breaks-to-plan/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 17 Delightful City Breaks to Plan ...
+# 17 Delightful City Breaks to Plan
 
 If there's anything I love and would encourage absolutely everyone to do, it's to travel, and city breaks are a great way to start seeing the world without too much commitment. They're often a more affordable way to get away from it all and explore another culture. Some of the places on this list, I've been to and some I haven't. All are places I want to go to. Book a long weekend off work, pack a comfortable pair of shoes and put these 17 beautiful places on your must-visit list of city breaks.
 
@@ -116,18 +116,18 @@ There's lots more - Vienna, Budapest, Istanbul, Amsterdam - and that's largely E
 
 ## Related Posts
 
-- [centre parcs longleat treehouse](https://travel.allwomenstalk.com/gorgeous-treehouse-hotels-you-wont-want-to-leave/)
 - [world weird places](https://travel.allwomenstalk.com/unusual-places-to-go-surfing-around-the-world/)
-- [bucket list travel quotes](https://travel.allwomenstalk.com/travel-quotes-to-feed-your-wanderlust/)
 - [infinity pool on roof](https://travel.allwomenstalk.com/infinity-pools-that-youll-want-to-dive-right-into/)
-- [closest six flags to my location](https://travel.allwomenstalk.com/best-thrill-rides-of-six-flags-you-must-go-on/)
-- [pictures hawaii](https://travel.allwomenstalk.com/pictures-of-hawaii-that-will-seduce-you-into-booking-a-vacation/)
-- [beautiful ocean animals](https://travel.allwomenstalk.com/beautiful-ocean-animals-that-you-can-see-when-you-scuba-dive/)
 - [greece best pictures](https://travel.allwomenstalk.com/photos-that-will-make-you-want-to-visit-greece/)
 - [beautiful coasts of canada](https://travel.allwomenstalk.com/dazzling-beaches-in-canada-for-fun-in-the-sun/)
+- [centre parcs longleat treehouse](https://travel.allwomenstalk.com/gorgeous-treehouse-hotels-you-wont-want-to-leave/)
+- [bucket list travel quotes](https://travel.allwomenstalk.com/travel-quotes-to-feed-your-wanderlust/)
+- [closest six flags to my location](https://travel.allwomenstalk.com/best-thrill-rides-of-six-flags-you-must-go-on/)
 - [bird of paridise meme](https://lifestyle.allwomenstalk.com/stunning-birds-of-paradise/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 European Destinations to Consider Vacationing in...](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
+- [beautiful ocean animals](https://travel.allwomenstalk.com/beautiful-ocean-animals-that-you-can-see-when-you-scuba-dive/)
+- [pictures hawaii](https://travel.allwomenstalk.com/pictures-of-hawaii-that-will-seduce-you-into-booking-a-vacation/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 European Destinations to Consider Vacationing in](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
 
 ## Site Information
 

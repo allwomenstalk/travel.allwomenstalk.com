@@ -1,12 +1,12 @@
 ---
-title: "7 Places to Pay Homage to Marilyn Monroe ..."
-description: "A Star is Born; That Dress, That Grate; Happy Birthday, Mister President; New York, New York; Some like It Hot"
+title: "7 Places to Pay Homage to Marilyn Monroe"
+description: "The Blonde Bombshell may have departed us over 50 years ago, but the places associated with Marilyn Monroe remain."
 url: "https://travel.allwomenstalk.com/places-to-pay-homage-to-marilyn-monroe/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Places to Pay Homage to Marilyn Monroe ...
+# 7 Places to Pay Homage to Marilyn Monroe
 
 The Blonde Bombshell may have departed us over 50 years ago, but the places associated with Marilyn Monroe remain. If you’re a fan and you want to pay homage to the actress who still inspires women every day, you aren’t just restricted to Hollywood. There are other places associated with Marilyn Monroe around the country.
 
@@ -56,18 +56,18 @@ I’d love to know if you are a fan of Marilyn. What do you most admire about he
 
 ## Related Posts
 
-- [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
 - [canadian haunted house](https://travel.allwomenstalk.com/more-haunted-locations-in-canada/)
-- [are music festivals worth it](https://music.allwomenstalk.com/music-festivals-worth-going-to-if-you-have-the-chance/)
-- [boulder sightseeing](https://travel.allwomenstalk.com/boldest-attractions-in-boulder-colorado/)
-- [spice lounge launceston](https://travel.allwomenstalk.com/hidden-gems-in-tasmania-australia/)
-- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
+- [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
 - [great rail travel](https://travel.allwomenstalk.com/great-rail-journeys-around-the-world/)
 - [darjeeling chowk bazar](https://travel.allwomenstalk.com/attractions-and-things-to-do-in-darjeeling/)
+- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
+- [are music festivals worth it](https://music.allwomenstalk.com/music-festivals-worth-going-to-if-you-have-the-chance/)
 - [free walking tours washington dc](https://travel.allwomenstalk.com/free-walking-tours-in-north-america/)
+- [boulder sightseeing](https://travel.allwomenstalk.com/boldest-attractions-in-boulder-colorado/)
+- [spice lounge launceston](https://travel.allwomenstalk.com/hidden-gems-in-tasmania-australia/)
 - [best italian castles](https://travel.allwomenstalk.com/italian-castles-youll-want-to-call-home/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
-- [7 Ways to Travel in Style ...](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [7 Ways to Travel in Style](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Most Haunted Places in the World ..."
-description: "Island of the Dolls, Xochimilco, Mexico; The Bhangarh Fort, India; Eastern State Penitentiary, Pennsylvania, USA; The Tower of London; Aokigahara, Japan"
+title: "7 Most Haunted Places in the World"
+description: "You don’t have to wait for Halloween to enjoy the haunted places of the world."
 url: "https://travel.allwomenstalk.com/most-haunted-places-in-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Most Haunted Places in the World ...
+# 7 Most Haunted Places in the World
 
 You don’t have to wait for Halloween to enjoy the haunted places of the world. Places where unexplained happenings occur, things go bump in the night (and day) and ghostly apparitions abound hold fascination for many of us. If you want to be scared out of your pants, you might want to visit some of these most haunted places in the world.
 
@@ -56,18 +56,18 @@ Are any of these haunted places on your wishlist to visit any time soon?
 
 ## Related Posts
 
-- [crater lake satellite view](https://travel.allwomenstalk.com/crater-lakes-of-outstanding-beauty/)
-- [three forms of transport](https://travel.allwomenstalk.com/cultural-forms-of-transportation/)
-- [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
-- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
-- [famous historical explorers](https://travel.allwomenstalk.com/famous-explorers-who-made-significant-discoveries/)
-- [angel falls feet](https://travel.allwomenstalk.com/most-incredible-waterfalls-on-earth-youll-have-to-visit-someday/)
-- [winter sport destinations in europe](https://travel.allwomenstalk.com/top-winter-sports-locations-in-europe/)
-- [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
 - [south america hidden gems](https://travel.allwomenstalk.com/hidden-gems-of-south-america/)
+- [angel falls feet](https://travel.allwomenstalk.com/most-incredible-waterfalls-on-earth-youll-have-to-visit-someday/)
+- [famous historical explorers](https://travel.allwomenstalk.com/famous-explorers-who-made-significant-discoveries/)
 - [budget eats london](https://food.allwomenstalk.com/of-the-best-cheap-eats-in-london/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Most Haunted Hotels from around the World ...](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
+- [three forms of transport](https://travel.allwomenstalk.com/cultural-forms-of-transportation/)
+- [crater lake satellite view](https://travel.allwomenstalk.com/crater-lakes-of-outstanding-beauty/)
+- [winter sport destinations in europe](https://travel.allwomenstalk.com/top-winter-sports-locations-in-europe/)
+- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
+- [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
+- [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Most Haunted Hotels from around the World](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
 
 ## Site Information
 

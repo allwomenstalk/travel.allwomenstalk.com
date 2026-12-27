@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Get Your Geek on in Tokyo ..."
-description: "Get Your Gadgets Blessed; Learn Stuff at the National Museum of Emerging Science and Innovation; Dine Hi-tech Style"
+title: "7 Ways to Get Your Geek on in Tokyo"
+description: "There’s probably no people on Earth more obsessed with technology and gadgets than the Japanese and that spawns some brilliant things for geeks to do in…"
 url: "https://travel.allwomenstalk.com/ways-to-get-your-geek-on-in-tokyo/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Ways to Get Your Geek on in Tokyo ...
+# 7 Ways to Get Your Geek on in Tokyo
 
 There’s probably no people on Earth more obsessed with technology and gadgets than the Japanese and that spawns some brilliant things for geeks to do in Tokyo. Tokyo surely must be the ultimate destination for geeks. The city is packed with hi-tech attractions, and gadgets and gadgetry are everywhere. Check out these things for geeks to do in Tokyo and put it on your lust list of destinations.
 
@@ -56,18 +56,18 @@ Tokyo is hugely exciting for technology lovers and there’s plenty for traditio
 
 ## Related Posts
 
-- [dealer's choice movie](https://parenting.allwomenstalk.com/really-fun-card-games-to-play-with-your-kids-today/)
-- [things to do on your lunch break](https://lifestyle.allwomenstalk.com/things-to-do-while-youre-on-your-lunch-break/)
-- [activities for girls to do](https://travel.allwomenstalk.com/awesome-boardwalk-activities-you-cant-resist/)
-- [passion party themes](https://diy.allwomenstalk.com/ideas-for-a-harry-potter-theme-party/)
-- [things that teens do](https://teen.allwomenstalk.com/typical-teenage-things-worth-doing-at-least-once/)
 - [old fashioned kids](https://parenting.allwomenstalk.com/old-fashioned-activities-to-do-with-your-kids/)
 - [explore dubai on a budget](https://travel.allwomenstalk.com/things-to-do-in-dubai-on-a-budget/)
-- [fun and enjoyable](https://travel.allwomenstalk.com/fun-ways-to-make-your-commute-more-enjoyable/)
 - [card group games](https://lifestyle.allwomenstalk.com/card-games-for-maximum-fun/)
+- [things to do on your lunch break](https://lifestyle.allwomenstalk.com/things-to-do-while-youre-on-your-lunch-break/)
+- [activities for girls to do](https://travel.allwomenstalk.com/awesome-boardwalk-activities-you-cant-resist/)
 - [what to do at the beach without swimming](https://travel.allwomenstalk.com/stellar-seaside-activities-if-you-dont-swim/)
-- [7 Ways to Travel in Style ...](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [passion party themes](https://diy.allwomenstalk.com/ideas-for-a-harry-potter-theme-party/)
+- [things that teens do](https://teen.allwomenstalk.com/typical-teenage-things-worth-doing-at-least-once/)
+- [dealer's choice movie](https://parenting.allwomenstalk.com/really-fun-card-games-to-play-with-your-kids-today/)
+- [fun and enjoyable](https://travel.allwomenstalk.com/fun-ways-to-make-your-commute-more-enjoyable/)
+- [7 Ways to Travel in Style](https://travel.allwomenstalk.com/ways-to-travel-in-style/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
 
 ## Site Information
 

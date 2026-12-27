@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Facts about the Great Lakes ..."
-description: "The Great Lakes Collectively Hold 20% of the World’s Fresh Water; The Lakes Were Discovered in the 17th Century"
+title: "7 Amazing Facts about the Great Lakes"
+description: "I’ve pulled together some amazing facts about the Great Lakes. The lakes are a source of fascination for people all over the world because they are so big."
 url: "https://travel.allwomenstalk.com/amazing-facts-about-the-great-lakes/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-31"
 ---
 
-# 7 Amazing Facts about the Great Lakes ...
+# 7 Amazing Facts about the Great Lakes
 
 I’ve pulled together some amazing facts about the Great Lakes. The lakes are a source of fascination for people all over the world because they are so big. Let’s face it, when you look at a map of North America, they sure do stand out. Read on to be amazed by some facts about the Great Lakes.
 
@@ -42,18 +42,18 @@ So, how many of these facts about the Great Lakes did you already know?
 
 ## Related Posts
 
-- [fun facts about fashion designers](https://fashion.allwomenstalk.com/fun-facts-about-jean-paul-gaultier-i-bet-you-didnt-know/)
-- [what is the weirdest national holiday](https://lifestyle.allwomenstalk.com/strange-national-holidays-you-never-knew-existed/)
-- [victoria beckham never smile](https://celebs.allwomenstalk.com/less-known-facts-about-victoria-beckham/)
-- [how long does flaxseed meal last](https://food.allwomenstalk.com/fast-facts-about-flax-you-should-know/)
 - [how do you say yves saint laurent](https://fashion.allwomenstalk.com/amazing-facts-about-yves-saint-laurent-you-didnt-know/)
-- [how much is a white truffle](https://food.allwomenstalk.com/white-truffle-facts-that-you-should-know/)
+- [how long does flaxseed meal last](https://food.allwomenstalk.com/fast-facts-about-flax-you-should-know/)
+- [victoria beckham never smile](https://celebs.allwomenstalk.com/less-known-facts-about-victoria-beckham/)
 - [the river amazon facts](https://travel.allwomenstalk.com/awesome-facts-about-the-amazon-river-and-basin/)
 - [why can't you split the pole](https://lifestyle.allwomenstalk.com/of-the-most-interesting-and-common-superstitions/)
 - [harry potter cast facts](https://movies.allwomenstalk.com/fun-facts-about-the-harry-potter-movies/)
 - [what are considered green leafy vegetables](https://food.allwomenstalk.com/awesome-facts-about-leafy-greens-that-you-should-know/)
-- [10 Interesting Geography Facts ...](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
-- [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
+- [fun facts about fashion designers](https://fashion.allwomenstalk.com/fun-facts-about-jean-paul-gaultier-i-bet-you-didnt-know/)
+- [how much is a white truffle](https://food.allwomenstalk.com/white-truffle-facts-that-you-should-know/)
+- [what is the weirdest national holiday](https://lifestyle.allwomenstalk.com/strange-national-holidays-you-never-knew-existed/)
+- [10 Interesting Geography Facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [7 Awesome Facts](https://allwomenstalk.com/7-awesome-facts/)
 
 ## Site Information
 

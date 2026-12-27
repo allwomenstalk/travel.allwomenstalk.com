@@ -1,12 +1,12 @@
 ---
-title: "8 Cool Fun Facts about West Virginia ..."
-description: "The Greenbrier Hotel; Oldest Population; 75% is Covered in Forest; Golden Delicious Apples; Swearing Law"
+title: "8 Cool Fun Facts about West Virginia"
+description: "With that new show Buckwild out, there are tons of different misconceptions about West Virginia – there's also a lot of different facts about West…"
 url: "https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Cool Fun Facts about West Virginia ...
+# 8 Cool Fun Facts about West Virginia
 
 With that new show Buckwild out, there are tons of different misconceptions about West Virginia – there's also a lot of different facts about West Virginia that you might not know! My partner is from WV and I've got to tell you, I didn't know anything about it outside of what she's told me. Now though, after researching facts about West Virginia, I've got to tell you, this state is amazing!
 
@@ -46,18 +46,18 @@ So, did you get a chance to learn about a state that you had no idea about? What
 
 ## Related Posts
 
-- [longest river in republic of ireland](https://travel.allwomenstalk.com/geographical-facts-of-ireland/)
+- [facts of indonesia](https://travel.allwomenstalk.com/geographical-facts-of-indonesia/)
 - [fun facts about brunettes](https://hair.allwomenstalk.com/myths-about-brunettes/)
+- [longest river in republic of ireland](https://travel.allwomenstalk.com/geographical-facts-of-ireland/)
 - [volcanoes in italy facts](https://travel.allwomenstalk.com/geographical-facts-of-italy/)
 - [coco kissing chanel](https://fashion.allwomenstalk.com/fun-facts-about-coco-chanel/)
-- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
-- [facts of indonesia](https://travel.allwomenstalk.com/geographical-facts-of-indonesia/)
-- [geographical facts about mount fuji japan](https://travel.allwomenstalk.com/geographical-facts-of-japan/)
-- [ryan gosling candids](https://celebs.allwomenstalk.com/intriguing-facts-about-ryan-gosling/)
 - [facts about drinking soda](https://health.allwomenstalk.com/startling-facts-about-drinking-soda/)
+- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
+- [ryan gosling candids](https://celebs.allwomenstalk.com/intriguing-facts-about-ryan-gosling/)
+- [geographical facts about mount fuji japan](https://travel.allwomenstalk.com/geographical-facts-of-japan/)
 - [interesting facts about whaling](https://lifestyle.allwomenstalk.com/facts-about-whaling/)
-- [7 Facts on Florida ...](https://travel.allwomenstalk.com/7-facts-on-florida/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [7 Facts on Florida](https://travel.allwomenstalk.com/7-facts-on-florida/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
 
 ## Site Information
 

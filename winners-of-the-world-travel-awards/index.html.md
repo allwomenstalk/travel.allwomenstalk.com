@@ -1,12 +1,12 @@
 ---
-title: "20 Winners of the World Travel Awards 2012 ..."
-description: "Best Airline: Etihad; Best Destination: India; Best Hotel: Burj Al Arab; Best “Classic” Boutique Hotel: Dukes; Best Theme Park: Universal Orlando"
+title: "20 Winners of the World Travel Awards 2012"
+description: "On the 12th December, the World Travel Awards 2012 were revealed at a ceremony in New Delhi, India."
 url: "https://travel.allwomenstalk.com/winners-of-the-world-travel-awards/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 20 Winners of the World Travel Awards 2012 ...
+# 20 Winners of the World Travel Awards 2012
 
 On the 12th December, the World Travel Awards 2012 were revealed at a ceremony in New Delhi, India. The World Travel Awards is actually an independent body specifically created to recognize the best in the travel and tourism industry. With a convoluted nomination and award process by country and award type, the winners are finally revealed in an extravagant gala attended by all the movers and shakers in the industry. Let’s take a look at some of the winners of the World Travel Awards 2012.
 
@@ -94,18 +94,18 @@ Maybe there were few surprises among the World Travel Awards 2012 but it does go
 
 ## Related Posts
 
-- [secret things to do at disney world](https://lifestyle.allwomenstalk.com/hidden-gems-of-disney-world/)
-- [exotic caribbean islands](https://travel.allwomenstalk.com/captivating-caribbean-islands-how-to-choose-one-for-a-vacation/)
-- [celebrity honeymoon destinations](https://wedding.allwomenstalk.com/celebrity-honeymoon-destinations/)
 - [disneyland adventures rides](https://travel.allwomenstalk.com/best-disneyland-adventure-rides/)
 - [beaver creek massage](https://travel.allwomenstalk.com/top-us-spas-for/)
-- [tulum yoga resorts](https://travel.allwomenstalk.com/amazing-yoga-retreats/)
 - [most popular rides at california adventure](https://travel.allwomenstalk.com/exciting-disney-california-adventure-park-rides/)
+- [celebrity honeymoon destinations](https://wedding.allwomenstalk.com/celebrity-honeymoon-destinations/)
+- [mount pinatubo active or inactive](https://travel.allwomenstalk.com/active-volcanoes-to-visit/)
 - [best eco travel destinations](https://travel.allwomenstalk.com/best-eco-tourism-destinations-for/)
 - [dream exotic](https://travel.allwomenstalk.com/exotic-destinations-to-dream-of/)
-- [mount pinatubo active or inactive](https://travel.allwomenstalk.com/active-volcanoes-to-visit/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [exotic caribbean islands](https://travel.allwomenstalk.com/captivating-caribbean-islands-how-to-choose-one-for-a-vacation/)
+- [tulum yoga resorts](https://travel.allwomenstalk.com/amazing-yoga-retreats/)
+- [secret things to do at disney world](https://lifestyle.allwomenstalk.com/hidden-gems-of-disney-world/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "12 Wickedly Wizardly Places Where Harry Potter Was Filmed ..."
-description: "Alnwick Castle; Gloucester Cathedral; Leadenhall Market; Christchurch College Oxford; West Highland Railway Line"
+title: "12 Wickedly Wizardly Places Where Harry Potter Was Filmed"
+description: "Where Harry Potter was filmed fills me with pride as a Brit."
 url: "https://travel.allwomenstalk.com/wickedly-wizardly-places-where-harry-potter-was-filmed/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 12 Wickedly Wizardly Places Where Harry Potter Was Filmed ...
+# 12 Wickedly Wizardly Places Where Harry Potter Was Filmed
 
 Where Harry Potter was filmed fills me with pride as a Brit. Scattered the length and breadth of Britain the scenes that wow us in the Harry Potter movies are familiar to all fans of the series so I thought I would share with you some of the surprising locations. I’ll pick only those **places where Harry Potter was filmed** that can be visited so if you ever feel up for a pilgrimage you won’t be disappointed to find that not even uttering Fortuna Major will gain you entry. Unfortunately, one of the most familiar places where Harry Potter was filmed, the Durlsley’s home at 4 Privet Drive, Little Whingeing is a private dwelling in the village of Martins Heron in Berkshire and there’s no inspecting if there’s cake left on the sofa or Hedwig’s feathers in the bedroom. There are however many other options and here is my pick of 12 Wickedly Wizardly Places Where Harry Potter Was Filmed.
 
@@ -64,18 +64,18 @@ Top Photo Credit: [Kitimaru](https://www.flickr.com/photos/kitimaru/6095073864/)
 
 ## Related Posts
 
-- [10 Best Places to Live in America ...](https://lifestyle.allwomenstalk.com/best-places-to-live-in-america/)
+- [12 Photos of "Despicable Me" in London](https://celebs.allwomenstalk.com/despicable-me-in-london/)
+- [best oysters in united states](https://food.allwomenstalk.com/outstanding-places-to-eat-oysters-in-america/)
 - [popular sports team in world](https://celebs.allwomenstalk.com/8-world-famous-sports-teams/)
+- [8 New York Michelin Star Restaurants](https://diet.allwomenstalk.com/new-york-michelin-star-restaurants/)
+- [5 Birds You See in Minnesota](https://gardening.allwomenstalk.com/5-birds-you-see-in-minnesota/)
+- [9 Surprising Places Where Germs Lurk](https://health.allwomenstalk.com/9-surprising-places-where-germs-lurk/)
+- [My Favourite 7 Fabulous Buildings](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
+- [10 Best Places to Live in America](https://lifestyle.allwomenstalk.com/best-places-to-live-in-america/)
 - [world's worst natural disasters](https://lifestyle.allwomenstalk.com/of-the-worlds-worst-natural-disasters/)
 - [most famous sports trophy](https://lifestyle.allwomenstalk.com/world-famous-sporting-trophies/)
-- [12 Photos of "Despicable Me" in London ...](https://celebs.allwomenstalk.com/despicable-me-in-london/)
-- [9 Surprising Places Where Germs Lurk ...](https://health.allwomenstalk.com/9-surprising-places-where-germs-lurk/)
-- [8 New York Michelin Star Restaurants ...](https://diet.allwomenstalk.com/new-york-michelin-star-restaurants/)
-- [5 Birds You See in Minnesota ...](https://gardening.allwomenstalk.com/5-birds-you-see-in-minnesota/)
-- [best oysters in united states](https://food.allwomenstalk.com/outstanding-places-to-eat-oysters-in-america/)
-- [My Favourite 7 Fabulous Buildings ...](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
-- [7 Great Places to Watch Movies ...](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
-- [9 Fantastical and Mindbending Time Travel Movies ....](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
+- [7 Great Places to Watch Movies](https://movies.allwomenstalk.com/great-places-to-watch-movies/)
+- [9 Fantastical and Mindbending Time Travel Movies](https://movies.allwomenstalk.com/fantastical-and-mindbending-time-travel-movies/)
 
 ## Site Information
 

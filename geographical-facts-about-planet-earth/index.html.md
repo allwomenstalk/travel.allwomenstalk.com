@@ -1,12 +1,12 @@
 ---
-title: "7 Geographical Facts about Planet Earth ..."
-description: "Earth’s Waistline; Moving Fast; Distance from Our Star; Standard Time Zones; Water Matters"
+title: "7 Geographical Facts about Planet Earth"
+description: "How many geographical facts about planet earth do you actually know?"
 url: "https://travel.allwomenstalk.com/geographical-facts-about-planet-earth/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 7 Geographical Facts about Planet Earth ...
+# 7 Geographical Facts about Planet Earth
 
 How many geographical facts about planet earth do you actually know? The Earth is one of those subjects that we’re taught bits about in school and we pick up facts and trivia as we go through life, but when we’re asked questions like how big is it, how much is land and how much is water, how far are we from the sun etc, we never seem to know the answer. Let’s change that shall we? Here are some facts about Planet Earth we probably all should know.
 
@@ -42,18 +42,18 @@ Here endeth today’s short lesson on the geographical facts about Planet Earth.
 
 ## Related Posts
 
-- [disney world behind the scenes secrets](https://travel.allwomenstalk.com/behind-the-scenes-things-you-didnt-know-about-disney-world/)
-- [what are gnomes afraid of](https://lifestyle.allwomenstalk.com/strange-fears-that-actually-exist/)
+- [what are the basic rules of rummy](https://lifestyle.allwomenstalk.com/crazy-rummy-rules-that-you-need-to-know/)
 - [alexis bledel dating history](https://celebs.allwomenstalk.com/interesting-fun-facts-about-alexis-bledel-that-you-will-love/)
-- [fun facts about the olympics](https://lifestyle.allwomenstalk.com/fun-facts-about-the-olympics-that-may-surprise-you/)
-- [interesting facts about agriculture](https://lifestyle.allwomenstalk.com/interesting-facts-about-us-agriculture/)
-- [what are some old wives tales](https://lifestyle.allwomenstalk.com/wives-tales-that-are-actually-true/)
 - [cute facts about elephants](https://lifestyle.allwomenstalk.com/magnificent-facts-about-elephants-that-may-be-new-to-you/)
 - [facts about the tissue](https://health.allwomenstalk.com/interesting-facts-about-connective-tissue/)
+- [fun facts about the olympics](https://lifestyle.allwomenstalk.com/fun-facts-about-the-olympics-that-may-surprise-you/)
+- [disney world behind the scenes secrets](https://travel.allwomenstalk.com/behind-the-scenes-things-you-didnt-know-about-disney-world/)
 - [fun facts about coconuts](https://food.allwomenstalk.com/fabulous-facts-about-coconuts-for-coconut-lovers/)
-- [what are the basic rules of rummy](https://lifestyle.allwomenstalk.com/crazy-rummy-rules-that-you-need-to-know/)
-- [10 Interesting Geography Facts ...](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
-- [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
+- [what are gnomes afraid of](https://lifestyle.allwomenstalk.com/strange-fears-that-actually-exist/)
+- [what are some old wives tales](https://lifestyle.allwomenstalk.com/wives-tales-that-are-actually-true/)
+- [interesting facts about agriculture](https://lifestyle.allwomenstalk.com/interesting-facts-about-us-agriculture/)
+- [10 Interesting Geography Facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [7 Awesome Facts](https://allwomenstalk.com/7-awesome-facts/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Places to Follow in the Footsteps of Pirates ..."
-description: "Nassau, Bahamas; Sale, Morocco; Nosy Boraha, Madagascar; Port Royal, Jamaica; Ocracoke, North Carolina"
+title: "7 Places to Follow in the Footsteps of Pirates"
+description: "There’s something romantic about pirate places and their stories (although sometimes a little brutal too – we have to remember why they’re called pirates)."
 url: "https://travel.allwomenstalk.com/places-to-follow-in-the-footsteps-of-pirates/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Places to Follow in the Footsteps of Pirates ...
+# 7 Places to Follow in the Footsteps of Pirates
 
 There’s something romantic about pirate places and their stories (although sometimes a little brutal too – we have to remember why they’re called pirates). Some places associated with pirates are the stuff of legend and visiting them can bring those legends alive and you can tread in the footsteps of the buccaneers who ruled the high seas. With the golden age of piracy being the 17th and 18th centuries there’s plenty of history associated with pirate places around the world.
 
@@ -56,18 +56,18 @@ So my lovely landlubbers, are you ready to find your sea legs and buckle your sw
 
 ## Related Posts
 
-- [twilight poem 57](https://travel.allwomenstalk.com/sights-of-ireland-that-will-make-you-green-with-envy/)
-- [central perk cafe from friends](https://travel.allwomenstalk.com/tv-show-cafes-and-restaurants-you-can-actually-visit/)
-- [australia sights](https://travel.allwomenstalk.com/sights-of-australia-that-will-make-you-yearn-for-a-trip-down-under/)
 - [gothic churchs](https://travel.allwomenstalk.com/examples-of-gothic-churches-from-around-the-world/)
-- [spiral floating staircase](https://lifestyle.allwomenstalk.com/amazing-staircases-youll-want-to-climb/)
+- [central perk cafe from friends](https://travel.allwomenstalk.com/tv-show-cafes-and-restaurants-you-can-actually-visit/)
+- [twilight poem 57](https://travel.allwomenstalk.com/sights-of-ireland-that-will-make-you-green-with-envy/)
 - [india beautiful pictures](https://travel.allwomenstalk.com/pictures-of-the-beautiful-and-colorful-people-of-india/)
-- [heart lake near me](https://travel.allwomenstalk.com/heart-shaped-lakes-around-the-world/)
+- [australia sights](https://travel.allwomenstalk.com/sights-of-australia-that-will-make-you-yearn-for-a-trip-down-under/)
 - [new england during fall](https://travel.allwomenstalk.com/breathtaking-examples-of-fall-in-new-england/)
 - [blue objects in nature](https://lifestyle.allwomenstalk.com/things-that-show-the-beauty-of-blue/)
+- [heart lake near me](https://travel.allwomenstalk.com/heart-shaped-lakes-around-the-world/)
+- [spiral floating staircase](https://lifestyle.allwomenstalk.com/amazing-staircases-youll-want-to-climb/)
 - [hipster stores](https://fashion.allwomenstalk.com/brilliant-hipster-vintage-shops-around-the-world/)
-- [7 Unique Things to do at the Beach ...](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
-- [7 Cool Things to do in Paris ...](https://travel.allwomenstalk.com/things-to-do-in-paris/)
+- [7 Unique Things to do at the Beach](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
+- [7 Cool Things to do in Paris](https://travel.allwomenstalk.com/things-to-do-in-paris/)
 
 ## Site Information
 

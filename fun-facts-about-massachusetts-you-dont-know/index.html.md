@@ -1,12 +1,12 @@
 ---
-title: "8 Fun Facts about Massachusetts You Don't Know ..."
-description: "Boston Cream Pie; First Sewing Machine; First Public Beach; One of the First Computers Invented; Liquor Stores"
+title: "8 Fun Facts about Massachusetts You Don't Know"
+description: "Oh MA, it's one of those states that a lot of misconceptions come out of and truthfully, there are probably a lot of fun facts about Massachusetts that…"
 url: "https://travel.allwomenstalk.com/fun-facts-about-massachusetts-you-dont-know/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Fun Facts about Massachusetts You Don't Know ...
+# 8 Fun Facts about Massachusetts You Don't Know
 
 Oh MA, it's one of those states that a lot of misconceptions come out of and truthfully, there are probably a lot of fun facts about Massachusetts that you don't even know about! Massachusetts is not always about history, in fact, it is a fun state that is filled with fun facts! If you've never been to Boston, never toured the North Shore and never dipped down to the Cape, you've got to take a look at my top 8 fun facts about Massachusetts that you might not be aware of!
 
@@ -46,18 +46,18 @@ Now that you know some fun facts about Massachusetts, how about a trip here? It 
 
 ## Related Posts
 
-- [volcanoes in italy facts](https://travel.allwomenstalk.com/geographical-facts-of-italy/)
 - [geographical facts about india](https://travel.allwomenstalk.com/geographical-facts-of-india/)
-- [facts of indonesia](https://travel.allwomenstalk.com/geographical-facts-of-indonesia/)
-- [what is a fun fact about virginia](https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/)
-- [fun facts about brunettes](https://hair.allwomenstalk.com/myths-about-brunettes/)
-- [facts about drinking soda](https://health.allwomenstalk.com/startling-facts-about-drinking-soda/)
 - [major geographical features of new zealand](https://travel.allwomenstalk.com/geographical-facts-of-new-zealand/)
-- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
-- [coco kissing chanel](https://fashion.allwomenstalk.com/fun-facts-about-coco-chanel/)
+- [what is a fun fact about virginia](https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/)
+- [facts of indonesia](https://travel.allwomenstalk.com/geographical-facts-of-indonesia/)
+- [fun facts about brunettes](https://hair.allwomenstalk.com/myths-about-brunettes/)
 - [longest river in republic of ireland](https://travel.allwomenstalk.com/geographical-facts-of-ireland/)
-- [7 Facts on Florida ...](https://travel.allwomenstalk.com/7-facts-on-florida/)
-- [7 Facts on the United States ...](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
+- [volcanoes in italy facts](https://travel.allwomenstalk.com/geographical-facts-of-italy/)
+- [coco kissing chanel](https://fashion.allwomenstalk.com/fun-facts-about-coco-chanel/)
+- [facts about drinking soda](https://health.allwomenstalk.com/startling-facts-about-drinking-soda/)
+- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
+- [7 Facts on Florida](https://travel.allwomenstalk.com/7-facts-on-florida/)
+- [7 Facts on the United States](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
 
 ## Site Information
 

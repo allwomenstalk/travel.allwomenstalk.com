@@ -1,12 +1,12 @@
 ---
-title: "Here Are the 9 Failed Flight Attempts Humanity Will Always Remember ..."
-description: "King Bladud's Legend; The Glider of Besnier the Locksmith; Leonardo's Ornithopter; The Marquis De Bacqueville's Wings (1742)"
+title: "Here Are the 9 Failed Flight Attempts Humanity Will Always Remember"
+description: "Getting from London to New York in just a few hours or enjoying luxury and in-flight entertainment on Singapore Airlines wasn't always possible."
 url: "https://travel.allwomenstalk.com/here-are-the-failed-flight-attempts-humanity-will-always-remember/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# Here Are the 9 Failed Flight Attempts Humanity Will Always Remember ...
+# Here Are the 9 Failed Flight Attempts Humanity Will Always Remember
 
 Getting from London to New York in just a few hours or enjoying luxury and in-flight entertainment on Singapore Airlines wasn't always possible. Humanity struggled for centuries before the Wright Brothers managed to build the first successful flying machine, and some of the most famous failed flight attempts in history are still remembered today.
 
@@ -55,18 +55,18 @@ Sources:
 
 ## Related Posts
 
-- [humans of new york santa](https://inspiration.allwomenstalk.com/inspirational-humans-of-new-york-hony-stories/)
-- [weird science experiments in history](https://lifestyle.allwomenstalk.com/weird-experiments-even-wes-craven-wouldnt-have-thought-of/)
-- [much marcle yew tree](https://lifestyle.allwomenstalk.com/youve-never-seen-anything-quite-like-these-ancient-trees/)
-- [75 banned vintage ads that were once acceptable in...](https://funny.allwomenstalk.com/you-will-not-believe-these-hilarious-retro-ads/)
-- [greg smith genius wife](https://lifestyle.allwomenstalk.com/child-geniuses-who-could-give-einstein-a-run-for-his-money/)
 - [nocholas hoult](https://movies.allwomenstalk.com/news-harry-potter-fans-have-been-waiting-for/)
-- [scary military projects](https://lifestyle.allwomenstalk.com/strange-military-experiments-that-never-happened/)
+- [humans of new york santa](https://inspiration.allwomenstalk.com/inspirational-humans-of-new-york-hony-stories/)
+- [much marcle yew tree](https://lifestyle.allwomenstalk.com/youve-never-seen-anything-quite-like-these-ancient-trees/)
 - [beryl utah hotels](https://travel.allwomenstalk.com/coffins-cars-and-cribs-the-craziest-hotel-beds/)
+- [greg smith genius wife](https://lifestyle.allwomenstalk.com/child-geniuses-who-could-give-einstein-a-run-for-his-money/)
+- [75 banned vintage ads that were once acceptable in society](https://funny.allwomenstalk.com/you-will-not-believe-these-hilarious-retro-ads/)
 - [most dangerous dictators in history](https://lifestyle.allwomenstalk.com/of-historys-deadliest-dictators-you-never-heard-of/)
+- [weird science experiments in history](https://lifestyle.allwomenstalk.com/weird-experiments-even-wes-craven-wouldnt-have-thought-of/)
 - [unexplainable questions](https://lifestyle.allwomenstalk.com/science-questions-even-stephen-hawking-cant-answer/)
-- [10 Little Known Facts about 9/11 ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
-- [7 Terrible Man-Made Disasters ...](https://allwomenstalk.com/7-worst-man-made-disasters/)
+- [scary military projects](https://lifestyle.allwomenstalk.com/strange-military-experiments-that-never-happened/)
+- [10 Little Known Facts about 9/11](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
+- [7 Terrible Man-Made Disasters](https://allwomenstalk.com/7-worst-man-made-disasters/)
 
 ## Site Information
 

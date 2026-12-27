@@ -1,9 +1,9 @@
 ---
 title: "9 Best Cheap Eats in London: The Ultimate Budget Dining Guide"
-description: "Yalla Yalla, Soho; Jai Khrishna, Finsbury Park; Franco Manca, Chiswick; Song Que, Shoreditch; Fryer’s Delight, Kings Cross"
+description: "The UK capital is known to be expensive for tourists if you’re not careful about getting the most bang for your buck, but finding the top cheap eats in…"
 url: "https://travel.allwomenstalk.com/best-cheap-eats-in-london-for-a-real-taste-of-the-city/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # 9 Best Cheap Eats in London: The Ultimate Budget Dining Guide
@@ -86,18 +86,18 @@ This is just a selection of the best cheap eats in London. The variety across th
 
 ## Related Posts
 
-- [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
-- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
-- [british stores in america](https://travel.allwomenstalk.com/british-themed-shops-in-the-usa/)
-- [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
 - [top fictional places](https://lifestyle.allwomenstalk.com/amazing-fictional-places-you-wish-were-real/)
-- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
 - [hi tea places](https://travel.allwomenstalk.com/best-places-for-high-tea-around-the-world/)
-- [100 things to do before i die](https://travel.allwomenstalk.com/things-to-do-in-uk-before-you-die/)
 - [designer shops in ibiza](https://travel.allwomenstalk.com/unmissable-places-to-go-shopping-in-ibiza/)
+- [100 things to do before i die](https://travel.allwomenstalk.com/things-to-do-in-uk-before-you-die/)
+- [british stores in america](https://travel.allwomenstalk.com/british-themed-shops-in-the-usa/)
+- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
+- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
+- [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
 - [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
-- [7 Things to See in London ...](https://travel.allwomenstalk.com/things-to-see-in-london/)
+- [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [7 Things to See in London](https://travel.allwomenstalk.com/things-to-see-in-london/)
 
 ## Site Information
 

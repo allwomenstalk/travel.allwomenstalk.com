@@ -1,12 +1,12 @@
 ---
-title: "10 Largest Island Countries ..."
-description: "Greenland; Madagascar; Japan; The Philippines; New Zealand"
+title: "10 Largest Island Countries"
+description: "We’re going to take a look at the world’s largest island countries."
 url: "https://travel.allwomenstalk.com/largest-island-countries/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 10 Largest Island Countries ...
+# 10 Largest Island Countries
 
 We’re going to take a look at the world’s largest island countries. These are not necessarily going to be the world’s largest islands because a number of those are split and owned by more than one nation, and for the purpose of this article I’m also discounting Australia as, depending on which definition you choose, it is now classed as a continent. So, these are the 10 largest island countries, islands solely occupied by one nation.
 
@@ -74,18 +74,18 @@ The world’s largest island countries certainly make an interesting and eclecti
 
 ## Related Posts
 
-- [ancient sites girl](https://travel.allwomenstalk.com/essential-ancient-sites-of-egypt-to-visit/)
-- [delhi tourist sites](https://travel.allwomenstalk.com/fantastic-tourist-attractions-in-delhi/)
 - [best festivals in uk](https://music.allwomenstalk.com/top-uk-music-festivals/)
+- [free things to do in tanzania](https://travel.allwomenstalk.com/top-things-to-do-in-tanzania/)
+- [jordan main attractions](https://travel.allwomenstalk.com/brilliant-attractions-of-jordan/)
+- [the milky way junction menu](https://travel.allwomenstalk.com/brilliant-places-to-go-stargazing/)
 - [best palaces to visit](https://travel.allwomenstalk.com/picturesque-palaces-in-europe/)
 - [places to go in monaco](https://travel.allwomenstalk.com/places-to-visit-in-monaco/)
-- [jordan main attractions](https://travel.allwomenstalk.com/brilliant-attractions-of-jordan/)
-- [free things to do in tanzania](https://travel.allwomenstalk.com/top-things-to-do-in-tanzania/)
-- [the milky way junction menu](https://travel.allwomenstalk.com/brilliant-places-to-go-stargazing/)
+- [delhi tourist sites](https://travel.allwomenstalk.com/fantastic-tourist-attractions-in-delhi/)
 - [places to go rock climbing](https://travel.allwomenstalk.com/incredible-places-to-go-rock-climbing/)
+- [ancient sites girl](https://travel.allwomenstalk.com/essential-ancient-sites-of-egypt-to-visit/)
 - [iran natural wonders](https://travel.allwomenstalk.com/natural-wonders-of-the-middle-east/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [10 Fabulous but Little Known American Islands ...](https://travel.allwomenstalk.com/fabulous-but-little-known-american-islands/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [10 Fabulous but Little Known American Islands](https://travel.allwomenstalk.com/fabulous-but-little-known-american-islands/)
 
 ## Site Information
 

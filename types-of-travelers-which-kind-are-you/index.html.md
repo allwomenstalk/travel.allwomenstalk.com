@@ -1,12 +1,12 @@
 ---
-title: "7 Types of Travelers: Which Kind Are You? ..."
-description: "The Storyteller; The Human GPS; The Party Animal; The Have-I-Even-Left-Home-Traveler; The Funny One"
+title: "7 Types of Travelers: Which Kind Are You?"
+description: "One of the joys of my adventures around the world has been meeting different types of travelers."
 url: "https://travel.allwomenstalk.com/types-of-travelers-which-kind-are-you/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Types of Travelers: Which Kind Are You? ...
+# 7 Types of Travelers: Which Kind Are You?
 
 One of the joys of my adventures around the world has been meeting different types of travelers. If you travel solo, or go backpacking, you are more likely to meet and recognize specific travel personalities than if you take a package tour to a resort hotel. The types of travelers you meet all add to the experience – some good, some not so desirable. I wonder if you recognize yourself in any of these?
 
@@ -42,18 +42,18 @@ Do you recognize yourself among these characters? And I’m sure there are other
 
 ## Related Posts
 
+- [make money while on vacation](https://travel.allwomenstalk.com/ways-to-make-money-on-vacation/)
+- [how to pass time at an airport](https://travel.allwomenstalk.com/ways-to-pass-time-at-the-airport/)
 - [things to do when moving to a new country](https://travel.allwomenstalk.com/things-to-take-when-moving-to-a-new-country/)
 - [what is summer complaint](https://travel.allwomenstalk.com/ways-to-avoid-summer-complaint-on-your-travels/)
-- [how to pass time at an airport](https://travel.allwomenstalk.com/ways-to-pass-time-at-the-airport/)
 - [overpacking](https://travel.allwomenstalk.com/simple-ways-to-avoid-overpacking-on-your-travels/)
-- [make money while on vacation](https://travel.allwomenstalk.com/ways-to-make-money-on-vacation/)
-- [tempting vacation](https://travel.allwomenstalk.com/easy-travel-tips-to-remember-before-your-next-trip/)
+- [i hate camping reddit](https://travel.allwomenstalk.com/top-tips-for-camping-when-you-actually-hate-camping/)
 - [non crease clothing for travelling](https://travel.allwomenstalk.com/tips-for-wrinkle-free-clothes-when-youre-traveling/)
 - [best packing tips](https://travel.allwomenstalk.com/ultimate-tips-for-perfect-packing-every-time/)
-- [i hate camping reddit](https://travel.allwomenstalk.com/top-tips-for-camping-when-you-actually-hate-camping/)
 - [handy things for travelling](https://travel.allwomenstalk.com/handy-travel-accessories-for-a-worry-free-vacation/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips for Traveling Safely ...](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
+- [tempting vacation](https://travel.allwomenstalk.com/easy-travel-tips-to-remember-before-your-next-trip/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips for Traveling Safely](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
 
 ## Site Information
 

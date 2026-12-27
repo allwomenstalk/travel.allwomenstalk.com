@@ -1,12 +1,12 @@
 ---
-title: "8 Things to do in Boston ..."
-description: "Go to Fenway; Check out the Museums; Take a Ferry out of the Harbor; Tour the Commons; Visit Harvard"
+title: "8 Things to do in Boston"
+description: "It's hard to pinpoint all the things to do in Boston, simply because there are so many."
 url: "https://travel.allwomenstalk.com/things-to-do-in-boston-2/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Things to do in Boston ...
+# 8 Things to do in Boston
 
 It's hard to pinpoint all the things to do in Boston, simply because there are so many. Paris may be my favorite international city, but stateside, I'm all about Boston – and Salem, but that's another post entirely! Boston in a dream in spring, summer, and fall, although you definitely want to steer clear of us in winter. Since it's the ideal time to pay a visit to New England right now, though, check out all these fun things to do in Boston!
 
@@ -64,18 +64,18 @@ Top Photo Credit: [speedbird 402](https://www.flickr.com/photos/24091570@N08/309
 
 ## Related Posts
 
-- [things to do for your birthday teenager](https://parenting.allwomenstalk.com/7-ways-to-celebrate-a-teens-birthday/)
 - [coolest things to do in athens](https://travel.allwomenstalk.com/fun-what-to-do-in-athens/)
-- [hobbies for retired man](https://parenting.allwomenstalk.com/hobbies-for-retired-parents/)
-- [8 Inexpensive Ideas for Family Together Time ...](https://parenting.allwomenstalk.com/8-inexpensive-ideas-for-family-together-time/)
+- [8 Inexpensive Ideas for Family Together Time](https://parenting.allwomenstalk.com/8-inexpensive-ideas-for-family-together-time/)
 - [keep the kids entertained](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [best board games for teenager](https://parenting.allwomenstalk.com/top-8-popular-board-games-for-teens/)
-- [what can you do at 10 years old](https://parenting.allwomenstalk.com/7-fun-experiences-to-give-your-10-year-old/)
 - [movies7 harry potter](https://movies.allwomenstalk.com/ways-you-can-keep-enjoying-harry-potter/)
-- [10 Things to do with Your Kids when It Rains ...](https://parenting.allwomenstalk.com/10-things-to-do-with-your-kids-when-it-rains/)
-- [7 Free Days out with the Kids ...](https://parenting.allwomenstalk.com/free-days-out-with-the-kids/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [10 Things to do with Your Kids when It Rains](https://parenting.allwomenstalk.com/10-things-to-do-with-your-kids-when-it-rains/)
+- [things to do for your birthday teenager](https://parenting.allwomenstalk.com/7-ways-to-celebrate-a-teens-birthday/)
+- [7 Free Days out with the Kids](https://parenting.allwomenstalk.com/free-days-out-with-the-kids/)
+- [what can you do at 10 years old](https://parenting.allwomenstalk.com/7-fun-experiences-to-give-your-10-year-old/)
+- [best board games for teenager](https://parenting.allwomenstalk.com/top-8-popular-board-games-for-teens/)
+- [hobbies for retired man](https://parenting.allwomenstalk.com/hobbies-for-retired-parents/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
 
 ## Site Information
 

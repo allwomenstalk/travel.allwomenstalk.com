@@ -1,12 +1,12 @@
 ---
-title: "7 Geographical Facts of India ..."
-description: "Tallest Mountain in India; The Longest River in India; Largest Waterfall in India; Largest Glacier in India; Coldest Place in India"
+title: "7 Geographical Facts of India"
+description: "Come join me as we take a short journey through the geographical facts of India."
 url: "https://travel.allwomenstalk.com/geographical-facts-of-india/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2013-01-19"
 ---
 
-# 7 Geographical Facts of India ...
+# 7 Geographical Facts of India
 
 Come join me as we take a short journey through the geographical facts of India. Let’s together discover some of the amazing wonders of this incredible country that has beguiled and awed travelers for centuries. It is a land of huge cities, vast open plains, stunning coastlines, huge rivers, mangrove forests and imposing mountains, but just what are the key geographical facts of India? Read on.
 
@@ -42,18 +42,18 @@ It is not often the geographical facts of India that calls to travelers but as y
 
 ## Related Posts
 
-- [ryan gosling candids](https://celebs.allwomenstalk.com/intriguing-facts-about-ryan-gosling/)
 - [major geographical features of new zealand](https://travel.allwomenstalk.com/geographical-facts-of-new-zealand/)
 - [what is a fun fact about virginia](https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/)
-- [volcanoes in italy facts](https://travel.allwomenstalk.com/geographical-facts-of-italy/)
 - [facts of indonesia](https://travel.allwomenstalk.com/geographical-facts-of-indonesia/)
 - [fun facts about brunettes](https://hair.allwomenstalk.com/myths-about-brunettes/)
-- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
 - [longest river in republic of ireland](https://travel.allwomenstalk.com/geographical-facts-of-ireland/)
+- [volcanoes in italy facts](https://travel.allwomenstalk.com/geographical-facts-of-italy/)
 - [coco kissing chanel](https://fashion.allwomenstalk.com/fun-facts-about-coco-chanel/)
 - [facts about drinking soda](https://health.allwomenstalk.com/startling-facts-about-drinking-soda/)
-- [10 Interesting Geography Facts ...](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
-- [Top 10 Places to Visit in India ...](https://travel.allwomenstalk.com/top-places-to-visit-in-india/)
+- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
+- [ryan gosling candids](https://celebs.allwomenstalk.com/intriguing-facts-about-ryan-gosling/)
+- [10 Interesting Geography Facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [Top 10 Places to Visit in India](https://travel.allwomenstalk.com/top-places-to-visit-in-india/)
 
 ## Site Information
 

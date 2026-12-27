@@ -1,12 +1,12 @@
 ---
-title: "Reasons to Visit the Capital: the Best Annual Events in Washington DC ..."
-description: "Discover International Treasures with Passport DC; Wave a Flag at Memorial Day Weekend Concert & Parade; Roar into Town on Rolling Thunder Day"
+title: "Reasons to Visit the Capital: the Best Annual Events in Washington DC"
+description: "As the US capital, Washington DC presents many reasons to pay a visit."
 url: "https://travel.allwomenstalk.com/reasons-to-visit-the-capital-the-best-annual-events-in-washington-dc/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Reasons to Visit the Capital: the Best Annual Events in Washington DC ...
+# Reasons to Visit the Capital: the Best Annual Events in Washington DC
 
 As the US capital, Washington DC presents many reasons to pay a visit. So much national, political, historical and cultural significance is in Washington and it is home to some of the finest public buildings, monuments and museums in the world. As the capital it also hosts some major events. Put these in your diary for when you visit.
 
@@ -42,18 +42,18 @@ What would be your favorite to attend?
 
 ## Related Posts
 
-- [8 Socially Advanced Countries You Will Enjoy Livin...](https://travel.allwomenstalk.com/socially-advanced-countries-you-will-enjoy-living-in/)
-- [flagstaff arizona tourist attractions](https://travel.allwomenstalk.com/dont-miss-these-southwestern-u-s-tourist-attractions/)
-- [alberto guacometti](https://travel.allwomenstalk.com/fabulous-new-attractions-opened-in-to-add-to-your-bucket-list/)
-- [Jaw Dropping Natural Wonders That All Travelers Mu...](https://travel.allwomenstalk.com/natural-wonders-thatll-wow-you-this-summer/)
-- [happiest province in canada](https://travel.allwomenstalk.com/named-the-happiest-countries-in-the-world-for/)
-- [vinopolis london bridge](https://travel.allwomenstalk.com/the-choice-london-hotels-for-all-budgets/)
-- [Treat Yourself to a Ticket for These Fabulous Fest...](https://travel.allwomenstalk.com/treat-yourself-to-a-ticket-for-these-fabulous-festivals-around-the-world/)
-- [fräullein](https://travel.allwomenstalk.com/pilgrimages-coffee-lovers-should-take/)
-- [qwuat](https://travel.allwomenstalk.com/things-tourists-love-about-america-that-we-take-for-granted/)
 - [finding neverland playbill](https://music.allwomenstalk.com/going-to-nyc-make-your-way-to-broadway-to-see-these-spectacular-shows/)
-- [10 Enthusiastic and Convincing Reasons to Visit Vi...](https://travel.allwomenstalk.com/enthusiastic-and-convincing-reasons-to-visit-vienna/)
-- [7 Cities You Must Visit in the U.S ...](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
+- [Treat Yourself to a Ticket for These Fabulous Festivals around the World](https://travel.allwomenstalk.com/treat-yourself-to-a-ticket-for-these-fabulous-festivals-around-the-world/)
+- [vinopolis london bridge](https://travel.allwomenstalk.com/the-choice-london-hotels-for-all-budgets/)
+- [happiest province in canada](https://travel.allwomenstalk.com/named-the-happiest-countries-in-the-world-for/)
+- [flagstaff arizona tourist attractions](https://travel.allwomenstalk.com/dont-miss-these-southwestern-u-s-tourist-attractions/)
+- [8 Socially Advanced Countries You Will Enjoy Living in](https://travel.allwomenstalk.com/socially-advanced-countries-you-will-enjoy-living-in/)
+- [Jaw Dropping Natural Wonders That All Travelers Must See !](https://travel.allwomenstalk.com/natural-wonders-thatll-wow-you-this-summer/)
+- [qwuat](https://travel.allwomenstalk.com/things-tourists-love-about-america-that-we-take-for-granted/)
+- [alberto guacometti](https://travel.allwomenstalk.com/fabulous-new-attractions-opened-in-to-add-to-your-bucket-list/)
+- [fräullein](https://travel.allwomenstalk.com/pilgrimages-coffee-lovers-should-take/)
+- [10 Enthusiastic and Convincing Reasons to Visit Vienna](https://travel.allwomenstalk.com/enthusiastic-and-convincing-reasons-to-visit-vienna/)
+- [7 Cities You Must Visit in the U.S](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
 
 ## Site Information
 

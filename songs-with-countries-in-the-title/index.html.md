@@ -1,12 +1,12 @@
 ---
-title: "12 Songs with Countries in the Title ..."
-description: "Cambodia – Kim Wilde; A New England – Kirsty MacColl; Don’t Cry for Me Argentina – Evita Cast; Born in the USA – Bruce Springsteen"
+title: "12 Songs with Countries in the Title"
+description: "If ever there are songs to get you thinking about travel, it has to be songs with countries in the title."
 url: "https://travel.allwomenstalk.com/songs-with-countries-in-the-title/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 12 Songs with Countries in the Title ...
+# 12 Songs with Countries in the Title
 
 If ever there are songs to get you thinking about travel, it has to be songs with countries in the title. While occasionally you may get a song that seems completely irrelevant to the country of its title, most of the time, the lyrics will help you relate to the destination and produce resonant images of what it’s like there. Here are some of my favorite songs with countries in the title that inspire me to think about my next trip or dream of faraway places.
 
@@ -98,18 +98,18 @@ I was actually surprised that there are fewer songs with countries in the title 
 
 ## Related Posts
 
-- [music turn on](https://music.allwomenstalk.com/songs-to-get-you-in-the-mood/)
 - [love song 2013](https://love.allwomenstalk.com/love-songs-to-listen-to-for/)
-- [feelgood playlist](https://music.allwomenstalk.com/bands-that-play-feel-good-music/)
-- [best songs to wake up in the morning](https://music.allwomenstalk.com/songs-for-your-wake-up-playlist/)
-- [best country road trip songs](https://lifestyle.allwomenstalk.com/best-road-trip-songs/)
-- [best song to sleep to](https://music.allwomenstalk.com/songs-for-your-sleeping-playlist/)
-- [best edm all time](https://music.allwomenstalk.com/best-edm-songs/)
 - [fun songs to dance](https://lifestyle.allwomenstalk.com/fun-songs-to-dance-to/)
+- [best country road trip songs](https://lifestyle.allwomenstalk.com/best-road-trip-songs/)
+- [best edm all time](https://music.allwomenstalk.com/best-edm-songs/)
 - [famous musician couples](https://music.allwomenstalk.com/musical-power-couples/)
+- [best songs to wake up in the morning](https://music.allwomenstalk.com/songs-for-your-wake-up-playlist/)
+- [best song to sleep to](https://music.allwomenstalk.com/songs-for-your-sleeping-playlist/)
 - [arousing songs](https://music.allwomenstalk.com/songs-to-make-you-feel-sexy/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [8 Fantastic Foreign Films ...](https://movies.allwomenstalk.com/fantastic-foreign-films/)
+- [feelgood playlist](https://music.allwomenstalk.com/bands-that-play-feel-good-music/)
+- [music turn on](https://music.allwomenstalk.com/songs-to-get-you-in-the-mood/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [8 Fantastic Foreign Films](https://movies.allwomenstalk.com/fantastic-foreign-films/)
 
 ## Site Information
 

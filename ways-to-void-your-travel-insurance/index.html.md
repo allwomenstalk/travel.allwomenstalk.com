@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Void Your Travel Insurance ..."
-description: "Getting Drunk; Getting into a Fight; Not Being Completely Honest; Not Disclosing Information; Partaking in Extreme Activities"
+title: "7 Ways to Void Your Travel Insurance"
+description: "You’ve gone to the trouble of taking out coverage, so it’s certainly best to avoid the ways to void your travel insurance."
 url: "https://travel.allwomenstalk.com/ways-to-void-your-travel-insurance/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Void Your Travel Insurance ...
+# 7 Ways to Void Your Travel Insurance
 
 You’ve gone to the trouble of taking out coverage, so it’s certainly best to avoid the ways to void your travel insurance. Voiding your insurance not only puts you out of pocket for the cost of the insurance itself, but you could also lose out on any compensation due to you had it remained valid and in place. So what are the ways to void your travel insurance you need to make sure you don’t fall foul of?
 
@@ -42,18 +42,18 @@ Do you always take out trip insurance or do you think it’s a waste of time? I�
 
 ## Related Posts
 
-- [7 Worst Case Travel Scenarios and How to Deal with...](https://travel.allwomenstalk.com/worst-case-travel-scenarios-and-how-to-deal-with-them/)
-- [9 Annoying Things at Airports We Wish They'd Chang...](https://travel.allwomenstalk.com/annoying-things-at-airports-we-wish-theyd-change/)
-- [Necessities to Budget for when You Travel ...](https://travel.allwomenstalk.com/things-to-budget-for-when-you-travel/)
-- [how to survive in the wild](https://travel.allwomenstalk.com/things-to-do-to-survive-in-the-wild/)
-- [7 Tips on How to Have the Best Vacation of Your Li...](https://travel.allwomenstalk.com/tips-on-how-to-have-the-best-vacation-of-your-life/)
-- [7 Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/ways-to-travel-on-a-budget/)
-- [metro survive](https://travel.allwomenstalk.com/ways-to-survive-commuting-by-tube-or-metro/)
-- [7 THINGS YOU MUST CARRY with YOU on a SAFARI TRIP ...](https://travel.allwomenstalk.com/things-you-must-carry-with-you-on-a-safari-trip/)
+- [7 Worst Case Travel Scenarios and How to Deal with Them](https://travel.allwomenstalk.com/worst-case-travel-scenarios-and-how-to-deal-with-them/)
 - [solo travel safety tips](https://travel.allwomenstalk.com/safety-tips-for-solo-traveling/)
-- [7 Tips on How to Write a Travel Journal That Rocks...](https://travel.allwomenstalk.com/tips-on-how-to-write-a-travel-journal-that-rocks/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips for Traveling Safely ...](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
+- [Necessities to Budget for when You Travel](https://travel.allwomenstalk.com/things-to-budget-for-when-you-travel/)
+- [9 Annoying Things at Airports We Wish They'd Change](https://travel.allwomenstalk.com/annoying-things-at-airports-we-wish-theyd-change/)
+- [metro survive](https://travel.allwomenstalk.com/ways-to-survive-commuting-by-tube-or-metro/)
+- [how to survive in the wild](https://travel.allwomenstalk.com/things-to-do-to-survive-in-the-wild/)
+- [7 Tips on How to Have the Best Vacation of Your Life](https://travel.allwomenstalk.com/tips-on-how-to-have-the-best-vacation-of-your-life/)
+- [7 Ways to Travel on a Budget](https://travel.allwomenstalk.com/ways-to-travel-on-a-budget/)
+- [7 THINGS YOU MUST CARRY with YOU on a SAFARI TRIP](https://travel.allwomenstalk.com/things-you-must-carry-with-you-on-a-safari-trip/)
+- [7 Tips on How to Write a Travel Journal That Rocks](https://travel.allwomenstalk.com/tips-on-how-to-write-a-travel-journal-that-rocks/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips for Traveling Safely](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
 
 ## Site Information
 

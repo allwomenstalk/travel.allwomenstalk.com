@@ -1,12 +1,12 @@
 ---
-title: "7 Old Time Soda Fountains across the United States ..."
-description: "Lyons Soda Fountain, Lyons, Colorado; Green’s Ole Tyme BBQ and Soda Fountain, Lillian, Alabama; Borroum’s Drug Store, Corinth, Mississippi"
+title: "7 Old Time Soda Fountains across the United States"
+description: "The 1950s era has always fascinated me, so soda fountains in the US are something I search out when I travel around."
 url: "https://travel.allwomenstalk.com/old-time-soda-fountains-across-the-united-states/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Old Time Soda Fountains across the United States ...
+# 7 Old Time Soda Fountains across the United States
 
 The 1950s era has always fascinated me, so soda fountains in the US are something I search out when I travel around. It’s so much fun to go back in time for an hour or so and relive bygone eras. My grandparents were teenagers in the 1950s and are always willing to answer my questions about the time period. But there’s nothing like seeing and feeling it for myself. Check out these old time soda fountains in the US and take a step back to the time of cool cars and classic music.
 
@@ -56,18 +56,18 @@ Have you ever been to a true soda fountain? What was it like? Do you have any ot
 
 ## Related Posts
 
-- [coffee additives flavor](https://food.allwomenstalk.com/tasty-things-to-add-to-your-coffee-grounds-to-improve-the-flavor/)
 - [mixology tv series](https://movies.allwomenstalk.com/reasons-why-mixology-shouldnt-have-been-canceled/)
+- [how to make green smoothies taste good without fruit](https://food.allwomenstalk.com/ways-to-make-your-green-smoothie-taste-less-green/)
+- [green tea variety](https://food.allwomenstalk.com/different-varieties-of-green-tea-you-should-try/)
+- [keurig pod organizer](https://diy.allwomenstalk.com/really-cool-k-cup-things-you-can-make/)
+- [goat milk contains](https://food.allwomenstalk.com/healthy-alternatives-to-drinking-cows-milk/)
+- [smoothie sweetener](https://food.allwomenstalk.com/sugar-free-ways-to-improve-the-flavor-of-green-smoothies/)
+- [a nice warm drink](https://food.allwomenstalk.com/drinks-to-warm-you-up-this-fall/)
+- [coffee additives flavor](https://food.allwomenstalk.com/tasty-things-to-add-to-your-coffee-grounds-to-improve-the-flavor/)
 - [starbucks fall drinks](https://food.allwomenstalk.com/cozy-starbucks-drinks-to-try-this-fall-that-arent-the-pumpkin-spice-latte/)
 - [how to make dunkin hot chocolate](https://food.allwomenstalk.com/ways-to-make-hot-chocolate-look-and-taste-like-it-came-from-a-coffee-shop/)
-- [keurig pod organizer](https://diy.allwomenstalk.com/really-cool-k-cup-things-you-can-make/)
-- [how to make green smoothies taste good without fru...](https://food.allwomenstalk.com/ways-to-make-your-green-smoothie-taste-less-green/)
-- [a nice warm drink](https://food.allwomenstalk.com/drinks-to-warm-you-up-this-fall/)
-- [smoothie sweetener](https://food.allwomenstalk.com/sugar-free-ways-to-improve-the-flavor-of-green-smoothies/)
-- [goat milk contains](https://food.allwomenstalk.com/healthy-alternatives-to-drinking-cows-milk/)
-- [green tea variety](https://food.allwomenstalk.com/different-varieties-of-green-tea-you-should-try/)
-- [7 Amazing and Lesser Known Waterfalls ...](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
-- [9 Bizarre Beverages ...](https://cooking.allwomenstalk.com/bizarre-beverages/)
+- [7 Amazing and Lesser Known Waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [9 Bizarre Beverages](https://cooking.allwomenstalk.com/bizarre-beverages/)
 
 ## Site Information
 

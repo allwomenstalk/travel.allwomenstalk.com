@@ -1,12 +1,12 @@
 ---
-title: "11 Incredible Lakes Even Mermaids Wouldn't Want to Swim in ..."
-description: "Jellyfish Lake, Palau; The Acid Lakes of Dallol Volcano, Ethiopia; Lake Hillier, Australia; Boiling Lake, Dominica; Dead Sea, Israel/Jordan"
+title: "11 Incredible Lakes Even Mermaids Wouldn't Want to Swim in"
+description: "There are so many lakes in the world and it's hard to imagine that some are beautiful lakes you don't want to swim in ."
 url: "https://travel.allwomenstalk.com/amazing-lakes-even-mermaids-wouldnt-want-to-swim-in/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 11 Incredible Lakes Even Mermaids Wouldn't Want to Swim in ...
+# 11 Incredible Lakes Even Mermaids Wouldn't Want to Swim in
 
 There are so many lakes in the world and it's hard to imagine that some are **beautiful lakes you don't want to swim in**. A lake brings to mind cool water, tree lined fringes, maybe a day spent relaxing on a boat. You might like to fish or water ski. You might just enjoy the scenery – shimmering in summer and glisteningly frosty in winter. You might like to take a dip. Sounds idyllic yes? Well not in these lakes! Check out this list of **lakes you wouldn't want to swim in**.
 
@@ -80,18 +80,18 @@ Awesome and stunning in incredible ways – aren’t they? Definitely amazing la
 
 ## Related Posts
 
-- [fly and swap vacations for couples](https://travel.allwomenstalk.com/amazing-no-fly-holidays-youll-enjoy-if-you-are-an-aviophobe/)
-- [place to escape](https://travel.allwomenstalk.com/places-where-you-really-escape-the-rat-race/)
-- [unfogettable](https://travel.allwomenstalk.com/the-most-romantic-places-to-cuddle-up-to-watch-a-summer-sunset/)
-- [green mountain detox](https://travel.allwomenstalk.com/digital-detox-off-the-grid-vacations/)
-- [costa rica treehouse hotels](https://travel.allwomenstalk.com/the-perfect-hideaway-fabulous-treehouse-hotels/)
-- [drummond castle ireland](https://travel.allwomenstalk.com/jaw-dropping-castles-to-visit-before-you-die/)
-- [bungee jumping yosemite](https://travel.allwomenstalk.com/scream-for-your-life-at-these-brilliant-bungee-jump-locations-in-the-usa/)
-- [hammock at beach](https://travel.allwomenstalk.com/best-us-island-beaches-to-hang-up-your-hammock/)
-- [hotel concepts](https://travel.allwomenstalk.com/new-hotel-concepts-that-are-hitting-the-travel-scene/)
 - [hipster chicks](https://travel.allwomenstalk.com/hipster-hotels-that-are-too-cool-for-school/)
-- [10 Fabulous but Little Known American Islands ...](https://travel.allwomenstalk.com/fabulous-but-little-known-american-islands/)
-- [10 Amazing Luxury Boats to Dream of ...](https://allwomenstalk.com/10-amazing-luxury-boats-to-dream-of/)
+- [drummond castle ireland](https://travel.allwomenstalk.com/jaw-dropping-castles-to-visit-before-you-die/)
+- [fly and swap vacations for couples](https://travel.allwomenstalk.com/amazing-no-fly-holidays-youll-enjoy-if-you-are-an-aviophobe/)
+- [unfogettable](https://travel.allwomenstalk.com/the-most-romantic-places-to-cuddle-up-to-watch-a-summer-sunset/)
+- [costa rica treehouse hotels](https://travel.allwomenstalk.com/the-perfect-hideaway-fabulous-treehouse-hotels/)
+- [green mountain detox](https://travel.allwomenstalk.com/digital-detox-off-the-grid-vacations/)
+- [hammock at beach](https://travel.allwomenstalk.com/best-us-island-beaches-to-hang-up-your-hammock/)
+- [place to escape](https://travel.allwomenstalk.com/places-where-you-really-escape-the-rat-race/)
+- [bungee jumping yosemite](https://travel.allwomenstalk.com/scream-for-your-life-at-these-brilliant-bungee-jump-locations-in-the-usa/)
+- [hotel concepts](https://travel.allwomenstalk.com/new-hotel-concepts-that-are-hitting-the-travel-scene/)
+- [10 Fabulous but Little Known American Islands](https://travel.allwomenstalk.com/fabulous-but-little-known-american-islands/)
+- [10 Amazing Luxury Boats to Dream of](https://allwomenstalk.com/10-amazing-luxury-boats-to-dream-of/)
 
 ## Site Information
 

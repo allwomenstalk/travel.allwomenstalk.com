@@ -1,12 +1,12 @@
 ---
-title: "8 Greek Islands in a Nutshell ..."
-description: "Santorini; Patmos; Sifnos; Kefalonia; Fourni"
+title: "8 Greek Islands in a Nutshell"
+description: "Greek Islands in a nutshell? Well that’s a tall order."
 url: "https://travel.allwomenstalk.com/greek-islands-in-a-nutshell/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Greek Islands in a Nutshell ...
+# 8 Greek Islands in a Nutshell
 
 Greek Islands in a nutshell? Well that’s a tall order. Whilst there is obviously some uniformity in location, ethnicity and culture, each of the Greek Islands enjoys a separate identity. Did you know there are more than 6000 Greek Islands, although only 227 are reported as being inhabited. Choosing just eight was always going to be a challenge so I’ve gone for some you might have heard of and others less familiar. Here are just 8 Greek Islands in a Nutshell:
 
@@ -60,22 +60,20 @@ Tilos, one of the Cyclades, might well be one of the Greek Islands’ most close
 
 I hope you’ve enjoyed this mini-tour around the Greek Islands. I’m sure many of you have a favorite you’d add.
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/251497960411480016/)
-
 ## Related Posts
 
-- [jamaica demographics race](https://travel.allwomenstalk.com/juicy-reasons-to-visit-jamaica/)
-- [kid friendly flights](https://travel.allwomenstalk.com/child-friendly-airlines/)
-- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [aqualoop boat](https://travel.allwomenstalk.com/wild-water-rides-around-the-world/)
 - [sea side dpz](https://travel.allwomenstalk.com/views-for-everyones-bucket-list/)
 - [eloping in the us](https://wedding.allwomenstalk.com/most-romantic-places-to-elope-in-the-us/)
-- [top 10 luxury trains in the world](https://travel.allwomenstalk.com/luxurious-train-trips/)
-- [great family resorts in the us](https://travel.allwomenstalk.com/top-us-family-resorts/)
-- [aqualoop boat](https://travel.allwomenstalk.com/wild-water-rides-around-the-world/)
+- [jamaica demographics race](https://travel.allwomenstalk.com/juicy-reasons-to-visit-jamaica/)
 - [best hotel values in nyc](https://travel.allwomenstalk.com/best-hotels-in-new-york-city-to-splurge-on/)
+- [top 10 luxury trains in the world](https://travel.allwomenstalk.com/luxurious-train-trips/)
 - [world luxury cruise ship](https://travel.allwomenstalk.com/most-luxurious-cruise-ships-in-the-world/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [8 Coastal Holiday Destinations ...](https://travel.allwomenstalk.com/coastal-holiday-destinations/)
+- [kid friendly flights](https://travel.allwomenstalk.com/child-friendly-airlines/)
+- [great family resorts in the us](https://travel.allwomenstalk.com/top-us-family-resorts/)
+- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [8 Coastal Holiday Destinations](https://travel.allwomenstalk.com/coastal-holiday-destinations/)
 
 ## Site Information
 

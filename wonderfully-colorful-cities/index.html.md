@@ -1,12 +1,12 @@
 ---
-title: "9 Wonderfully Colorful Cities ..."
-description: "Lima, Peru; Guanajuato City, Mexico; Stockholm, Sweden; Valparaiso, Chile; Willemstad, Netherlands Antilles"
+title: "9 Wonderfully Colorful Cities"
+description: "Being a city doesn’t have to mean acres and acres of boring grey concrete, and there are some wonderfully colorful cities that are made so much more…"
 url: "https://travel.allwomenstalk.com/wonderfully-colorful-cities/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-01"
 ---
 
-# 9 Wonderfully Colorful Cities ...
+# 9 Wonderfully Colorful Cities
 
 Being a city doesn’t have to mean acres and acres of boring grey concrete, and there are some wonderfully colorful cities that are made so much more appealing for residents and visitors. Perhaps not immediately noticeable at street level, but when seen from a distance, the world’s colorful cities provide amazing views. Please join me for a look.
 
@@ -71,15 +71,15 @@ Gorgeous aren’t they? This pick of the world’s colorful cities might get you
 - [best cities to visit in england besides london](https://travel.allwomenstalk.com/uk-cities-to-visit-besides-london/)
 - [chile things](https://travel.allwomenstalk.com/brilliant-things-to-do-in-chile/)
 - [portland oregon sights](https://travel.allwomenstalk.com/sights-to-see-in-portland/)
-- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
 - [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
-- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
-- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
-- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
-- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [9 European Cities Not to Miss ...](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
+- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
+- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
+- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
+- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
+- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [9 European Cities Not to Miss](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
 
 ## Site Information
 

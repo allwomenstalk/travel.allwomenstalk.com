@@ -1,12 +1,12 @@
 ---
-title: "8 Things to do in Ireland ..."
-description: "The Gathering…; National Heritage Week…; Puck Fair…; Marathons with a Difference…; Visit the Town of Sport…"
+title: "8 Things to do in Ireland"
+description: "There are some amazing things to do in Ireland this year – the country has launched a year-long festival to promote everything Irish."
 url: "https://travel.allwomenstalk.com/things-to-do-in-ireland/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 8 Things to do in Ireland ...
+# 8 Things to do in Ireland
 
 There are some amazing things to do in Ireland this year – the country has launched a year-long festival to promote everything Irish. The tourist network has released waves of subsidized rooms to help tourists visit Ireland for less, and there’s flights to Ireland from all over the world – so what are you waiting for? It’s an amazing country, and not just because of all the exciting things to do in Ireland!
 
@@ -46,18 +46,18 @@ Which of these things to do in Ireland would be top of your list?! I’m definit
 
 ## Related Posts
 
-- [best cities to visit in canada](https://travel.allwomenstalk.com/best-cities-to-visit-in-canada/)
-- [12 Places to See the Top Sports Events of 2013 ...](https://travel.allwomenstalk.com/places-to-see-the-top-sports-events-of/)
-- [7 Wonderful Attractions of Wales to Add to Your Li...](https://travel.allwomenstalk.com/wonderful-attractions-of-wales/)
-- [the royal family vlogs](https://travel.allwomenstalk.com/best-places-to-experience-the-royal-family-in-the-uk/)
-- [8 Must-do Things in Milan ...](https://travel.allwomenstalk.com/must-do-things-in-milan/)
-- [tempat wisata di melbourne](https://travel.allwomenstalk.com/marvelous-attractions-of-melbourne/)
+- [8 Amazing Places to See the Northern Lights](https://travel.allwomenstalk.com/amazing-places-to-see-the-northern-lights/)
+- [12 Places to See the Top Sports Events of 2013](https://travel.allwomenstalk.com/places-to-see-the-top-sports-events-of/)
+- [8 Must-do Things in Milan](https://travel.allwomenstalk.com/must-do-things-in-milan/)
 - [what to visit in belgrade](https://travel.allwomenstalk.com/great-reasons-to-visit-belgrade/)
+- [best cities to visit in canada](https://travel.allwomenstalk.com/best-cities-to-visit-in-canada/)
 - [top things to do in commercial drive](https://travel.allwomenstalk.com/top-things-to-do-in-vancouver/)
-- [9 Incredible Places to Visit before They're Gone ....](https://travel.allwomenstalk.com/incredible-places-to-visit-before-theyre-gone/)
-- [8 Amazing Places to See the Northern Lights ...](https://travel.allwomenstalk.com/amazing-places-to-see-the-northern-lights/)
-- [8 Places to Visit in France ...](https://travel.allwomenstalk.com/places-to-visit-in-france/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [7 Wonderful Attractions of Wales to Add to Your List](https://travel.allwomenstalk.com/wonderful-attractions-of-wales/)
+- [the royal family vlogs](https://travel.allwomenstalk.com/best-places-to-experience-the-royal-family-in-the-uk/)
+- [tempat wisata di melbourne](https://travel.allwomenstalk.com/marvelous-attractions-of-melbourne/)
+- [9 Incredible Places to Visit before They're Gone](https://travel.allwomenstalk.com/incredible-places-to-visit-before-theyre-gone/)
+- [8 Places to Visit in France](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
 
 ## Site Information
 

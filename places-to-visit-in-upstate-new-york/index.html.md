@@ -1,12 +1,12 @@
 ---
-title: "11 Places to Visit in Upstate New York ..."
-description: "Howe Caverns; Farmer’s Museum; Boldt Castle; Santa’s Workshop; Natural Stone Bridge & Caves"
+title: "11 Places to Visit in Upstate New York"
+description: "If you are looking for places to visit in Upstate New York, you have come to the right place!"
 url: "https://travel.allwomenstalk.com/places-to-visit-in-upstate-new-york/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 11 Places to Visit in Upstate New York ...
+# 11 Places to Visit in Upstate New York
 
 If you are looking for places to visit in Upstate New York, you have come to the right place! I have lived here most of my life and I know for a fact that there are several fun and interesting things to see and do that are great for family day trips or adventurous daters! These places to visit in Upstate New York will keep you entertained and perhaps teach you something new!
 
@@ -62,18 +62,18 @@ This article written in collaboration with editor, Eliza Martinez
 
 ## Related Posts
 
-- [9 Fabulous Attractions of Amsterdam ...](https://travel.allwomenstalk.com/fabulous-attractions-of-amsterdam/)
-- [world food markets](https://travel.allwomenstalk.com/fabulous-food-markets-around-the-world/)
-- [10 Incredibly Interesting Restaurants ...](https://eatial.com/incredibly-interesting-restaurants/)
-- [8 Must-do Things in Israel ...](https://travel.allwomenstalk.com/must-do-things-in-israel/)
-- [8 Beautiful Natural Sights That Will Blow Your Min...](https://travel.allwomenstalk.com/beautiful-natural-sights-that-will-blow-your-mind/)
-- [things to visit in central park](https://travel.allwomenstalk.com/attractions-to-visit-in-central-park/)
-- [attraction in iceland](https://travel.allwomenstalk.com/stunning-attractions-of-iceland/)
-- [7 Unusual Things and Places to Find Them ...](https://lifestyle.allwomenstalk.com/unusual-things-and-places-to-find-them-in/)
 - [washington dc museums list](https://travel.allwomenstalk.com/amazing-washington-dc-museums/)
-- [7 Top Places to Visit in Arizona ...](https://travel.allwomenstalk.com/top-places-to-visit-in-arizona/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [7 Things I Love about Upstate New York …](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
+- [7 Unusual Things and Places to Find Them](https://lifestyle.allwomenstalk.com/unusual-things-and-places-to-find-them-in/)
+- [things to visit in central park](https://travel.allwomenstalk.com/attractions-to-visit-in-central-park/)
+- [9 Fabulous Attractions of Amsterdam](https://travel.allwomenstalk.com/fabulous-attractions-of-amsterdam/)
+- [8 Must-do Things in Israel](https://travel.allwomenstalk.com/must-do-things-in-israel/)
+- [7 Top Places to Visit in Arizona](https://travel.allwomenstalk.com/top-places-to-visit-in-arizona/)
+- [attraction in iceland](https://travel.allwomenstalk.com/stunning-attractions-of-iceland/)
+- [10 Incredibly Interesting Restaurants](https://eatial.com/incredibly-interesting-restaurants/)
+- [world food markets](https://travel.allwomenstalk.com/fabulous-food-markets-around-the-world/)
+- [8 Beautiful Natural Sights That Will Blow Your Mind](https://travel.allwomenstalk.com/beautiful-natural-sights-that-will-blow-your-mind/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [7 Things I Love about Upstate New York](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Things We Hate about Traveling ..."
-description: "Flight Delays; Jet Lag; Sleeping in Transport Hubs; Visa Applications; Tourists"
+title: "10 Things We Hate about Traveling"
+description: "Going on vacation or taking a trip is a fabulous experience, but there are certainly things we hate about traveling."
 url: "https://travel.allwomenstalk.com/things-we-hate-about-traveling/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Things We Hate about Traveling ...
+# 10 Things We Hate about Traveling
 
 Going on vacation or taking a trip is a fabulous experience, but there are certainly things we hate about traveling. These things have the ability to annoy and irk, but generally, hopefully, not spoil a trip. Here are the main things we hate about traveling.
 
@@ -54,18 +54,18 @@ Do you agree these are the main things we hate about traveling? Maybe something 
 
 ## Related Posts
 
-- [7 Safety Tips for Backpackers ...](https://travel.allwomenstalk.com/safety-tips-for-backpackers/)
-- [8 Tips for Achieving an Amazing Travel Experience ...](https://travel.allwomenstalk.com/tips-for-achieving-an-amazing-travel-experience/)
-- [8 Tips for Getting a Cheap but Great Holiday ...](https://travel.allwomenstalk.com/tips-for-getting-a-cheap-but-great-holiday/)
-- [7 Ways to Keep Your Home Safe While on Vacation .....](https://money.allwomenstalk.com/ways-to-keep-your-home-safe-while-on-vacation/)
-- [8 Travel Tips for Vegans ...](https://travel.allwomenstalk.com/travel-tips-for-vegans/)
-- [7 Rules of Tipping for Travelers ...](https://travel.allwomenstalk.com/rules-of-tipping-for-travelers/)
-- [7 Top Airplane Travel Essentials ...](https://travel.allwomenstalk.com/top-airplane-travel-essentials/)
-- [7 Costly Travel Mistakes to Avoid ...](https://travel.allwomenstalk.com/costly-travel-mistakes-to-avoid/)
-- [7 Essentials for Camping Gurus ...](https://travel.allwomenstalk.com/essentials-for-camping-gurus/)
-- [8 Tips on How to Find Vegetarian Food when Travell...](https://travel.allwomenstalk.com/tips-on-how-to-find-vegetarian-food-when-travelling/)
-- [10 Ridiculously Outrageous Travel Costs to Avoid ....](https://travel.allwomenstalk.com/ridiculously-outrageous-travel-costs-to-avoid/)
-- [10 Foolish & Foolhardy Travel Tips ...](https://allwomenstalk.com/10-foolish-foolhardy-travel-tips/)
+- [7 Top Airplane Travel Essentials](https://travel.allwomenstalk.com/top-airplane-travel-essentials/)
+- [7 Costly Travel Mistakes to Avoid](https://travel.allwomenstalk.com/costly-travel-mistakes-to-avoid/)
+- [8 Tips for Getting a Cheap but Great Holiday](https://travel.allwomenstalk.com/tips-for-getting-a-cheap-but-great-holiday/)
+- [8 Tips for Achieving an Amazing Travel Experience](https://travel.allwomenstalk.com/tips-for-achieving-an-amazing-travel-experience/)
+- [7 Ways to Keep Your Home Safe While on Vacation](https://money.allwomenstalk.com/ways-to-keep-your-home-safe-while-on-vacation/)
+- [7 Essentials for Camping Gurus](https://travel.allwomenstalk.com/essentials-for-camping-gurus/)
+- [8 Travel Tips for Vegans](https://travel.allwomenstalk.com/travel-tips-for-vegans/)
+- [7 Safety Tips for Backpackers](https://travel.allwomenstalk.com/safety-tips-for-backpackers/)
+- [8 Tips on How to Find Vegetarian Food when Travelling](https://travel.allwomenstalk.com/tips-on-how-to-find-vegetarian-food-when-travelling/)
+- [7 Rules of Tipping for Travelers](https://travel.allwomenstalk.com/rules-of-tipping-for-travelers/)
+- [10 Ridiculously Outrageous Travel Costs to Avoid](https://travel.allwomenstalk.com/ridiculously-outrageous-travel-costs-to-avoid/)
+- [10 Foolish & Foolhardy Travel Tips](https://allwomenstalk.com/10-foolish-foolhardy-travel-tips/)
 
 ## Site Information
 

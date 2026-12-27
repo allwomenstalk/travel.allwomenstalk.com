@@ -1,12 +1,12 @@
 ---
-title: "8 Top US Family Resorts ..."
-description: "The Breakers, Palm Beach, FL; Winnetu Oceanside Resort, Martha's Vineyard; Kingsmill Resort & Spa, Williamsburg; Loews Coronado Bay Resort and Spa, San Diego"
+title: "8 Top US Family Resorts"
+description: "US family resorts don’t have to mean theme parks in Orlando or Great Wolf Lodges, although these definitely have their merits."
 url: "https://travel.allwomenstalk.com/top-us-family-resorts/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Top US Family Resorts ...
+# 8 Top US Family Resorts
 
 US family resorts don’t have to mean theme parks in Orlando or Great Wolf Lodges, although these definitely have their merits. When you have children travelling, US family resorts needs to have something for everyone. Children can become bored if there is not enough for them to do on family vacations. Here are 8 Top US Family Resorts for those families looking for the best US family vacation destinations.
 
@@ -54,26 +54,26 @@ The Tyler Family Resort in Highgate Springs is one of the most exciting virtual 
 
 ## 8. Ojai Valley Inn & Spa, Ojai, California
 
-_ The Ojai Valley Inn and Spa in Ojai has a deep connection rooted in the traditions of the Chumash Indians who used to live on the central Californian coastline decades ago. The theme of the valley and spa draw from the rituals and heritage of the Indian traditions. There are counselors assigned to small groups of children, one counselor for every 5 kids. Activities like nature hikes up to the Chumash Indian Hunt site and a real Indian style camp out will have the kids enjoying a journey through the life and times of the Indians through stories, songs, rock art and talking rain sticks. With horse riding, a petting farm, pony rides, plus bicycles, tennis, golf and a luxury spa for the parents, there are an abundance of exciting activities to keep everyone occupied at this US family resort.
+![Ojai Valley Inn & Spa, Ojai, California](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/travel/2012/07/85_970x545.jpg)
+
+The Ojai Valley Inn and Spa in Ojai has a deep connection rooted in the traditions of the Chumash Indians who used to live on the central Californian coastline decades ago. The theme of the valley and spa draw from the rituals and heritage of the Indian traditions. There are counselors assigned to small groups of children, one counselor for every 5 kids. Activities like nature hikes up to the Chumash Indian Hunt site and a real Indian style camp out will have the kids enjoying a journey through the life and times of the Indians through stories, songs, rock art and talking rain sticks. With horse riding, a petting farm, pony rides, plus bicycles, tennis, golf and a luxury spa for the parents, there are an abundance of exciting activities to keep everyone occupied at this US family resort.
 
 The best US family resorts offer parents and kids the chance to spend quality time together on vacation. If you are looking for a vacation destination, which one of the 8 Top US Family Resorts would you choose to go to?
 
-Top Image Source: albergolecanne.com_
-
 ## Related Posts
 
-- [travel website europe](https://travel.allwomenstalk.com/websites-for-european-travel/)
+- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [mini getaway](https://travel.allwomenstalk.com/fantastic-ideas-for-a-mini-getaway/)
 - [is it illegal to skinny dip](https://travel.allwomenstalk.com/places-to-go-skinny-dipping/)
 - [playa la ventanilla](https://travel.allwomenstalk.com/lesser-known-but-brilliant-beaches-of-mexico/)
 - [simply rides](https://travel.allwomenstalk.com/simply-fabulous-hot-air-balloon-rides/)
-- [sea wonders](https://travel.allwomenstalk.com/underwater-wonders/)
-- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [cyprus vacation ideas](https://travel.allwomenstalk.com/stimulating-reasons-to-visit-cyprus/)
 - [vacationwithoutacar](https://travel.allwomenstalk.com/car-free-islands/)
 - [best south pacific islands to visit](https://travel.allwomenstalk.com/idyllic-islands-of-the-south-pacific/)
-- [mini getaway](https://travel.allwomenstalk.com/fantastic-ideas-for-a-mini-getaway/)
-- [cyprus vacation ideas](https://travel.allwomenstalk.com/stimulating-reasons-to-visit-cyprus/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
-- [8 Best Movie Destinations to Visit ...](https://travel.allwomenstalk.com/best-movie-destinations-to-visit/)
+- [sea wonders](https://travel.allwomenstalk.com/underwater-wonders/)
+- [travel website europe](https://travel.allwomenstalk.com/websites-for-european-travel/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [8 Best Movie Destinations to Visit](https://travel.allwomenstalk.com/best-movie-destinations-to-visit/)
 
 ## Site Information
 

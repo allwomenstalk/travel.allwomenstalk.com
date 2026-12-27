@@ -1,12 +1,12 @@
 ---
-title: "7 Epic Pumpkin Patches in the United States ..."
-description: "Plumper Pumpkins, Portland, Oregon; Johnson’s Corner Farm, Medford, New Jersey; Cool Patch Pumpkins, Dixon, California; Pumpkin Hollow, Piggott, Arkansas"
+title: "7 Epic Pumpkin Patches in the United States"
+description: "It’s that time of year again, so be sure to check out this list of some of the best pumpkin patches in the United States."
 url: "https://travel.allwomenstalk.com/epic-pumpkin-patches-in-the-united-states/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Epic Pumpkin Patches in the United States ...
+# 7 Epic Pumpkin Patches in the United States
 
 It’s that time of year again, so be sure to check out this list of some of the best pumpkin patches in the United States. Head to any of them for a great time, loads of pumpkins for carving and lots more. Of course, if you can’t make it to one of these, there are other epic pumpkin patches in the United States that are just as much fun. Your kids will love picking out the perfect jack-o-lantern pumpkin and you’ll love the chance to enjoy the cooler fall air and spend some quality time with your family.
 
@@ -57,17 +57,17 @@ What’s your favorite pumpkin patch? Tell us all about it so we can try and vis
 ## Related Posts
 
 - [inflatable jelly bean costume](https://diy.allwomenstalk.com/totally-simple-diy-halloween-costumes-for-kids/)
-- [bookworm halloween costume](https://lifestyle.allwomenstalk.com/ideas-for-literary-halloween-costumes/)
-- [halloween lip](https://beauty.allwomenstalk.com/fantastically-creepy-halloween-lip-art-to-recreate-this-year/)
-- [spooky cookies](https://desserts.allwomenstalk.com/spooky-cookies-to-bake-for-your-halloween-party/)
-- [cat jack-o'-lanterns](https://parenting.allwomenstalk.com/spooky-jack-o-lanterns-you-can-carve-with-your-kids/)
 - [fun diy halloween crafts](https://diy.allwomenstalk.com/easy-halloween-crafts-for-people-of-all-ages/)
 - [frida kahlo custome](https://parenting.allwomenstalk.com/epic-halloween-costumes-for-your-kids/)
-- [male celebrity costumes](https://celebs.allwomenstalk.com/halloween-roundup-our-favorite-celebrity-costumes/)
-- [halloween coffee art](https://food.allwomenstalk.com/this-baristas-spooky-latte-art-is-perfect-for-the-halloween-season/)
+- [bookworm halloween costume](https://lifestyle.allwomenstalk.com/ideas-for-literary-halloween-costumes/)
 - [decorate your pumpkin](https://diy.allwomenstalk.com/awesome-no-carve-ways-to-decorate-your-pumpkin-for-halloween/)
-- [7 Best Beaches in the USA ...](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
-- [10 Really Cool Small Towns in America ...](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [halloween coffee art](https://food.allwomenstalk.com/this-baristas-spooky-latte-art-is-perfect-for-the-halloween-season/)
+- [halloween lip](https://beauty.allwomenstalk.com/fantastically-creepy-halloween-lip-art-to-recreate-this-year/)
+- [male celebrity costumes](https://celebs.allwomenstalk.com/halloween-roundup-our-favorite-celebrity-costumes/)
+- [spooky cookies](https://desserts.allwomenstalk.com/spooky-cookies-to-bake-for-your-halloween-party/)
+- [cat jack-o'-lanterns](https://parenting.allwomenstalk.com/spooky-jack-o-lanterns-you-can-carve-with-your-kids/)
+- [7 Best Beaches in the USA](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
+- [10 Really Cool Small Towns in America](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
 
 ## Site Information
 

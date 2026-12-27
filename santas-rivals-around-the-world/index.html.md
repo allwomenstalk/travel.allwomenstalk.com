@@ -1,12 +1,12 @@
 ---
-title: "Santa's Rivals around the World ..."
-description: "Iceland Celebrates Christmas with Cats, Ogres and Yule Lads; Austrian and Bavarian Children Look out for Horned Krampus"
+title: "Santa's Rivals around the World"
+description: "For most reading this article, the symbol of Christmas is Santa Claus."
 url: "https://travel.allwomenstalk.com/santas-rivals-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-05"
 ---
 
-# Santa's Rivals around the World ...
+# Santa's Rivals around the World
 
 For most reading this article, the symbol of Christmas is Santa Claus. But for many people around the world, the jolly fat man in a red suit is behind a whole host of other characters in significance and meaning. Come with me on a journey to meet some very different Christmas characters.
 
@@ -56,18 +56,18 @@ Which Christmas character means most to you?
 
 ## Related Posts
 
-- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
-- [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
-- [squashed baby head meme](https://parenting.allwomenstalk.com/you-have-to-see-these-rice-ball-babies/)
-- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
-- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
-- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
 - [can an ulcer burst like downton abbey](https://movies.allwomenstalk.com/questions-we-want-answered-by-the-downton-abbey-finale/)
-- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
-- [loreal paris riche le stylo vegas](https://movies.allwomenstalk.com/funny-superbowl-commercials-youll-crack-up-at/)
 - [bones vincent nigel murray death episode](https://movies.allwomenstalk.com/tv-deaths-that-left-us-heartbroken/)
-- [Christmas is Pink This Year ...](https://allwomenstalk.com/christmas-is-pink-this-year/)
-- [Pink Chocolates for the Holidays ...](https://allwomenstalk.com/pink-chocolates-for-the-holidays/)
+- [squashed baby head meme](https://parenting.allwomenstalk.com/you-have-to-see-these-rice-ball-babies/)
+- [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
+- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
+- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
+- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
+- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
+- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
+- [loreal paris riche le stylo vegas](https://movies.allwomenstalk.com/funny-superbowl-commercials-youll-crack-up-at/)
+- [Christmas is Pink This Year](https://allwomenstalk.com/christmas-is-pink-this-year/)
+- [Pink Chocolates for the Holidays](https://allwomenstalk.com/pink-chocolates-for-the-holidays/)
 
 ## Site Information
 

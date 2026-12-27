@@ -1,12 +1,12 @@
 ---
-title: "55 Awesome Waterfalls around the World ..."
-description: "Erawan Waterfall, Thailand; Elves Chasm, USA; Wailua Falls, USA; Shifen Waterfall, Taiwan; Mealt Falls, Scotland"
+title: "55 Awesome Waterfalls around the World"
+description: "Waterfalls are one of my favorite creations of Mother Nature. I am a real water baby so the wet stuff in any form has always held a fascination for me."
 url: "https://travel.allwomenstalk.com/awesome-waterfalls-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 55 Awesome Waterfalls around the World ...
+# 55 Awesome Waterfalls around the World
 
 Waterfalls are one of my favorite creations of Mother Nature. I am a real water baby so the wet stuff in any form has always held a fascination for me. If there is a waterfall anywhere near where I am staying on a trip, I'll find time to visit. Big or small, I love them all. Here are some awesome waterfalls from around the world.
 
@@ -370,18 +370,18 @@ Big or small, waterfalls are gorgeous. Do you think so too?
 
 ## Related Posts
 
-- [best preserved ruins in the world](https://travel.allwomenstalk.com/ancient-ruins-around-the-world/)
-- [madagscar characters](https://travel.allwomenstalk.com/sights-of-madagscar-to-wow-you/)
-- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
+- [cambron covered bridge](https://travel.allwomenstalk.com/quaint-and-lovely-covered-bridges-around-the-usa/)
+- [american state fairs](https://travel.allwomenstalk.com/best-us-state-fairs-for-a-rollicking-good-time/)
 - [disney themed places](https://travel.allwomenstalk.com/best-themed-restaurants-in-disney-world/)
-- [water towns china](https://travel.allwomenstalk.com/ancient-water-towns-near-shanghai/)
+- [best preserved ruins in the world](https://travel.allwomenstalk.com/ancient-ruins-around-the-world/)
+- [mountain towns colorado](https://travel.allwomenstalk.com/small-and-wonderful-mountain-towns-in-the-western-united-states/)
 - [famouse cave](https://travel.allwomenstalk.com/of-the-worlds-amazing-caves-and-caverns/)
 - [crazy things to do in dubai](https://travel.allwomenstalk.com/sights-of-dubai-not-to-be-missed/)
-- [american state fairs](https://travel.allwomenstalk.com/best-us-state-fairs-for-a-rollicking-good-time/)
-- [mountain towns colorado](https://travel.allwomenstalk.com/small-and-wonderful-mountain-towns-in-the-western-united-states/)
-- [cambron covered bridge](https://travel.allwomenstalk.com/quaint-and-lovely-covered-bridges-around-the-usa/)
-- [7 Amazing and Lesser Known Waterfalls ...](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
-- [10 Places to Visit in the World ...](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
+- [water towns china](https://travel.allwomenstalk.com/ancient-water-towns-near-shanghai/)
+- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
+- [madagscar characters](https://travel.allwomenstalk.com/sights-of-madagscar-to-wow-you/)
+- [7 Amazing and Lesser Known Waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [10 Places to Visit in the World](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
 
 ## Site Information
 

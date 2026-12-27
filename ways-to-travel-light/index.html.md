@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Travel Light ..."
-description: "The Right Bag; Know What You’re Packing; The Science of Packing; Restricted Items; Multi-purpose Savvy"
+title: "8 Ways to Travel Light"
+description: "Although baggage allowances remain pretty much the same as they’ve always been, airlines have been making it less and less convenient and more costly to…"
 url: "https://travel.allwomenstalk.com/ways-to-travel-light/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Ways to Travel Light ...
+# 8 Ways to Travel Light
 
 Although baggage allowances remain pretty much the same as they’ve always been, airlines have been making it less and less convenient and more costly to have our holiday luggage transported in the hold. More of us are learning how to travel with just hand luggage whilst for others it a complete anathema and we wouldn’t know how to begin. Here are 8 ways to travel light.
 
@@ -50,18 +50,18 @@ Top Photo Credit: [Tandem Guy](https://www.flickr.com/photos/tandemguy/503080201
 
 ## Related Posts
 
-- [things not to forget to pack when traveling](https://travel.allwomenstalk.com/essential-travel-items-you-always-forget-to-pack-but-shouldnt/)
-- [camping in the jungle](https://travel.allwomenstalk.com/tips-on-camping-out-in-the-jungle/)
-- [AWS Essential Travel Guide: 10 Things You Should K...](https://travel.allwomenstalk.com/aws-essential-travel-guide-10-things-you-should-know-about-passports-and-visas/)
-- [7 Tips for Traveling Safely ...](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
-- [10 Ways to Spend $1 around the World ...](https://travel.allwomenstalk.com/ways-to-spend-1-around-the-world/)
-- [survive the red dress girl](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
-- [7 Items to Keep in Your Hand Luggage ...](https://travel.allwomenstalk.com/items-to-keep-in-your-hand-luggage/)
 - [what to bring on honeymoon](https://wedding.allwomenstalk.com/essential-items-to-take-on-your-honeymoon/)
-- [toma photography](https://travel.allwomenstalk.com/ways-to-take-great-photos-while-traveling/)
 - [train travel safety tips](https://travel.allwomenstalk.com/tips-for-safe-travel-by-train/)
-- [8 Tips for Coping with Plane Trips ...](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
-- [7 Tips for Traveling Light ...](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
+- [7 Items to Keep in Your Hand Luggage](https://travel.allwomenstalk.com/items-to-keep-in-your-hand-luggage/)
+- [10 Ways to Spend $1 around the World](https://travel.allwomenstalk.com/ways-to-spend-1-around-the-world/)
+- [camping in the jungle](https://travel.allwomenstalk.com/tips-on-camping-out-in-the-jungle/)
+- [survive the red dress girl](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
+- [things not to forget to pack when traveling](https://travel.allwomenstalk.com/essential-travel-items-you-always-forget-to-pack-but-shouldnt/)
+- [toma photography](https://travel.allwomenstalk.com/ways-to-take-great-photos-while-traveling/)
+- [7 Tips for Traveling Safely](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
+- [AWS Essential Travel Guide: 10 Things You Should Know about Passports and Visas](https://travel.allwomenstalk.com/aws-essential-travel-guide-10-things-you-should-know-about-passports-and-visas/)
+- [8 Tips for Coping with Plane Trips](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
+- [7 Tips for Traveling Light](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
 
 ## Site Information
 

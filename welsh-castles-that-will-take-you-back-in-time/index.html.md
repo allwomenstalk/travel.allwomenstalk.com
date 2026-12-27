@@ -1,12 +1,12 @@
 ---
-title: "7 Welsh Castles That Will Take You Back in Time ..."
-description: "Pembroke Castle; Castell Coch; Harlech Castle; Chirk Castle; Raglan Castle"
+title: "7 Welsh Castles That Will Take You Back in Time"
+description: "Welsh castles are available in hoards over here."
 url: "https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Welsh Castles That Will Take You Back in Time ...
+# 7 Welsh Castles That Will Take You Back in Time
 
 Welsh castles are available in hoards over here. I’ve been living in Wales (on and off) for around 12 years now, and I am pretty sure most people are within 10 miles of a castle regardless of where they live. Or at least it seems that way! A lot of Welsh castles haven’t received much attention in recent years, which means they have essentially become stumps in the ground. Those that have been preserved are astounding!
 
@@ -56,18 +56,18 @@ After doing a little more reading, I found out that there are around 400 castles
 
 ## Related Posts
 
-- [haunted house scotland](https://travel.allwomenstalk.com/haunted-places-in-scotland-that-are-seriously-spooky/)
-- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
 - [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
 - [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
-- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
-- [mountain climbing places](https://travel.allwomenstalk.com/amazing-places-to-go-rock-climbing/)
 - [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
 - [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
-- [sights in san francisco](https://travel.allwomenstalk.com/sights-youve-got-to-see-in-san-francisco/)
 - [abandoned places in new orleans](https://travel.allwomenstalk.com/haunted-places-in-louisiana-to-scare-the-living-daylights-out-of-you/)
-- [7 Magnificent French Chateaux ...](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [africa programs volunteer](https://travel.allwomenstalk.com/volunteer-opportunities-in-africa/)
+- [examples of green spaces](https://travel.allwomenstalk.com/top-us-cities-with-green-spaces-for-nature-lovers/)
+- [mountain climbing places](https://travel.allwomenstalk.com/amazing-places-to-go-rock-climbing/)
+- [sights in san francisco](https://travel.allwomenstalk.com/sights-youve-got-to-see-in-san-francisco/)
+- [haunted house scotland](https://travel.allwomenstalk.com/haunted-places-in-scotland-that-are-seriously-spooky/)
+- [7 Magnificent French Chateaux](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

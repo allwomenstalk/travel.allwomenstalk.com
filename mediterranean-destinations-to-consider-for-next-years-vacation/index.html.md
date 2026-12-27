@@ -1,12 +1,12 @@
 ---
-title: "7 Mediterranean Destinations to Consider for Next Year's Vacation ..."
-description: "Munching Seafood in Cadiz, Spain; Getting Tipsy in Languedoc-Roussillon, France; Go Climbing on Mallorca, Spain; Cinque Terre, Italy"
+title: "7 Mediterranean Destinations to Consider for Next Year's Vacation"
+description: "It’s never too early to start thinking about next year’s vacation and just looking at pictures of Mediterranean destinations can get you hankering for…"
 url: "https://travel.allwomenstalk.com/mediterranean-destinations-to-consider-for-next-years-vacation/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Mediterranean Destinations to Consider for Next Year's Vacation ...
+# 7 Mediterranean Destinations to Consider for Next Year's Vacation
 
 It’s never too early to start thinking about next year’s vacation and just looking at pictures of Mediterranean destinations can get you hankering for some summer sun. Whether you’re looking to immerse yourself in history, feast on culture, loll on the beach or party like there’s no tomorrow, there are plenty of Mediterranean destinations to tempt you into starting to save your pennies.
 
@@ -56,18 +56,18 @@ So many wonderful Mediterranean destinations make it a bewildering choice but he
 
 ## Related Posts
 
-- [once in a lifetime trips](https://travel.allwomenstalk.com/trips-you-must-take-at-least-once-in-your-lifetime/)
 - [best ski resorts in iceland](https://travel.allwomenstalk.com/ski-resorts-to-inspire-your-winter-travel-plans/)
-- [7 Best US Beaches for Winter Sun ...](https://travel.allwomenstalk.com/best-us-beaches-for-winter-sun/)
-- [9 Less Traditional Destinations to Explore This Ch...](https://travel.allwomenstalk.com/less-traditional-destinations-to-explore-this-christmas/)
-- [romantic new year's eve destinations usa](https://travel.allwomenstalk.com/romantic-places-to-see-in-the-new-year/)
-- [Are You Brave Enough to Visit the Deadliest Touris...](https://travel.allwomenstalk.com/of-the-deadliest-tourist-destinations-in-the-world/)
 - [well deserved vacations](https://travel.allwomenstalk.com/christmas-destinations-for-a-well-deserved-vacation/)
-- [9 Best Island Getaways ...](https://travel.allwomenstalk.com/best-island-getaways-for/)
-- [Book a Visit to the Best Websites for Budget Trave...](https://travel.allwomenstalk.com/websites-for-budget-travel-you-should-know-about/)
-- [Tempting Jobs for Intrepid Travelers ...](https://travel.allwomenstalk.com/jobs-for-people-who-love-to-travel/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 European Destinations to Consider Vacationing in...](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
+- [9 Less Traditional Destinations to Explore This Christmas](https://travel.allwomenstalk.com/less-traditional-destinations-to-explore-this-christmas/)
+- [romantic new year's eve destinations usa](https://travel.allwomenstalk.com/romantic-places-to-see-in-the-new-year/)
+- [Are You Brave Enough to Visit the Deadliest Tourist Destinations in the World?](https://travel.allwomenstalk.com/of-the-deadliest-tourist-destinations-in-the-world/)
+- [once in a lifetime trips](https://travel.allwomenstalk.com/trips-you-must-take-at-least-once-in-your-lifetime/)
+- [Tempting Jobs for Intrepid Travelers](https://travel.allwomenstalk.com/jobs-for-people-who-love-to-travel/)
+- [Book a Visit to the Best Websites for Budget Travel](https://travel.allwomenstalk.com/websites-for-budget-travel-you-should-know-about/)
+- [9 Best Island Getaways](https://travel.allwomenstalk.com/best-island-getaways-for/)
+- [7 Best US Beaches for Winter Sun](https://travel.allwomenstalk.com/best-us-beaches-for-winter-sun/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 European Destinations to Consider Vacationing in](https://travel.allwomenstalk.com/7-european-destinations-to-consider-vacationing-in/)
 
 ## Site Information
 

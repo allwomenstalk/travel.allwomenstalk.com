@@ -1,12 +1,12 @@
 ---
-title: "7 Must Have Travel Size Items ..."
-description: "Perfume; Hair Brush; Sunscreen; Compact Flats; Stain Remover"
+title: "7 Must Have Travel Size Items"
+description: "Sometimes bigger isn't always better, and a perfect example of this are these must have travel size items!"
 url: "https://travel.allwomenstalk.com/must-have-travel-size-items/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2013-01-24"
 ---
 
-# 7 Must Have Travel Size Items ...
+# 7 Must Have Travel Size Items
 
 Sometimes bigger isn't always better, and a perfect example of this are these must have travel size items! Whether it's packing for a big trip or loading up your handbag for everyday use, having these handy sized items will definitely make your life a whole lot easier. It's also great to keep smaller sized products that you use on a daily basis at your office so you don't have to lug them back and forth in your bag! So read on to make your life a little easier by getting these must have travel size items!
 
@@ -43,17 +43,17 @@ Although stores do sell travel sized bottles of shampoos, conditioners, and liqu
 ## Related Posts
 
 - [giving back with travel](https://travel.allwomenstalk.com/ways-to-give-back-when-you-travel/)
-- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
-- [tips for hitchhiking](https://travel.allwomenstalk.com/essential-tips-for-hitchhikers/)
-- [ipad for travel](https://travel.allwomenstalk.com/tips-for-traveling-with-an-ipad/)
-- [exercises on airplane](https://travel.allwomenstalk.com/in-flight-exercises-for-every-time-you-fly/)
 - [is it safe to meet someone at a hotel](https://travel.allwomenstalk.com/tips-for-staying-safe-when-meeting-other-travelers/)
-- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
 - [travel freebies](https://travel.allwomenstalk.com/best-travel-freebies/)
 - [how to prepare for an overnight flight](https://travel.allwomenstalk.com/simple-tips-for-surviving-overnight-flights/)
+- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
+- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
+- [ipad for travel](https://travel.allwomenstalk.com/tips-for-traveling-with-an-ipad/)
+- [tips for hitchhiking](https://travel.allwomenstalk.com/essential-tips-for-hitchhikers/)
+- [exercises on airplane](https://travel.allwomenstalk.com/in-flight-exercises-for-every-time-you-fly/)
 - [travel questions and answers](https://travel.allwomenstalk.com/most-common-travel-questions-and-answers/)
-- [7 Must-Have Essentials for the Reluctant Camper .....](https://lifestyle.allwomenstalk.com/must-have-essentials-for-the-reluctant-camper/)
-- [7 Must-haves from the Body Shop ...](https://allwomenstalk.com/7-must-haves-from-the-body-shop/)
+- [7 Must-Have Essentials for the Reluctant Camper](https://lifestyle.allwomenstalk.com/must-have-essentials-for-the-reluctant-camper/)
+- [7 Must-haves from the Body Shop](https://allwomenstalk.com/7-must-haves-from-the-body-shop/)
 
 ## Site Information
 

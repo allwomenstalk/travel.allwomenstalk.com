@@ -1,12 +1,12 @@
 ---
-title: "10 Best Christmas Markets in the UK for 2018 ..."
-description: "Blenheim Palace (15th – 18th November); Bath Christmas Market (22nd November – 9th December); Edinburgh Christmas Market (16th November – 5 January)"
+title: "10 Best Christmas Markets in the UK for 2018"
+description: "The closer it gets to Christmas, the bigger the need is to start making festive plans, and in recent years, one particular tradition that has become much…"
 url: "https://travel.allwomenstalk.com/best-christmas-markets-in-the-uk-for/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-12-30"
 ---
 
-# 10 Best Christmas Markets in the UK for 2018 ...
+# 10 Best Christmas Markets in the UK for 2018
 
 The closer it gets to Christmas, the bigger the need is to start making festive plans, and in recent years, one particular tradition that has become much more popular in the UK, matching the enthusiasm of other countries in Europe, is the pastime of visiting a themed Christmas market. These kinds of markets not only give you the opportunity to stock up on lots of seasonal necessities and treats, but they also just have a vibe and feeling about them that can really get you in the festive spirit. Here are ten of the **best Christmas markets in the UK in 2018**.
 
@@ -72,18 +72,18 @@ A day out to the races can also be combined with a lovely market experience than
 
 ## Related Posts
 
-- [prettiest universities in the world](https://travel.allwomenstalk.com/top-most-beautiful-universities-in-the-world/)
-- [los angeles vacation attractions](https://travel.allwomenstalk.com/top-tourist-attractions-in-los-angeles/)
-- [festival of lights celebrations around the world](https://travel.allwomenstalk.com/fabulous-light-festivals-around-the-world/)
-- [barcelona skull building](https://travel.allwomenstalk.com/must-see-gaudi-buildings-in-barcelona/)
-- [to do in jerusalem](https://travel.allwomenstalk.com/awesome-things-to-see-and-do-in-jerusalem/)
-- [bursa travel guide](https://travel.allwomenstalk.com/a-tourists-guide-to-bursa-turkey/)
+- [highest rooftop bars in the world](https://travel.allwomenstalk.com/of-the-worlds-best-rooftop-bars/)
 - [t-express roller coaster korea](https://travel.allwomenstalk.com/of-the-worlds-most-jaw-dropping-roller-coasters-for-a-scream-fest/)
 - [bmw tower bangkok](https://travel.allwomenstalk.com/the-best-things-to-see-in-bangkok/)
-- [highest rooftop bars in the world](https://travel.allwomenstalk.com/of-the-worlds-best-rooftop-bars/)
+- [to do in jerusalem](https://travel.allwomenstalk.com/awesome-things-to-see-and-do-in-jerusalem/)
+- [festival of lights celebrations around the world](https://travel.allwomenstalk.com/fabulous-light-festivals-around-the-world/)
+- [prettiest universities in the world](https://travel.allwomenstalk.com/top-most-beautiful-universities-in-the-world/)
+- [bursa travel guide](https://travel.allwomenstalk.com/a-tourists-guide-to-bursa-turkey/)
 - [best place in the world to celebrate christmas](https://travel.allwomenstalk.com/best-places-in-the-world-to-celebrate-christmas/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [barcelona skull building](https://travel.allwomenstalk.com/must-see-gaudi-buildings-in-barcelona/)
+- [los angeles vacation attractions](https://travel.allwomenstalk.com/top-tourist-attractions-in-los-angeles/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Great Destinations for Science Geeks ..."
-description: "The Deutsches Museum, Germany; The Exploratorium, California; Museo Galileo, Italy; Body Worlds, Various Locations; The Neil Armstrong Museum, Ohio"
+title: "9 Great Destinations for Science Geeks"
+description: "I decided to put together a list of destinations for science geeks because there’s generally an assumption that they’d be happy with any old museum."
 url: "https://travel.allwomenstalk.com/great-destinations-for-science-geeks/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Great Destinations for Science Geeks ...
+# 9 Great Destinations for Science Geeks
 
 I decided to put together a list of destinations for science geeks because there’s generally an assumption that they’d be happy with any old museum. Not so! I’m not sure I would call myself a science geek, but I have an incredible curiosity and science can answer a lot of my questions. I can totally see myself enamored by these destinations for science geeks.
 
@@ -68,18 +68,18 @@ There’s nothing boring and stuffy about science, as these amazing destinations
 
 ## Related Posts
 
-- [best p&o ship for families](https://travel.allwomenstalk.com/best-cruises-for-family-vacations/)
 - [escape the crowds](https://travel.allwomenstalk.com/places-to-escape-the-tourist-crowds/)
-- [mediterranean tours for couples](https://travel.allwomenstalk.com/romantic-mediterranean-getaway-ideas/)
-- [vintage travel ads](https://travel.allwomenstalk.com/vintage-travel-ads-to-inspire-your-bucket-list/)
-- [can you tan when it's windy](https://travel.allwomenstalk.com/places-you-are-most-likely-to-get-sunburn-around-the-world/)
 - [things to talk about on your honeymoon](https://travel.allwomenstalk.com/intriguing-ways-to-spend-your-honeymoon/)
-- [cat house on the kings](https://travel.allwomenstalk.com/fancy-feline-destinations-for-cat-lovers/)
-- [most uncommon country](https://travel.allwomenstalk.com/uncommon-countries-to-visit-on-your-next-trip/)
 - [hawaiian apple banana tree](https://food.allwomenstalk.com/varieties-of-bananas-you-should-try-on-your-next-hawaiian-vacation/)
+- [cat house on the kings](https://travel.allwomenstalk.com/fancy-feline-destinations-for-cat-lovers/)
+- [mediterranean tours for couples](https://travel.allwomenstalk.com/romantic-mediterranean-getaway-ideas/)
 - [cayman island things to do](https://travel.allwomenstalk.com/captivating-things-to-do-in-the-cayman-islands/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [best p&o ship for families](https://travel.allwomenstalk.com/best-cruises-for-family-vacations/)
+- [vintage travel ads](https://travel.allwomenstalk.com/vintage-travel-ads-to-inspire-your-bucket-list/)
+- [most uncommon country](https://travel.allwomenstalk.com/uncommon-countries-to-visit-on-your-next-trip/)
+- [can you tan when it's windy](https://travel.allwomenstalk.com/places-you-are-most-likely-to-get-sunburn-around-the-world/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
 
 ## Site Information
 

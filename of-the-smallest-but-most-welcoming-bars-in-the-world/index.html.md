@@ -1,12 +1,12 @@
 ---
-title: "10 of the Smallest but Most Welcoming Bars in the World ..."
-description: "Slim’s Elbow Room; Close Quarters Pub; Mou Very; The Nutshell; The Smallest Bar"
+title: "10 of the Smallest but Most Welcoming Bars in the World"
+description: "Small Bars - the perfect place to stop off before going home, the perfect place to get away from the husband, a great reason to dump the kids on someone…"
 url: "https://travel.allwomenstalk.com/of-the-smallest-but-most-welcoming-bars-in-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 10 of the Smallest but Most Welcoming Bars in the World ...
+# 10 of the Smallest but Most Welcoming Bars in the World
 
 **Small Bars** - the perfect place to stop off before going home, the perfect place to get away from the husband, a great reason to dump the kids on someone else or just a great place to get together with friends. Finding a welcoming but **small ba**r can often be a challenge. Bars can be too noisy, too large, too bright, too dim, too crowded, too empty ... finding a bar befitting the occasion is sometimes pot luck. Here are **10 Of The Smallest But Most Welcoming Bars in The World**:
 
@@ -54,18 +54,18 @@ These are some of the **smallest bars **you can find, and they're certainly char
 
 ## Related Posts
 
-- [humpalump willy wonka](https://travel.allwomenstalk.com/places-we-wish-existed/)
-- [7 Sights to See in Germany ...](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
+- [7 Sights to See in Germany](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
 - [rome 7 wonders](https://travel.allwomenstalk.com/wonders-of-rome/)
-- [5 Things I like about Carlisle ...](https://twilight.allwomenstalk.com/5-things-i-like-about-carlisle/)
-- [7 Things I Love about NYC ...](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
+- [7 Things I Love about NYC](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
 - [things to see greece](https://travel.allwomenstalk.com/amazing-things-to-see-in-greece/)
 - [amirrilo](https://travel.allwomenstalk.com/fascinating-and-intriguing-stops-on-route-66/)
-- [best places to visit in far east](https://travel.allwomenstalk.com/places-to-visit-in-the-far-east/)
 - [50 most visited tourist attractions in the world](https://travel.allwomenstalk.com/the-worlds-most-visited-tourist-attractions/)
+- [humpalump willy wonka](https://travel.allwomenstalk.com/places-we-wish-existed/)
+- [5 Things I like about Carlisle](https://twilight.allwomenstalk.com/5-things-i-like-about-carlisle/)
 - [i miss my home country](https://travel.allwomenstalk.com/8-things-i-miss-from-my-home-country/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [10 Retro Places to Visit ...](https://travel.allwomenstalk.com/retro-places-to-visit/)
+- [best places to visit in far east](https://travel.allwomenstalk.com/places-to-visit-in-the-far-east/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [10 Retro Places to Visit](https://travel.allwomenstalk.com/retro-places-to-visit/)
 
 ## Site Information
 

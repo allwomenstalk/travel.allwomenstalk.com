@@ -1,12 +1,12 @@
 ---
-title: "7 Super Attractions of Savannah ..."
-description: "Bonaventure Cemetery; Cathedral of St John the Baptist; Mercer Williams House Museum; Owens-Thomas House; Fort Pulaski National Monument"
+title: "7 Super Attractions of Savannah"
+description: "If you’re heading to Georgia for a vacation, you’ll be interested in the attractions of Savannah."
 url: "https://travel.allwomenstalk.com/super-attractions-of-savannah/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Super Attractions of Savannah ...
+# 7 Super Attractions of Savannah
 
 If you’re heading to Georgia for a vacation, you’ll be interested in the attractions of Savannah. Savannah deserves its slot on the list of places to visit in the South – it’s a beautiful historic city redolent of the days of antebellum plantations and belles in crinolines, and it's only 18 miles from the Georgia coast. If you like New Orleans, apparently you’ll love the attractions of Savannah, as it’s often likened to a younger sister of the Big Easy.
 
@@ -56,18 +56,18 @@ Savannah is a fascinating place and more intimate than some of the other great c
 
 ## Related Posts
 
-- [burkle estate museum](https://travel.allwomenstalk.com/marvelous-things-to-do-in-memphis/)
-- [7 Memorable Attractions in Yosemite National Park ...](https://travel.allwomenstalk.com/memorable-attractions-in-yosemite-national-park/)
-- [9 Notable Places to Visit in Nashville ...](https://travel.allwomenstalk.com/notable-places-to-visit-in-nashville/)
+- [7 Memorable Attractions in Yosemite National Park](https://travel.allwomenstalk.com/memorable-attractions-in-yosemite-national-park/)
+- [9 Notable Places to Visit in Nashville](https://travel.allwomenstalk.com/notable-places-to-visit-in-nashville/)
+- [7 Players to Watch at the World Cup](https://celebs.allwomenstalk.com/players-to-watch-at-the-world-cup/)
 - [exotic places in australia](https://travel.allwomenstalk.com/soul-fulfilling-places-of-beauty-in-australia/)
-- [7 Players to Watch at the World Cup ...](https://celebs.allwomenstalk.com/players-to-watch-at-the-world-cup/)
-- [7 Surprising Places Petroleum is Found ...](https://lifestyle.allwomenstalk.com/surprising-places-petroleum-is-found/)
-- [lyon what to visit](https://travel.allwomenstalk.com/reasons-to-visit-lyon-and-why-its-just-as-cool-as-paris/)
-- [9 Lesser-known but Marvelous Places in Mexico ...](https://travel.allwomenstalk.com/lesser-known-but-marvelous-places-in-mexico/)
-- [The Most Striking Things You Experience when You V...](https://lifestyle.allwomenstalk.com/striking-things-that-hit-you-when-you-visit-a-concentration-camp/)
+- [7 Surprising Places Petroleum is Found](https://lifestyle.allwomenstalk.com/surprising-places-petroleum-is-found/)
+- [9 Lesser-known but Marvelous Places in Mexico](https://travel.allwomenstalk.com/lesser-known-but-marvelous-places-in-mexico/)
+- [burkle estate museum](https://travel.allwomenstalk.com/marvelous-things-to-do-in-memphis/)
 - [oahu foodies festival](https://travel.allwomenstalk.com/places-for-foodies-to-visit-in-hawaii/)
-- [7 Main Attractions of the Big Island ...](https://travel.allwomenstalk.com/7-main-attractions-of-the-big-island/)
-- [7 Places to Visit in South Carolina ...](https://allwomenstalk.com/7-places-to-visit-in-south-carolina/)
+- [The Most Striking Things You Experience when You Visit a Concentration Camp](https://lifestyle.allwomenstalk.com/striking-things-that-hit-you-when-you-visit-a-concentration-camp/)
+- [lyon what to visit](https://travel.allwomenstalk.com/reasons-to-visit-lyon-and-why-its-just-as-cool-as-paris/)
+- [7 Main Attractions of the Big Island](https://travel.allwomenstalk.com/7-main-attractions-of-the-big-island/)
+- [7 Places to Visit in South Carolina](https://allwomenstalk.com/7-places-to-visit-in-south-carolina/)
 
 ## Site Information
 

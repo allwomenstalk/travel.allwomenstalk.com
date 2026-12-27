@@ -1,12 +1,12 @@
 ---
-title: "Take a Journey to Middle Earth: Hobbit Houses You Can Rent for Vacation ..."
-description: "Be a Bilbo in Charlevoix, Northern Michigan; Hobbits on Tiger Safari in Bangkok, Thailand?; Be a Baggins in Nice, France"
+title: "Take a Journey to Middle Earth: Hobbit Houses You Can Rent for Vacation"
+description: "Our fascination and love of the lands created by Tolkien seems to never die."
 url: "https://travel.allwomenstalk.com/take-a-journey-to-middle-earth-hobbit-houses-you-can-rent-for-vacation/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# Take a Journey to Middle Earth: Hobbit Houses You Can Rent for Vacation ...
+# Take a Journey to Middle Earth: Hobbit Houses You Can Rent for Vacation
 
 Our fascination and love of the lands created by Tolkien seems to never die. And it seems there are plenty of creative people around to make our immersion into Middle Earth actually happen. If you’re looking for somewhere funky, somewhere unique, somewhere very LOTR to spend a vacation, maybe one of these hobbit houses will fit the bill.
 
@@ -56,18 +56,18 @@ Are you ready to indulge your hobbit habit? Then it’s time to book a hobbit ha
 
 ## Related Posts
 
-- [beaches 777 deals](https://travel.allwomenstalk.com/dreamy-beach-vacations-you-deserve-and-can-afford/)
-- [reality travel shows](https://travel.allwomenstalk.com/vacation-spots-youve-seen-on-reality-tv-that-you-should-visit-irl/)
-- [bargain all inclusive](https://travel.allwomenstalk.com/this-years-best-bargain-caribbean-all-inclusive-resorts/)
-- [water theme park uae](https://travel.allwomenstalk.com/make-a-splash-at-the-best-water-parks-in-the-world/)
-- [live life african safari getaways](https://travel.allwomenstalk.com/why-every-girl-should-include-an-african-safari-on-her-bucket-list/)
-- [bucket list trips you can afford](https://travel.allwomenstalk.com/think-you-cant-afford-a-bucket-list-try-these-fabulous-freebies-around-the-world/)
 - [meaning of immersive](https://travel.allwomenstalk.com/looking-for-travel-with-a-deeper-meaning-try-an-immersive-vacation/)
+- [bucket list trips you can afford](https://travel.allwomenstalk.com/think-you-cant-afford-a-bucket-list-try-these-fabulous-freebies-around-the-world/)
+- [bargain all inclusive](https://travel.allwomenstalk.com/this-years-best-bargain-caribbean-all-inclusive-resorts/)
+- [reality travel shows](https://travel.allwomenstalk.com/vacation-spots-youve-seen-on-reality-tv-that-you-should-visit-irl/)
+- [live life african safari getaways](https://travel.allwomenstalk.com/why-every-girl-should-include-an-african-safari-on-her-bucket-list/)
 - [fountain in rome to make a wish](https://travel.allwomenstalk.com/best-places-in-the-world-to-make-a-wish/)
-- [best vacations for friends](https://travel.allwomenstalk.com/the-best-vacations-for-bffs-to-dream-about-taking-together/)
 - [chichilianne hotels](https://travel.allwomenstalk.com/places-where-you-can-really-escape-from-the-daily-grind/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [water theme park uae](https://travel.allwomenstalk.com/make-a-splash-at-the-best-water-parks-in-the-world/)
+- [best vacations for friends](https://travel.allwomenstalk.com/the-best-vacations-for-bffs-to-dream-about-taking-together/)
+- [beaches 777 deals](https://travel.allwomenstalk.com/dreamy-beach-vacations-you-deserve-and-can-afford/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 
 ## Site Information
 

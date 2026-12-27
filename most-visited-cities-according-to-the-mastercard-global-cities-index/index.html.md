@@ -1,12 +1,12 @@
 ---
-title: "9 Most Visited Cities According to the Mastercard Global Cities Index ..."
-description: "Bangkok; London; Paris; Singapore; New York"
+title: "9 Most Visited Cities According to the Mastercard Global Cities Index"
+description: "If you’ve read the post on the world’s most visited countries, you’ll probably be interested in the world’s most visited cities."
 url: "https://travel.allwomenstalk.com/most-visited-cities-according-to-the-mastercard-global-cities-index/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Most Visited Cities According to the Mastercard Global Cities Index ...
+# 9 Most Visited Cities According to the Mastercard Global Cities Index
 
 If you’ve read the post on the world’s most visited countries, you’ll probably be interested in the world’s most visited cities. The previous post was based on various statistics compiled by the United Nations; this one is from estimated figures from the Mastercard Global Cities Index and is based on tourist spend. It is open to interpretation but it is probably as good a measurement as other methodologies, so let’s look at which are the 9 most visited cities.
 
@@ -68,18 +68,18 @@ Completing the top 20 are: 10. Barcelona; 11. Seoul; 12. Milan; 13. Rome; 14. Sh
 
 ## Related Posts
 
-- [ethnic chicago](https://travel.allwomenstalk.com/amazing-ethnic-restaurants-in-chicago-for-when-youre-feeling-adventurous/)
-- [sunshine mall clearwater](https://travel.allwomenstalk.com/incredible-places-to-visit-in-the-sunshine-state/)
-- [ancient ruins in europe](https://travel.allwomenstalk.com/lesser-known-ancient-ruins-in-europe-to-take-you-back-in-time/)
-- [open air cinema bath](https://travel.allwomenstalk.com/best-open-air-cinemas-from-all-over-the-world/)
-- [beautiful places in nagaland](https://travel.allwomenstalk.com/fascinating-places-to-visit-in-nagaland/)
 - [mexico platz](https://travel.allwomenstalk.com/incredible-must-see-places-in-mexico-city/)
+- [beautiful places in nagaland](https://travel.allwomenstalk.com/fascinating-places-to-visit-in-nagaland/)
+- [sunshine mall clearwater](https://travel.allwomenstalk.com/incredible-places-to-visit-in-the-sunshine-state/)
 - [lobster shanty salem menu](https://food.allwomenstalk.com/scrumptious-places-to-get-fresh-seafood-in-salem-ma/)
+- [open air cinema bath](https://travel.allwomenstalk.com/best-open-air-cinemas-from-all-over-the-world/)
+- [ancient ruins in europe](https://travel.allwomenstalk.com/lesser-known-ancient-ruins-in-europe-to-take-you-back-in-time/)
 - [mystical place](https://travel.allwomenstalk.com/mystical-places-you-can-actually-visit/)
-- [cool restaurants in san francisco](https://food.allwomenstalk.com/seriously-cool-restaurants-to-visit-in-san-francisco/)
+- [ethnic chicago](https://travel.allwomenstalk.com/amazing-ethnic-restaurants-in-chicago-for-when-youre-feeling-adventurous/)
 - [big thing in australia](https://travel.allwomenstalk.com/big-things-in-australia-to-make-you-go-ooh/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
+- [cool restaurants in san francisco](https://food.allwomenstalk.com/seriously-cool-restaurants-to-visit-in-san-francisco/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
 
 ## Site Information
 

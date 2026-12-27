@@ -1,12 +1,12 @@
 ---
-title: "7 Interesting Facts about the Chinese Mid-Autumn Festival ..."
-description: "‘Thank You, Moon!’; Full Moon; Mooncakes Galore; Different Flavors; The Girl with the Moon"
+title: "7 Interesting Facts about the Chinese Mid-Autumn Festival"
+description: "We've just enjoyed the Chinese Mid-Autumn Festival (or Zhongqiu Jie), a time when not only China but Chinatowns all over the world get noisier and busier…"
 url: "https://travel.allwomenstalk.com/interesting-facts-about-the-chinese-mid-autumn-festival/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Interesting Facts about the Chinese Mid\-Autumn Festival ...
+# 7 Interesting Facts about the Chinese Mid\-Autumn Festival
 
 We've just enjoyed the Chinese Mid-Autumn Festival (or Zhongqiu Jie), a time when not only China but Chinatowns all over the world get noisier and busier than usual. Here in China, train stations, bus depots and roads were busy as people made their way home to spend the festival with their family. Mooncakes were sold everywhere. But what's all the fuss about? What’s this festival? Here are seven interesting facts that you might want to know about the Chinese Mid-Autumn Festival:
 
@@ -42,18 +42,18 @@ Did you celebrate the festival and burn incense to the moon?
 
 ## Related Posts
 
-- [frozen 3d movie](https://movies.allwomenstalk.com/little-known-facts-about-disneys-frozen/)
 - [about scandal](https://movies.allwomenstalk.com/surprising-fun-facts-about-scandal/)
-- [food industry secrets](https://food.allwomenstalk.com/shocking-secrets-of-the-fast-food-industry/)
-- [strange facts about dolphins](https://lifestyle.allwomenstalk.com/facts-about-dolphins-you-probably-didnt-know/)
 - [nerdy fun facts](https://movies.allwomenstalk.com/nerdy-facts-about-star-wars/)
 - [10 surprising health facts](https://health.allwomenstalk.com/surprising-health-facts-you-wont-believe/)
 - [facts on wildlife](https://lifestyle.allwomenstalk.com/startling-and-mind-blowing-new-facts-about-wildlife-extinction/)
 - [google when is the first day of fall](https://lifestyle.allwomenstalk.com/facts-about-the-first-day-of-fall/)
 - [facts on vegetarianism](https://food.allwomenstalk.com/interesting-facts-about-vegetarianism/)
 - [raven fun facts](https://lifestyle.allwomenstalk.com/interesting-facts-about-ravens-you-might-not-know-about/)
-- [5 Dragons Facts to Know ...](https://twilight.allwomenstalk.com/5-dragons-facts-to-know/)
-- [9 Interesting Facts about Mythology ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
+- [frozen 3d movie](https://movies.allwomenstalk.com/little-known-facts-about-disneys-frozen/)
+- [strange facts about dolphins](https://lifestyle.allwomenstalk.com/facts-about-dolphins-you-probably-didnt-know/)
+- [food industry secrets](https://food.allwomenstalk.com/shocking-secrets-of-the-fast-food-industry/)
+- [5 Dragons Facts to Know](https://twilight.allwomenstalk.com/5-dragons-facts-to-know/)
+- [9 Interesting Facts about Mythology](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
 
 ## Site Information
 

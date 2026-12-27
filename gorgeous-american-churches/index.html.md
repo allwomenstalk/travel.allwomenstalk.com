@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous American Churches ..."
-description: "Wayfarers Chapel, Los Angeles; Cathedral Basilica, St. Louis; Thorncrown Chapel, Eureka Springs; The Cathedral of St. John the Divine, New York City"
+title: "7 Gorgeous American Churches"
+description: "So what if the USA isn’t old enough to boast the magnificent medieval cathedrals of elsewhere in the world – there are still some gorgeous American…"
 url: "https://travel.allwomenstalk.com/gorgeous-american-churches/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Gorgeous American Churches ...
+# 7 Gorgeous American Churches
 
 So what if the USA isn’t old enough to boast the magnificent medieval cathedrals of elsewhere in the world – there are still some gorgeous American churches that will satisfy any lover of ecclesiastical architecture. They may not be as old as their European counterparts but they are just as grand, masterpieces of construction and intriguing, even to non-believers. Pray you get to see some of these gorgeous American churches on your travels.
 
@@ -56,18 +56,18 @@ Churches tell us so much and you don’t need to be religious to enjoy them. Whe
 
 ## Related Posts
 
-- [world zoos ranked](https://travel.allwomenstalk.com/epic-zoos-around-the-world-you-must-see-at-least-once/)
-- [communes around the world](https://travel.allwomenstalk.com/arty-communes-around-the-world/)
-- [best things to do new york city](https://travel.allwomenstalk.com/touristy-things-to-do-in-new-york-city/)
-- [tourist attractions in montevideo uruguay](https://travel.allwomenstalk.com/best-attractions-of-montevideo/)
-- [inspired writers](https://travel.allwomenstalk.com/places-in-the-world-that-inspired-authors/)
-- [anglers newport maine](https://food.allwomenstalk.com/maine-seafood-restaurants-youve-got-to-try-in-your-lifetime/)
 - [fondue restaurants bay area](https://food.allwomenstalk.com/amazing-restaurants-in-the-bay-area/)
+- [anglers newport maine](https://food.allwomenstalk.com/maine-seafood-restaurants-youve-got-to-try-in-your-lifetime/)
+- [communes around the world](https://travel.allwomenstalk.com/arty-communes-around-the-world/)
 - [attractions in. brazil](https://travel.allwomenstalk.com/brilliant-places-to-visit-in-brazil/)
-- [what to do when in manila](https://travel.allwomenstalk.com/fabulous-things-to-do-in-manila/)
 - [strange landmarks](https://travel.allwomenstalk.com/strange-landmarks-in-the-us/)
-- [10 Really Cool Small Towns in America ...](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [7 Terrific Little Beach Towns in America ...](https://travel.allwomenstalk.com/terrific-little-beach-towns-in-america/)
+- [world zoos ranked](https://travel.allwomenstalk.com/epic-zoos-around-the-world-you-must-see-at-least-once/)
+- [tourist attractions in montevideo uruguay](https://travel.allwomenstalk.com/best-attractions-of-montevideo/)
+- [what to do when in manila](https://travel.allwomenstalk.com/fabulous-things-to-do-in-manila/)
+- [inspired writers](https://travel.allwomenstalk.com/places-in-the-world-that-inspired-authors/)
+- [best things to do new york city](https://travel.allwomenstalk.com/touristy-things-to-do-in-new-york-city/)
+- [10 Really Cool Small Towns in America](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [7 Terrific Little Beach Towns in America](https://travel.allwomenstalk.com/terrific-little-beach-towns-in-america/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Unveiling Jamaica's Secrets with Novia McDonald-Whyte and Assouline..."
-description: "The Lush Landscapes of Jamaica; The Rich Tapestry of Jamaican Culture; A Love Affair with Round Hill Hotel and Villas"
+title: "Unveiling Jamaica's Secrets with Novia McDonald-Whyte and Assouline"
+description: "Imagine waking up to the rhythmic lull of the ocean waves dancing against pristine shores, a symphony that carries the scent of salt and sun-kissed sands."
 url: "https://travel.allwomenstalk.com/jamaica-vibes-assouline/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-03-28"
 ---
 
-# Unveiling Jamaica's Secrets with Novia McDonald\-Whyte and Assouline...
+# Unveiling Jamaica's Secrets with Novia McDonald\-Whyte and Assouline
 
 _Imagine waking up to the rhythmic lull of the ocean waves dancing against pristine shores, a symphony that carries the scent of salt and sun-kissed sands._ For celebrated lifestyle editor Novia McDonald-Whyte, this isn't just a dream; it’s the essence of her beloved Jamaica. Through her latest book “Jamaica Vibes,” launched by the distinguished brand [Assouline](https://www.instagram.com/assouline), she invites us on a vibrant journey into the island's heart and soul.
 

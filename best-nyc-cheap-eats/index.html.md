@@ -1,12 +1,12 @@
 ---
-title: "10 Best NYC Cheap Eats ..."
-description: "Pommes Frites - East Village; Shake Shack - Various Locations; Dollar Slice at Percy's Pizza - Greenwich Village; Mexicue - Chelsea"
+title: "10 Best NYC Cheap Eats"
+description: "Just because something is delicious, doesn't mean you have to pay an arm and a leg for it, and my list of the best NYC cheap eat spots proves that!"
 url: "https://travel.allwomenstalk.com/best-nyc-cheap-eats/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Best NYC Cheap Eats ...
+# 10 Best NYC Cheap Eats
 
 Just because something is delicious, doesn't mean you have to pay an arm and a leg for it, and my list of the best NYC cheap eat spots proves that! When you're traveling, it's hard to find the best places to eat at in your limited time visiting. Yes, you can Google "Best NYC Restaurants" but you will most likely get many that are five star dining facilities that will of course be serving mind blowing food for more money than you spent on your flight in! So for the budget savvy traveler, or those of you who just need to find a great place to get a snack or eat lunch, here is a list of the 10 Best NYC Cheap Eat Spots to help you with your meal planning!
 
@@ -54,18 +54,18 @@ A safe bet for finding the best NYC cheap eats in Manhattan is to head down to t
 
 ## Related Posts
 
-- [10 Top Cities to Visit in 2013 ...](https://travel.allwomenstalk.com/top-cities-to-visit-in/)
-- [things to visit in central park](https://travel.allwomenstalk.com/attractions-to-visit-in-central-park/)
 - [geographical places](https://travel.allwomenstalk.com/places-of-geographical-fact-in-the-usa/)
-- [washington dc museums list](https://travel.allwomenstalk.com/amazing-washington-dc-museums/)
-- [11 Places to Visit in Upstate New York ...](https://travel.allwomenstalk.com/places-to-visit-in-upstate-new-york/)
-- [8 Things to Love about Cambodia ...](https://travel.allwomenstalk.com/things-to-love-about-cambodia/)
-- [9 Fabulous Attractions of Amsterdam ...](https://travel.allwomenstalk.com/fabulous-attractions-of-amsterdam/)
+- [8 Things to Love about Cambodia](https://travel.allwomenstalk.com/things-to-love-about-cambodia/)
 - [best things to do in north carolina](https://travel.allwomenstalk.com/best-things-to-do-in-north-carolina/)
-- [7 Unusual Things and Places to Find Them ...](https://lifestyle.allwomenstalk.com/unusual-things-and-places-to-find-them-in/)
 - [mount logan facts](https://travel.allwomenstalk.com/places-of-geographical-fact-in-canada/)
-- [10 Quick & Easy Homemade Dinners ...](https://eatial.com/10-quick-easy-homemade-dinners/)
-- [10 Great Lunch Ideas ...](https://cooking.allwomenstalk.com/great-lunch-ideas/)
+- [10 Top Cities to Visit in 2013](https://travel.allwomenstalk.com/top-cities-to-visit-in/)
+- [11 Places to Visit in Upstate New York](https://travel.allwomenstalk.com/places-to-visit-in-upstate-new-york/)
+- [washington dc museums list](https://travel.allwomenstalk.com/amazing-washington-dc-museums/)
+- [7 Unusual Things and Places to Find Them](https://lifestyle.allwomenstalk.com/unusual-things-and-places-to-find-them-in/)
+- [things to visit in central park](https://travel.allwomenstalk.com/attractions-to-visit-in-central-park/)
+- [9 Fabulous Attractions of Amsterdam](https://travel.allwomenstalk.com/fabulous-attractions-of-amsterdam/)
+- [10 Quick & Easy Homemade Dinners](https://eatial.com/10-quick-easy-homemade-dinners/)
+- [10 Great Lunch Ideas](https://cooking.allwomenstalk.com/great-lunch-ideas/)
 
 ## Site Information
 

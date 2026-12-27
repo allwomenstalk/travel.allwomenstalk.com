@@ -1,12 +1,12 @@
 ---
-title: "7 Points to Discuss when You Want to Vacation with Friends ..."
-description: "Where to Go; Budget; Who Handles the Booking; Drop out?; Joint Spending"
+title: "7 Points to Discuss when You Want to Vacation with Friends"
+description: "There are a lot of things to discuss when you want to vacation with friends."
 url: "https://travel.allwomenstalk.com/points-to-discuss-when-you-want-to-vacation-with-friends/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Points to Discuss when You Want to Vacation with Friends ...
+# 7 Points to Discuss when You Want to Vacation with Friends
 
 There are a lot of things to discuss when you want to vacation with friends. A vacation should be fun and memorable, yet when you spend it with friends it can all too often end up memorable for the wrong reasons. Here are some things to discuss when you want to vacation with friends …
 
@@ -42,9 +42,6 @@ Of course, going on vacation with friends can equally work out very well. You ca
 
 ## Related Posts
 
-- [what to pack for washington dc](https://travel.allwomenstalk.com/essentials-to-pack-when-touring-a-new-city/)
-- [merry piglets jackson](https://travel.allwomenstalk.com/ways-to-explore-jackson-hole-like-a-local/)
-- [top travel journals](https://travel.allwomenstalk.com/super-travel-journals-to-record-your-own-travelogues/)
 - [things to do before you go on vacation](https://travel.allwomenstalk.com/fun-things-to-do-before-your-next-vacation/)
 - [travelling for work tips](https://travel.allwomenstalk.com/very-useful-tips-for-efficient-business-travel/)
 - [sea spot saver vs tsa precheck](https://travel.allwomenstalk.com/rules-of-etiquette-for-the-airplane-bathroom/)
@@ -52,8 +49,11 @@ Of course, going on vacation with friends can equally work out very well. You ca
 - [abu dhabi to melbourne etihad](https://travel.allwomenstalk.com/ways-to-survive-a-flight-in-the-middle-seat/)
 - [eating street food](https://food.allwomenstalk.com/ultimate-tips-for-eating-street-food-safely/)
 - [toiletries when travelling](https://travel.allwomenstalk.com/ways-to-cut-down-on-toiletries-when-traveling/)
-- [7 Packing Tips when Planning a Warm Vacation ...](https://travel.allwomenstalk.com/7-packing-tips-when-planning-a-warm-vacation/)
-- [7 Tips for Choosing a Travel Buddy ...](https://travel.allwomenstalk.com/tips-for-choosing-a-travel-buddy/)
+- [merry piglets jackson](https://travel.allwomenstalk.com/ways-to-explore-jackson-hole-like-a-local/)
+- [what to pack for washington dc](https://travel.allwomenstalk.com/essentials-to-pack-when-touring-a-new-city/)
+- [top travel journals](https://travel.allwomenstalk.com/super-travel-journals-to-record-your-own-travelogues/)
+- [7 Packing Tips when Planning a Warm Vacation](https://travel.allwomenstalk.com/7-packing-tips-when-planning-a-warm-vacation/)
+- [7 Tips for Choosing a Travel Buddy](https://travel.allwomenstalk.com/tips-for-choosing-a-travel-buddy/)
 
 ## Site Information
 

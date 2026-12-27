@@ -1,12 +1,12 @@
 ---
-title: "7 Chinese Words You Need to Know ..."
-description: "Xièxie; Duì Buqĭ; Méi Guānxi; Nǐ Hǎo; Tīng Bù Dǒng"
+title: "7 Chinese Words You Need to Know"
+description: "Not all of us can speak the language, but there are Chinese words that you may want to be familiar with in case you wake up one day and you find yourself…"
 url: "https://travel.allwomenstalk.com/chinese-words-you-need-to-know/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2014-04-30"
 ---
 
-# 7 Chinese Words You Need to Know ...
+# 7 Chinese Words You Need to Know
 
 Not all of us can speak the language, but there are Chinese words that you may want to be familiar with in case you wake up one day and you find yourself the Middle Kingdom. I do not speak fluent Mandarin Chinese but I studied the language from 2009 to 2010 and it made me understand Chinese culture and society. By twist of fate, I am again based in China this year following a big family move. I am now brushing up on my language skill and it’s surprising how the words and expressions I learned from school come back when I interact with the taxi driver, the cleaners or the sales girl. Based on interaction with foreigners and locals, I listed seven Chinese words and expressions, which you may find helpful when traveling to China or communicating to a Chinese:
 
@@ -49,18 +49,18 @@ Much of my fascination about China is directed towards it language. It is comple
 
 ## Related Posts
 
-- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
 - [pun lovers](https://funny.allwomenstalk.com/corny-and-hilarious-jokes-for-pun-lovers/)
 - [female police officer pick up lines](https://funny.allwomenstalk.com/funny-pick-up-lines-based-off-bbcs-sherlock/)
+- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
+- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
+- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
 - [paris riche stylo smoky eye spark](https://inspiration.allwomenstalk.com/limiting-phrases-you-say-that-age-you/)
 - [50s slang for cool](https://funny.allwomenstalk.com/silly-slang-terms-from-the-50s-to-bring-back/)
-- [i do desire we may be better strangers.](https://funny.allwomenstalk.com/clever-shakespearean-insults-to-add-to-your-vocabulary/)
 - [long smart sounding words](https://lifestyle.allwomenstalk.com/intelligent-sounding-words-you-can-easily-slip-into-a-conversation-today/)
-- [if you’re here, who’s running heaven?](https://funny.allwomenstalk.com/funny-replies-to-overused-pesky-pick-up-lines/)
+- [marvel chat up lines](https://funny.allwomenstalk.com/funny-comic-book-pick-up-lines-to-use-on-any-marvel-fan/)
 - [all intensive purposes other misused phrases](https://funny.allwomenstalk.com/commonly-misused-words-and-expressions-in-my-neck-of-the-woods/)
-- [old fashion sayings](https://funny.allwomenstalk.com/old-sayings-and-their-origins/)
-- [7 Must-Know Facts ...](https://allwomenstalk.com/7-must-have-facts/)
-- [7 "Did You Know?" Things You Should Know ...](https://allwomenstalk.com/7-did-you-know-things-you-should-know/)
+- [7 Must-Know Facts](https://allwomenstalk.com/7-must-have-facts/)
+- [7 "Did You Know?" Things You Should Know](https://allwomenstalk.com/7-did-you-know-things-you-should-know/)
 
 ## Site Information
 

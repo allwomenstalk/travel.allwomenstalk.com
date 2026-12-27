@@ -1,12 +1,12 @@
 ---
-title: "9 of the Best Asian Restaurants in London ..."
-description: "Honey & Co; Koba; Tonkotsu/Bone Daddy's; Flesh & Buns; Zuma"
+title: "9 of the Best Asian Restaurants in London"
+description: "I know that 'the best Asian restaurants in London' constitutes quite a massive collection of cuisines and cooking traditions, and I know that they're…"
 url: "https://travel.allwomenstalk.com/of-the-best-asian-restaurants-in-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 9 of the Best Asian Restaurants in London ...
+# 9 of the Best Asian Restaurants in London
 
 I know that 'the best Asian restaurants in London' constitutes quite a massive collection of cuisines and cooking traditions, and I know that they're often very different. However, I didn't want to miss anything out, so apologies for the vague title - it was the only way I could think of doing it! If you happen to be in London any time soon, then check out some of what I think are the best Asian restaurants in London, listed below.
 
@@ -68,18 +68,18 @@ Most of the above places are reasonably priced, especially for London and it is 
 
 ## Related Posts
 
-- [7 World Heritage Sites in Asia to Add to Your List...](https://travel.allwomenstalk.com/world-heritage-sites-in-asia-to-add-to-your-list/)
-- [7 Small Cities in the World Worth a Visit ...](https://travel.allwomenstalk.com/small-cities-in-the-world-worth-a-visit/)
 - [caffe trieste berkeley](https://travel.allwomenstalk.com/coffee-houses-in-san-francisco-you-have-to-visit/)
-- [9 Intriguing Things about the BODY WORLDS Exhibit ...](https://health.allwomenstalk.com/intriguing-things-about-the-body-worlds-exhibit/)
+- [9 Intriguing Things about the BODY WORLDS Exhibit](https://health.allwomenstalk.com/intriguing-things-about-the-body-worlds-exhibit/)
+- [7 Must-See Sights in Amsterdam You Shouldn't Miss out on](https://travel.allwomenstalk.com/must-see-sights-in-amsterdam-you-shouldnt-miss-out-on/)
+- [7 Small Cities in the World Worth a Visit](https://travel.allwomenstalk.com/small-cities-in-the-world-worth-a-visit/)
+- [7 Offbeat Things to do in Rome](https://travel.allwomenstalk.com/offbeat-things-to-do-in-rome/)
+- [7 Smartest Cities in Europe and What Makes Them so Smart](https://travel.allwomenstalk.com/smartest-cities-in-europe-and-what-makes-them-so-smart/)
+- [7 World Heritage Sites in Asia to Add to Your List](https://travel.allwomenstalk.com/world-heritage-sites-in-asia-to-add-to-your-list/)
 - [enough filming locations](https://travel.allwomenstalk.com/stunning-filming-locations-you-need-to-try-and-visit/)
 - [washington dc monuments attractions](https://travel.allwomenstalk.com/must-see-monuments-in-washington-dc/)
-- [7 Offbeat Things to do in Rome ...](https://travel.allwomenstalk.com/offbeat-things-to-do-in-rome/)
 - [best treks in the world](https://travel.allwomenstalk.com/top-treks-in-the-world/)
-- [7 Must-See Sights in Amsterdam You Shouldn't Miss ...](https://travel.allwomenstalk.com/must-see-sights-in-amsterdam-you-shouldnt-miss-out-on/)
-- [7 Smartest Cities in Europe and What Makes Them so...](https://travel.allwomenstalk.com/smartest-cities-in-europe-and-what-makes-them-so-smart/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
 
 ## Site Information
 

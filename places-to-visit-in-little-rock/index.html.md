@@ -1,12 +1,12 @@
 ---
-title: "7 Places to Visit in Little Rock ..."
-description: "Little Rock Central High School Historic Site; William J. Clinton Presidential Library; Old State House Museum; Big Dam Bridge; Arkansas State Capitol"
+title: "7 Places to Visit in Little Rock"
+description: "As a place cemented in American history, you’d expect some interesting places to visit in Little Rock and there are."
 url: "https://travel.allwomenstalk.com/places-to-visit-in-little-rock/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Places to Visit in Little Rock ...
+# 7 Places to Visit in Little Rock
 
 As a place cemented in American history, you’d expect some interesting places to visit in Little Rock and there are. Multicultural Little Rock is the largest city in and the state capital of Arkansas. It began as a river crossing – identified by a “little rock formation” and later become home to the famous General Douglas McArthur and Bill and Hillary Clinton. So what places to visit in Little Rock should you know about? Read on!
 
@@ -56,18 +56,18 @@ With a zoo, Pinnacle Mountain Park and interesting neighborhoods, Little Rock su
 
 ## Related Posts
 
-- [famous prehistoric paintings](https://travel.allwomenstalk.com/places-to-see-prehistoric-cave-paintings/)
 - [most christmassy states](https://travel.allwomenstalk.com/most-christmassy-towns-in-the-usa/)
 - [flat top mountain](https://travel.allwomenstalk.com/incredible-table-top-mountains-around-the-world/)
-- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
 - [modern masjid ceiling design](https://travel.allwomenstalk.com/mesmerising-mosque-ceilings-around-the-world/)
+- [rent skates ottawa](https://travel.allwomenstalk.com/best-places-to-go-to-ice-skating-on-new-years-day/)
 - [creepypasts](https://travel.allwomenstalk.com/superb-lakes-with-creepy-pasts/)
 - [most beautiful capitals in europe](https://travel.allwomenstalk.com/smaller-european-capitals-you-must-visit/)
-- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
+- [famous prehistoric paintings](https://travel.allwomenstalk.com/places-to-see-prehistoric-cave-paintings/)
 - [places in baltimore to visit](https://travel.allwomenstalk.com/places-to-visit-in-baltimore/)
-- [rent skates ottawa](https://travel.allwomenstalk.com/best-places-to-go-to-ice-skating-on-new-years-day/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [a christmas scene](https://travel.allwomenstalk.com/christmas-scenes-around-the-world/)
+- [funny uk town names](https://funny.allwomenstalk.com/fabulously-funny-place-names-in-the-uk/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
 
 ## Site Information
 

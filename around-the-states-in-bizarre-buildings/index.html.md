@@ -1,12 +1,12 @@
 ---
-title: "Around the 50 States in Bizarre Buildings ..."
-description: "Alabama; Alaska; Arizona; Arkansas; California"
+title: "Around the 50 States in Bizarre Buildings"
+description: "Curious, odd, weird ... when those adjectives are used to describe architecture you know you're in for something out of the ordinary."
 url: "https://travel.allwomenstalk.com/around-the-states-in-bizarre-buildings/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# Around the 50 States in Bizarre Buildings ...
+# Around the 50 States in Bizarre Buildings
 
 Curious, odd, weird ... when those adjectives are used to describe architecture you know you're in for something out of the ordinary. There are plenty of architectural oddities all over the USA. Here's one for each state:
 
@@ -308,18 +308,18 @@ These are well known oddities. What others are near you?
 
 ## Related Posts
 
-- [which continent is the largest by land area?](https://travel.allwomenstalk.com/bucket-list-ideas-sights-you-should-see-on-each-continent/)
-- [colorful hotel in palm springs](https://travel.allwomenstalk.com/of-the-most-colorful-hotels-in-the-world/)
 - [game of thrones throne locations](https://travel.allwomenstalk.com/follow-in-the-footsteps-of-daenerys-targaryen-to-these-game-of-throne-locations/)
-- [awesome roller coasters](https://travel.allwomenstalk.com/hold-on-tight-the-best-roller-coasters-in-the-world/)
-- [The Laziest Countries in the World ...](https://lifestyle.allwomenstalk.com/the-laziest-countries-in-the-world/)
-- [does thigh tattoos hurt](https://beauty.allwomenstalk.com/the-least-painful-places-for-a-tattoo/)
+- [which continent is the largest by land area?](https://travel.allwomenstalk.com/bucket-list-ideas-sights-you-should-see-on-each-continent/)
 - [arendtsville apple festival](https://travel.allwomenstalk.com/dont-miss-these-u-s-festivals-that-will-rock-your-world/)
 - [tattoo](https://beauty.allwomenstalk.com/of-the-best-travel-tattoos-in-the-entire-world/)
 - [jani gros](https://travel.allwomenstalk.com/places-where-its-easy-to-lose-track-of-time/)
+- [awesome roller coasters](https://travel.allwomenstalk.com/hold-on-tight-the-best-roller-coasters-in-the-world/)
 - [chinooks waterfront restaurant](https://travel.allwomenstalk.com/food-travels-restaurants-with-the-most-breathtaking-views/)
-- [10 Incredibly Obscure but Amazing Places ...](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
-- [My Favourite 7 Fabulous Buildings ...](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
+- [colorful hotel in palm springs](https://travel.allwomenstalk.com/of-the-most-colorful-hotels-in-the-world/)
+- [The Laziest Countries in the World](https://lifestyle.allwomenstalk.com/the-laziest-countries-in-the-world/)
+- [does thigh tattoos hurt](https://beauty.allwomenstalk.com/the-least-painful-places-for-a-tattoo/)
+- [10 Incredibly Obscure but Amazing Places](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
+- [My Favourite 7 Fabulous Buildings](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
 
 ## Site Information
 

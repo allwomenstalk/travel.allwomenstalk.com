@@ -1,12 +1,12 @@
 ---
-title: "Exploding 7 Myths about Travel Writing ..."
-description: "Myth: Travel Writers Make a Good Living; Myth: Editors Can't Wait to Get Their Hands on Your Travel Stories; Myth: It's the Destination That Makes the Story"
+title: "Exploding 7 Myths about Travel Writing"
+description: "If you are aspiring to become a travel writer, you have probably come across the myths that have haunted the profession ever since Marco Polo set foot…"
 url: "https://travel.allwomenstalk.com/exploding-myths-about-travel-writing/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2019-03-27"
 ---
 
-# Exploding 7 Myths about Travel Writing ...
+# Exploding 7 Myths about Travel Writing
 
 If you are aspiring to become a travel writer, you have probably come across the myths that have haunted the profession ever since Marco Polo set foot outside his front door. After reading this, you may want to think again. It's important you know the key **myths about travel writing** for a living.
 
@@ -40,18 +40,18 @@ Fat chance! It is very rare to get "all expenses paid" travel gigs for freelance
 
 ## Related Posts
 
-- [holiday travel hacks](https://travel.allwomenstalk.com/women-travel-holiday-tips/)
+- [Taking a Covid-19 Travel Break Could Help Your Family](https://travel.allwomenstalk.com/taking-a-covid-19-travel-break-could-help-your-family/)
+- [Booking Your Next Vacation Online? Here's What You Need to Know](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
+- [5 Financial Tips for Frequent Travelers](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
+- [How to Make Travel Less Stressful](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
 - [with your family](https://travel.allwomenstalk.com/how-to-keep-your-family-safe-when-traveling-this-holiday-season/)
-- [A Guide To Planning A Luxurious Vacation ...](https://allwomenstalk.com/guide-to-planning-luxurious-vacation-2022/)
-- [Booking Your Next Vacation Online? Here's What You...](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
-- [5 Financial Tips for Frequent Travelers ...](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
-- [How to Make Travel Less Stressful ...](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
-- [plan trip to rome](https://allwomenstalk.com/planning-trip-rome/)
-- [why did janni and jon break up](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon/)
-- [Taking a Covid-19 Travel Break Could Help Your Fam...](https://travel.allwomenstalk.com/taking-a-covid-19-travel-break-could-help-your-family/)
+- [A Guide To Planning A Luxurious Vacation](https://allwomenstalk.com/guide-to-planning-luxurious-vacation-2022/)
 - [tips on relocating to another state](https://allwomenstalk.com/ultimate-guide-state-to-state-movers/)
-- [7 Reasons to Love Traveling ...](https://allwomenstalk.com/7-reasons-to-love-traveling/)
-- [8 Myths about round the World Travel Debunked ...](https://travel.allwomenstalk.com/myths-about-round-the-world-travel-debunked/)
+- [plan trip to rome](https://allwomenstalk.com/planning-trip-rome/)
+- [holiday travel hacks](https://travel.allwomenstalk.com/women-travel-holiday-tips/)
+- [why did janni and jon break up](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon/)
+- [7 Reasons to Love Traveling](https://allwomenstalk.com/7-reasons-to-love-traveling/)
+- [8 Myths about round the World Travel Debunked](https://travel.allwomenstalk.com/myths-about-round-the-world-travel-debunked/)
 
 ## Site Information
 

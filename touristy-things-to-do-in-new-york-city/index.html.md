@@ -1,12 +1,12 @@
 ---
-title: "9 Touristy Things to do in New York City ..."
-description: "Stand in Times Square; Visit the Statue of Liberty; See a Show on Broadway; Cross the Brooklyn Bridge; Take in the View from the Empire State Building"
+title: "9 Touristy Things to do in New York City"
+description: "It’s no surprise that there are so many touristy things to do in New York!"
 url: "https://travel.allwomenstalk.com/touristy-things-to-do-in-new-york-city/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Touristy Things to do in New York City ...
+# 9 Touristy Things to do in New York City
 
 It’s no surprise that there are so many touristy things to do in New York! I absolutely love New York City, and each time I go there, I find new things to do. However, I love to fall back on cliché activities. Here are some of my favorite touristy things to do in New York:
 
@@ -68,18 +68,18 @@ These are all fun things to do in New York City. Going to all these places has r
 
 ## Related Posts
 
-- [things in india](https://travel.allwomenstalk.com/things-to-do-in-india-before-you-die/)
-- [carparthian](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-romania/)
 - [casual places for dinner](https://travel.allwomenstalk.com/of-americas-best-casual-restaurants/)
-- [most beautiful swimming pool in the world](https://travel.allwomenstalk.com/of-the-worlds-coolest-swimming-pools/)
+- [carparthian](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-romania/)
+- [best small towns to visit in new england](https://travel.allwomenstalk.com/small-new-england-towns-that-you-must-visit/)
+- [sandeman tours london](https://travel.allwomenstalk.com/free-walking-tours-in-south-america/)
 - [dutch restaurant cape town](https://travel.allwomenstalk.com/awesome-restaurants-in-cape-town-for-a-taste-of-south-africa/)
 - [tours to south east asia](https://travel.allwomenstalk.com/free-walking-tours-in-south-east-asia/)
-- [sandeman tours london](https://travel.allwomenstalk.com/free-walking-tours-in-south-america/)
+- [things in india](https://travel.allwomenstalk.com/things-to-do-in-india-before-you-die/)
 - [family chain restaurants](https://parenting.allwomenstalk.com/super-kid-friendly-restaurant-chains-youll-feel-right-at-home-in/)
-- [best small towns to visit in new england](https://travel.allwomenstalk.com/small-new-england-towns-that-you-must-visit/)
+- [most beautiful swimming pool in the world](https://travel.allwomenstalk.com/of-the-worlds-coolest-swimming-pools/)
 - [amazing race season 5 winners](https://travel.allwomenstalk.com/amazing-amazing-race-tasks-to-recreate-and-locations-to-visit/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
-- [7 Things I Love about NYC ...](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [7 Things I Love about NYC](https://travel.allwomenstalk.com/things-i-love-about-nyc/)
 
 ## Site Information
 

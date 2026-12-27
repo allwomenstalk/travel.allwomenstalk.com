@@ -1,12 +1,12 @@
 ---
-title: "7 Places to Eat Thanksgiving Dinner Abroad ..."
-description: "The Butchers Hall, London; The Starlite Diner, Moscow; Bourbon Street Restaurant, Bangkok; Joe Allen, Paris; Savoy Cabbage, Cape Town"
+title: "7 Places to Eat Thanksgiving Dinner Abroad"
+description: "American ex-pats who are missing home will be interested in learning some places to eat Thanksgiving dinner abroad."
 url: "https://travel.allwomenstalk.com/places-to-eat-thanksgiving-dinner-abroad/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Places to Eat Thanksgiving Dinner Abroad ...
+# 7 Places to Eat Thanksgiving Dinner Abroad
 
 American ex-pats who are missing home will be interested in learning some places to eat Thanksgiving dinner abroad. Although there’s no place quite like home, when a restaurant declares itself as a place to eat Thanksgiving dinner you know that they will go all out to create the all-American experience, no matter their location. I’ve found some interesting and recommended places to eat Thanksgiving dinner abroad that offer up that special experience you’re probably craving.
 
@@ -50,18 +50,18 @@ Are you having Thanksgiving at home this year or are you away? We’d love to he
 
 ## Related Posts
 
-- [bardstown carriage rides](https://travel.allwomenstalk.com/attractions-in-kentucky-that-you-cant-afford-to-miss/)
 - [do australians celebrate thanksgiving](https://travel.allwomenstalk.com/alternative-places-to-spend-thanksgiving/)
 - [unusual shopping near me](https://travel.allwomenstalk.com/cutest-independent-shops-in-edinburgh-youll-love/)
-- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
+- [christmas parade australia](https://travel.allwomenstalk.com/best-christmas-parades-around-the-world/)
+- [bardstown carriage rides](https://travel.allwomenstalk.com/attractions-in-kentucky-that-you-cant-afford-to-miss/)
+- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
+- [9 Gorgeous Places to See before You Die](https://travel.allwomenstalk.com/gorgeous-places-to-see-before-you-die/)
 - [must see wyoming](https://travel.allwomenstalk.com/wonderful-attractions-of-wyoming-the-equality-state/)
 - [strangest landscapes on earth](https://travel.allwomenstalk.com/of-the-most-incredible-other-worldly-landscapes-on-earth/)
-- [9 Gorgeous Places to See before You Die ...](https://travel.allwomenstalk.com/gorgeous-places-to-see-before-you-die/)
+- [things about new york](https://travel.allwomenstalk.com/amazing-things-i-love-about-new-york-city/)
 - [attractions in bath uk](https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/)
-- [shakespeare mas](https://travel.allwomenstalk.com/places-to-celebrate-shakespeare-and-his-genius/)
-- [christmas parade australia](https://travel.allwomenstalk.com/best-christmas-parades-around-the-world/)
-- [7 Different Dining Experiences ...](https://allwomenstalk.com/7-different-dining-experiences/)
-- [7 Fabulous Food Festivals ...](https://travel.allwomenstalk.com/fabuolous-food-festivals/)
+- [7 Different Dining Experiences](https://allwomenstalk.com/7-different-dining-experiences/)
+- [7 Fabulous Food Festivals](https://travel.allwomenstalk.com/fabuolous-food-festivals/)
 
 ## Site Information
 

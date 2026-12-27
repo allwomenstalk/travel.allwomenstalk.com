@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do on Long Flights to Keep Yourself from Getting Bored ..."
-description: "Work Work Work; Catch up on Sleep; Movie Marathon; Read; Time for Tunes"
+title: "7 Things to do on Long Flights to Keep Yourself from Getting Bored"
+description: "Whether you’re a frequent flyer or a first time overseas passenger, it’s easy to run out of things to do on long flights."
 url: "https://travel.allwomenstalk.com/things-to-do-on-long-flights-to-keep-yourself-from-getting-bored/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2013-09-04"
 ---
 
-# 7 Things to do on Long Flights to Keep Yourself from Getting Bored ...
+# 7 Things to do on Long Flights to Keep Yourself from Getting Bored
 
 Whether you’re a frequent flyer or a first time overseas passenger, it’s easy to run out of things to do on long flights. I’m one of those people who sleep through most of the ride, but to some, extended flights are a bore and a drag. Unless you are in first or business class, it can be uncomfortable or noisy on top of it all –which can make a highly unpleasant experience that also feels like a waste of your precious time. You might as well use that time effectively. Here is a list I put together for ideas to keep yourself busy, along with tips for each activity: 7 things to do on long flights. Let’s go!
 
@@ -42,18 +42,18 @@ I’ve been on flights as long as 13 hours, and although I get tired, I rarely g
 
 ## Related Posts
 
-- [9 Ways Working Parents Can Make Business Trips Mor...](https://travel.allwomenstalk.com/ways-working-parents-can-make-business-trips-more-bearable/)
-- [7 Insider Tips on How to Choose the Right Travel B...](https://travel.allwomenstalk.com/insider-tips-on-how-to-choose-the-right-travel-backpack/)
+- [9 Ways Working Parents Can Make Business Trips More Bearable](https://travel.allwomenstalk.com/ways-working-parents-can-make-business-trips-more-bearable/)
+- [7 Parenting Tips While Travelling with Your Kids](https://parenting.allwomenstalk.com/parenting-tips-while-travelling-with-your-kids/)
+- [7 Insider Tips on How to Choose the Right Travel Backpack](https://travel.allwomenstalk.com/insider-tips-on-how-to-choose-the-right-travel-backpack/)
+- [7 Tips to Plan a Hospital Stay](https://health.allwomenstalk.com/tips-to-plan-a-hospital-stay/)
 - [what activities can you do in thailand](https://travel.allwomenstalk.com/things-to-do-when-visiting-thailand-to-make-the-most-of-your-experience/)
-- [7 Secrets of the Travel Industry and How Not to Le...](https://travel.allwomenstalk.com/secrets-of-the-travel-industry-and-how-not-to-let-them-concern-you/)
-- [7 Essentials in the Theme Park Survival Manual ...](https://travel.allwomenstalk.com/essentials-in-the-theme-park-survival-manual/)
-- [7 Tips to Plan a Hospital Stay ...](https://health.allwomenstalk.com/tips-to-plan-a-hospital-stay/)
+- [9 Ways You Can Be a Sustainable Traveler](https://travel.allwomenstalk.com/ways-you-can-be-a-sustainable-traveler/)
+- [7 Essentials in the Theme Park Survival Manual](https://travel.allwomenstalk.com/essentials-in-the-theme-park-survival-manual/)
+- [7 Ways to Fly Solo in a Paired-up World](https://love.allwomenstalk.com/ways-to-fly-solo-in-a-paired-up-world/)
 - [smartphone hacks and tricks](https://gadgets.allwomenstalk.com/smartphone-hacks-to-use-on-your-travels/)
-- [7 Parenting Tips While Travelling with Your Kids ....](https://parenting.allwomenstalk.com/parenting-tips-while-travelling-with-your-kids/)
-- [7 Ways to Fly Solo in a Paired-up World ...](https://love.allwomenstalk.com/ways-to-fly-solo-in-a-paired-up-world/)
-- [9 Ways You Can Be a Sustainable Traveler ...](https://travel.allwomenstalk.com/ways-you-can-be-a-sustainable-traveler/)
-- [9 Ways to Stay Comfortable on a Long Flight ...](https://travel.allwomenstalk.com/9-ways-to-stay-comfortable-on-a-long-flight/)
-- [8 Tips to Survive a Long Plane Journey ...](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
+- [7 Secrets of the Travel Industry and How Not to Let Them Concern You](https://travel.allwomenstalk.com/secrets-of-the-travel-industry-and-how-not-to-let-them-concern-you/)
+- [9 Ways to Stay Comfortable on a Long Flight](https://travel.allwomenstalk.com/9-ways-to-stay-comfortable-on-a-long-flight/)
+- [8 Tips to Survive a Long Plane Journey](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
 
 ## Site Information
 

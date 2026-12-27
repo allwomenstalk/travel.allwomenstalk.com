@@ -1,12 +1,12 @@
 ---
-title: "7 Ancient Tribes of Africa ..."
-description: "Hamer; Mursi; Zulu; Tuareg; Kuba"
+title: "7 Ancient Tribes of Africa"
+description: "Welcome to an introduction to just a handful of the many African tribes."
 url: "https://travel.allwomenstalk.com/ancient-tribes-of-africa/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Ancient Tribes of Africa ...
+# 7 Ancient Tribes of Africa
 
 Welcome to an introduction to just a handful of the many African tribes. It seems that we have been unable to pin down the exact number of African tribes there are, because many of the lines between the people groups of Africa have become blurred but estimates put it at around 3,000. The traditions and culture of African tribes is absolutely fascinating and here are just a few for you to read about.
 
@@ -42,18 +42,18 @@ I’ve loved my little adventure into the world of the tribes of Africa. I’m g
 
 ## Related Posts
 
+- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
+- [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
+- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
 - [funny bone movie](https://movies.allwomenstalk.com/shows-to-tickle-your-funny-bone/)
-- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
 - [currencies no longer in circulation](https://money.allwomenstalk.com/currencies-that-have-disappeared/)
 - [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
-- [loreal paris le stylo shadow hollywood](https://movies.allwomenstalk.com/cartoons-made-for-adults/)
-- [popular tv shows of the 80s](https://movies.allwomenstalk.com/tv-shows-that-make-you-laugh-out-loud/)
-- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
 - [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
-- [best bond villain](https://movies.allwomenstalk.com/best-bond-villains/)
+- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
+- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
 - [woody harrelson courtney love](https://movies.allwomenstalk.com/stellar-characters-played-by-woody-harrelson/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
 
 ## Site Information
 

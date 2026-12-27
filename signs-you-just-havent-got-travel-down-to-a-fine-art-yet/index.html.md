@@ -1,12 +1,12 @@
 ---
-title: "7 Telltale Signs You Just Haven't Got Travel down to a Fine Art Yet ..."
-description: "You’re THAT Guy (or Girl); Your Bags Give You Away; You Have Issues with Your Passport; You Don’t Allot Enough Time; You’re Disrespectful"
+title: "7 Telltale Signs You Just Haven't Got Travel down to a Fine Art Yet"
+description: "The signs you aren’t a good traveler will either bother you or not."
 url: "https://travel.allwomenstalk.com/signs-you-just-havent-got-travel-down-to-a-fine-art-yet/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-09"
 ---
 
-# 7 Telltale Signs You Just Haven't Got Travel down to a Fine Art Yet ...
+# 7 Telltale Signs You Just Haven't Got Travel down to a Fine Art Yet
 
 The signs you aren’t a good traveler will either bother you or not. Bothered because you love to travel, are a novice or just aren’t very good at organizing your trips yet. Not bothered because you don’t care, you have fun anyway or because you don’t really enjoy traveling. On the assumption you love to travel and just need to get better at it, these signs you aren’t a good traveler will help you work out what changes you can make to ensure your adventures are even more fabulous.
 
@@ -56,18 +56,18 @@ Do you think any of these signs are applicable to you?
 
 ## Related Posts
 
-- [7 Signs You May Be Developing a Shopping Addiction...](https://money.allwomenstalk.com/signs-you-may-be-developing-a-shopping-addiction/)
 - [multi-skilled freelancers](https://money.allwomenstalk.com/warning-signs-freelancing-is-not-for-you/)
-- [7 Signs That You've Outgrown a Prepaid Credit Card...](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
-- [7 Signs That Your Credit is Controlling You ...](https://money.allwomenstalk.com/signs-that-your-credit-is-controlling-you/)
-- [7 Signs It's Time to Scale Back Your Schedule ...](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
-- [7 Signs You May Be Experiencing Imposter Syndrome ...](https://health.allwomenstalk.com/signs-you-may-be-experiencing-imposter-syndrome/)
+- [7 Signs You May Be Experiencing Imposter Syndrome](https://health.allwomenstalk.com/signs-you-may-be-experiencing-imposter-syndrome/)
 - [fear of abandonment signs](https://health.allwomenstalk.com/signs-that-you-fear-abandonment/)
-- [signs you drink too much water](https://health.allwomenstalk.com/signs-youre-drinking-too-much-water/)
-- [11 Signs of Bipolar Disorder All Parents Should Kn...](https://parenting.allwomenstalk.com/signs-of-bipolar-disorder-all-parents-should-know/)
+- [11 Signs of Bipolar Disorder All Parents Should Know](https://parenting.allwomenstalk.com/signs-of-bipolar-disorder-all-parents-should-know/)
+- [7 Signs You May Be Developing a Shopping Addiction](https://money.allwomenstalk.com/signs-you-may-be-developing-a-shopping-addiction/)
 - [signs you're not ready for another baby](https://parenting.allwomenstalk.com/signs-youre-ready-for-another-baby/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Signs That Your Credit is Controlling You](https://money.allwomenstalk.com/signs-that-your-credit-is-controlling-you/)
+- [7 Signs That You've Outgrown a Prepaid Credit Card](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
+- [7 Signs It's Time to Scale Back Your Schedule](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
+- [signs you drink too much water](https://health.allwomenstalk.com/signs-youre-drinking-too-much-water/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Jazzy Things to do in New Orleans ..."
-description: "Live Music; City Park; The Ogden Museum of Southern Art; Streetcars; Po-boys"
+title: "8 Jazzy Things to do in New Orleans"
+description: "Things to do in New Orleans are not hard to find. New Orleans is like nowhere else in the world."
 url: "https://travel.allwomenstalk.com/jazzy-things-to-do-in-new-orleans/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Jazzy Things to do in New Orleans ...
+# 8 Jazzy Things to do in New Orleans
 
 **Things to do in New Orleans** are not hard to find. New Orleans is like nowhere else in the world. It has exuberant live music, delicious food and unique attractions. Any visit to New Orleans will be a wonderful experience but a life-time isn’t long enough to see it all and to experience all it has to offer. New Orleans is one of America’s most interesting cities; its history has African, Caribbean and European influences, all of which have led to a fascinating diversity of music, culture and food. Things to do in New Orleans centre on the French Quarter and a lot of what makes New Orleans unique can be found in this melting pot. The quarter is stuffed full of magic and surprises. The French Quarter is the heart and soul of the city and it’s where everybody heads to find things to do in New Orleans and to have a good time. At the heart of the French Quarter is Andrew Jackson’s statue; Jackson was not only president of the United States but also a national hero for his role in the Battle of New Orleans. In the streets around Jackson’s statue you can find street artists, fortune tellers and a whole range of market stalls selling everything from incense to jambalaya. As soon as you can head down to the French Quarter, chat to the locals, check out the bars and find out about 8 Jazzy Things to do in New Orleans:
 
@@ -46,18 +46,18 @@ I hope I’ve given you enough reasons to plan a trip to New Orleans; it is a ci
 
 ## Related Posts
 
-- [what can you do in the fall](https://lifestyle.allwomenstalk.com/things-to-do-in-your-city-for-fall/)
-- [5 Things to do or Make for Thanksgiving…](https://allwomenstalk.com/5-things-to-do-or-make-for-thanksgiving/)
-- [paris riche le stylo golden emerald](https://lifestyle.allwomenstalk.com/great-philanthropies-to-get-involved-with/)
-- [8 Great Ways to Entertain Children Indoors ...](https://parenting.allwomenstalk.com/great-ways-to-entertain-children-indoors/)
-- [10 Fun Things We Did as a Kid That We Should do No...](https://health.allwomenstalk.com/fun-things-we-did-as-a-kid-that-we-should-do-now/)
-- [most fun 5k races](https://health.allwomenstalk.com/fun-5k-races-to-run/)
-- [8 Fun and Memorable Things to do in Las Vegas besi...](https://travel.allwomenstalk.com/fun-and-memorable-things-to-do-in-las-vegas-besides-gambling/)
-- [8 Wicked Ways to Get the Most out of Your Weekend ...](https://lifestyle.allwomenstalk.com/wicked-ways-to-get-the-most-out-of-your-weekend/)
-- [travel games for kids](https://travel.allwomenstalk.com/travel-games-to-keep-the-kids-occupied/)
 - [most fun board game](https://allwomenstalk.com/board-games-that-are-actually-fun/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
-- [8 Things to do in Boston ...](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
+- [travel games for kids](https://travel.allwomenstalk.com/travel-games-to-keep-the-kids-occupied/)
+- [10 Fun Things We Did as a Kid That We Should do Now](https://health.allwomenstalk.com/fun-things-we-did-as-a-kid-that-we-should-do-now/)
+- [8 Great Ways to Entertain Children Indoors](https://parenting.allwomenstalk.com/great-ways-to-entertain-children-indoors/)
+- [8 Wicked Ways to Get the Most out of Your Weekend](https://lifestyle.allwomenstalk.com/wicked-ways-to-get-the-most-out-of-your-weekend/)
+- [8 Fun and Memorable Things to do in Las Vegas besides Gambling](https://travel.allwomenstalk.com/fun-and-memorable-things-to-do-in-las-vegas-besides-gambling/)
+- [what can you do in the fall](https://lifestyle.allwomenstalk.com/things-to-do-in-your-city-for-fall/)
+- [paris riche le stylo golden emerald](https://lifestyle.allwomenstalk.com/great-philanthropies-to-get-involved-with/)
+- [5 Things to do or Make for Thanksgiving](https://allwomenstalk.com/5-things-to-do-or-make-for-thanksgiving/)
+- [most fun 5k races](https://health.allwomenstalk.com/fun-5k-races-to-run/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [8 Things to do in Boston](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
 
 ## Site Information
 

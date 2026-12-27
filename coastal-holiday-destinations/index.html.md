@@ -1,12 +1,12 @@
 ---
-title: "8 Coastal Holiday Destinations ..."
-description: "Koh Samui; Bondi Beach; Bali; The French Riviera; Barbados"
+title: "8 Coastal Holiday Destinations"
+description: "There are few things better than a lazy seaside getaway."
 url: "https://travel.allwomenstalk.com/coastal-holiday-destinations/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 8 Coastal Holiday Destinations ...
+# 8 Coastal Holiday Destinations
 
 There are few things better than a lazy seaside getaway. Stretching out on the sand, swimming in the sea and enjoying a few sundowners on a warm summery evening; could you ask for more? Unfortunately, where I live, it’s just about winter – rain is lashing at the window panes as I write this– so for me, sunny, salty, beachy bliss is pretty much not going to happen for the next few months. To sustain myself on this cold morning, and perhaps to inspire some of you who are planning a summer vacation, I’ve done a little reading and put together a list of 8 fabulous coastal holiday destinations.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [jonrawlinson](https://www.flickr.com/photos/london/43517157/)
 
 ## Related Posts
 
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
-- [best places to visit for vegetarians](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
-- [flaine nightlife](https://travel.allwomenstalk.com/top-ski-resorts/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
-- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
-- [poverty flats camping](https://travel.allwomenstalk.com/best-places-to-camp-this-fall/)
 - [top surf spots in the world](https://travel.allwomenstalk.com/best-surf-spots-in-the-world/)
-- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
-- [10 Unlikely Honeymoon Destinations That You Might ...](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
+- [poverty flats camping](https://travel.allwomenstalk.com/best-places-to-camp-this-fall/)
 - [new zealand romantic getaway](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
-- [9 Exciting Spring Break Destinations ...](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
+- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
+- [flaine nightlife](https://travel.allwomenstalk.com/top-ski-resorts/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [10 Unlikely Honeymoon Destinations That You Might Just Enjoy](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
+- [best places to visit for vegetarians](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
+- [9 Exciting Spring Break Destinations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
 
 ## Site Information
 

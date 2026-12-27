@@ -1,12 +1,12 @@
 ---
-title: "8 Great Road Trip Destinations ..."
-description: "The Grand Canyon; California’s Redwood Forest; Hollywood; Yellowstone National Park; Disney Land"
+title: "8 Great Road Trip Destinations"
+description: "Long car rides aren’t the easiest thing in the world to endure, but if you choose the right destination all that idle time can turn out to be well worth…"
 url: "https://travel.allwomenstalk.com/8-great-road-trip-destinations/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Great Road Trip Destinations ...
+# 8 Great Road Trip Destinations
 
 Long car rides aren’t the easiest thing in the world to endure, but if you choose the right destination all that idle time can turn out to be well worth it. The great road trip destinations on this list include both indoor and outdoor locations. There’s a little of something for everyone from theme park to cityscape to the great outdoors. So buckle up, crank the Creedence Clearwater Revival up, and let’s get trekking!
 
@@ -72,18 +72,18 @@ Top Photo Credit: [irenemann](https://www.flickr.com/photos/irenemann/5116235143
 
 ## Related Posts
 
-- [10 Unlikely Honeymoon Destinations That You Might ...](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
-- [flaine nightlife](https://travel.allwomenstalk.com/top-ski-resorts/)
-- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
-- [new zealand romantic getaway](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
-- [poverty flats camping](https://travel.allwomenstalk.com/best-places-to-camp-this-fall/)
-- [top surf spots in the world](https://travel.allwomenstalk.com/best-surf-spots-in-the-world/)
-- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
 - [bondi beach holidays](https://travel.allwomenstalk.com/coastal-holiday-destinations/)
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [top surf spots in the world](https://travel.allwomenstalk.com/best-surf-spots-in-the-world/)
+- [poverty flats camping](https://travel.allwomenstalk.com/best-places-to-camp-this-fall/)
+- [new zealand romantic getaway](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
+- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
+- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
+- [flaine nightlife](https://travel.allwomenstalk.com/top-ski-resorts/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [10 Unlikely Honeymoon Destinations That You Might Just Enjoy](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
 
 ## Site Information
 

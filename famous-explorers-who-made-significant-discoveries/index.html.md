@@ -1,12 +1,12 @@
 ---
-title: "7 Famous Explorers Who Made Significant Discoveries ..."
-description: "Ferdinand Magellan; Hernan Cortes; Charles Darwin; Marco Polo; Lewis and Clark"
+title: "7 Famous Explorers Who Made Significant Discoveries"
+description: "I can completely understand what drove the world’s famous explorers into ships to set sail to discover foreign lands."
 url: "https://travel.allwomenstalk.com/famous-explorers-who-made-significant-discoveries/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Famous Explorers Who Made Significant Discoveries ...
+# 7 Famous Explorers Who Made Significant Discoveries
 
 I can completely understand what drove the world’s famous explorers into ships to set sail to discover foreign lands. Wanderlust is not a modern concept even if the word is. I often imagine what it must have been like to know that you were either the first person to stand on a completely new piece of the world or to discover a civilization so different and far away from your own. As a woman back in the great ages of discovery, I’d never have even dreamed of becoming one of the world’s famous explorers. Heck, we weren’t even allowed on ships much of the time. Today though, I can satisfy my own wanderlust, even if I’ll never emulate the dizzying discoveries of these famous explorers.
 
@@ -57,17 +57,17 @@ I think I would have like to have been Captain Cook who discovered Australia but
 ## Related Posts
 
 - [budget eats london](https://food.allwomenstalk.com/of-the-best-cheap-eats-in-london/)
-- [winter sport destinations in europe](https://travel.allwomenstalk.com/top-winter-sports-locations-in-europe/)
-- [is living in london worth it](https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/)
-- [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
-- [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
-- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
-- [traditional art examples](https://travel.allwomenstalk.com/places-to-see-folk-art-around-the-world/)
-- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
 - [three forms of transport](https://travel.allwomenstalk.com/cultural-forms-of-transportation/)
 - [crater lake satellite view](https://travel.allwomenstalk.com/crater-lakes-of-outstanding-beauty/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [7 Awesome Facts ...](https://allwomenstalk.com/7-awesome-facts/)
+- [winter sport destinations in europe](https://travel.allwomenstalk.com/top-winter-sports-locations-in-europe/)
+- [sacred places uk](https://travel.allwomenstalk.com/revered-and-sacred-places-in-britain/)
+- [people watching book](https://lifestyle.allwomenstalk.com/favorite-places-to-people-watch/)
+- [where was gondor filmed](https://travel.allwomenstalk.com/lotr-and-hobbit-filming-locations-in-new-zealand/)
+- [traditional art examples](https://travel.allwomenstalk.com/places-to-see-folk-art-around-the-world/)
+- [is living in london worth it](https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/)
+- [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [7 Awesome Facts](https://allwomenstalk.com/7-awesome-facts/)
 
 ## Site Information
 

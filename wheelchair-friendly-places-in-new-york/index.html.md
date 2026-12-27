@@ -1,12 +1,12 @@
 ---
-title: "8 Wheelchair Friendly Places in New York ..."
-description: "The Statue of Liberty; Central Park; Metropolitan Museum of Art; New York Theaters; Circle Line"
+title: "8 Wheelchair Friendly Places in New York"
+description: "New York attractions with wheelchair access are hugely significant."
 url: "https://travel.allwomenstalk.com/wheelchair-friendly-places-in-new-york/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Wheelchair Friendly Places in New York ...
+# 8 Wheelchair Friendly Places in New York
 
 New York attractions with wheelchair access are hugely significant. The fabulous sights, monuments and history are some of the features that make world cities great, but to be truly great, they also have to be accessible to everyone. It is absolutely vital that our best city facilities are disabled-friendly which is no mean feat as so many US cities feature ancient buildings when the Americans with Disabilities Act was still centuries in the future. New York attractions with wheelchair access means everyone can enjoy the best of the Big Apple and appreciate what is so loved and admired. Here are 8 Wheelchair friendly places in New York:
 
@@ -62,22 +62,20 @@ Other top New York attractions with wheelchair access include Coney Island, Yank
 
 Just a couple of quick tips for those wanting to visit wheelchair friendly attractions in New York – 1, always ring beforehand to check the elevators are working, and 2, check your route to ensure there are suitable transport options to get you there. Also, check the website of the attraction to see what is accessible to you. It’s a shame to get there and find you can’t reach the bit you really want to see.
 
-Top Image Source: [edinchavez.com](http://edinchavez.com/)
-
 ## Related Posts
 
-- [bungee jumping royal gorge](https://travel.allwomenstalk.com/amazing-places-to-go-bungee-jumping/)
-- [things to do in rio de janeiro when it rains](https://travel.allwomenstalk.com/top-things-to-do-in-rio-de-janeiro/)
-- [best place to celebrate diwali](https://travel.allwomenstalk.com/top-places-to-celebrate-diwali/)
-- [what are the things that take you up a mountain](https://travel.allwomenstalk.com/wonderful-things-to-do-in-dubrovnik/)
-- [art urban places](https://travel.allwomenstalk.com/best-places-to-see-urban-art/)
-- [silvermine hotel sweden](https://travel.allwomenstalk.com/really-quirky-hotels-around-the-world/)
-- [things to do in new york off the beaten path](https://travel.allwomenstalk.com/off-the-beaten-path-attractions-of-new-york/)
-- [mexico mountain towns](https://travel.allwomenstalk.com/marvelous-mountain-towns/)
 - [most famous churches in europe](https://travel.allwomenstalk.com/stunning-churches-of-europe/)
+- [mexico mountain towns](https://travel.allwomenstalk.com/marvelous-mountain-towns/)
+- [things to do in new york off the beaten path](https://travel.allwomenstalk.com/off-the-beaten-path-attractions-of-new-york/)
+- [art urban places](https://travel.allwomenstalk.com/best-places-to-see-urban-art/)
+- [best place to celebrate diwali](https://travel.allwomenstalk.com/top-places-to-celebrate-diwali/)
+- [things to do in rio de janeiro when it rains](https://travel.allwomenstalk.com/top-things-to-do-in-rio-de-janeiro/)
+- [bungee jumping royal gorge](https://travel.allwomenstalk.com/amazing-places-to-go-bungee-jumping/)
 - [james bond movies locations](https://travel.allwomenstalk.com/stunning-james-bond-locations/)
-- [8 US Cities I'd like to Visit ...](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [silvermine hotel sweden](https://travel.allwomenstalk.com/really-quirky-hotels-around-the-world/)
+- [what are the things that take you up a mountain](https://travel.allwomenstalk.com/wonderful-things-to-do-in-dubrovnik/)
+- [8 US Cities I'd like to Visit](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
 
 ## Site Information
 

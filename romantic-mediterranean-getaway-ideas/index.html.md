@@ -1,12 +1,12 @@
 ---
-title: "7 Romantic Mediterranean Getaway Ideas ..."
-description: "Enter the Surreal World of Barcelona, Spain; Then Travel South to Valencia, Spain; Get Lost along the Waters of Venice, Italy"
+title: "7 Romantic Mediterranean Getaway Ideas"
+description: "If you are looking for some romantic getaway ideas, check out guest contributor Emily Green's lovely list of places to visit in the Mediterranean!"
 url: "https://travel.allwomenstalk.com/romantic-mediterranean-getaway-ideas/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Romantic Mediterranean Getaway Ideas ...
+# 7 Romantic Mediterranean Getaway Ideas
 
 If you are looking for some romantic getaway ideas, check out guest contributor Emily Green's lovely list of places to visit in the Mediterranean!
 
@@ -66,18 +66,18 @@ Whether you're a newlywed couple, just started dating, or have been married for 
 
 ## Related Posts
 
+- [cayman island things to do](https://travel.allwomenstalk.com/captivating-things-to-do-in-the-cayman-islands/)
+- [best p&o ship for families](https://travel.allwomenstalk.com/best-cruises-for-family-vacations/)
+- [vintage travel ads](https://travel.allwomenstalk.com/vintage-travel-ads-to-inspire-your-bucket-list/)
+- [most uncommon country](https://travel.allwomenstalk.com/uncommon-countries-to-visit-on-your-next-trip/)
+- [can you tan when it's windy](https://travel.allwomenstalk.com/places-you-are-most-likely-to-get-sunburn-around-the-world/)
 - [black sand spain](https://travel.allwomenstalk.com/spectacular-black-sand-beaches-around-the-world/)
 - [when is the summer in the philippines](https://travel.allwomenstalk.com/best-summer-destinations-in-the-philippines/)
-- [most uncommon country](https://travel.allwomenstalk.com/uncommon-countries-to-visit-on-your-next-trip/)
-- [vintage travel ads](https://travel.allwomenstalk.com/vintage-travel-ads-to-inspire-your-bucket-list/)
 - [camping near warwick castle](https://travel.allwomenstalk.com/gorgeous-places-to-go-glamping/)
-- [can you tan when it's windy](https://travel.allwomenstalk.com/places-you-are-most-likely-to-get-sunburn-around-the-world/)
-- [2nd honeymoon ideas](https://travel.allwomenstalk.com/destinations-for-your-second-honeymoon/)
-- [best p&o ship for families](https://travel.allwomenstalk.com/best-cruises-for-family-vacations/)
 - [great orme lighthouse](https://travel.allwomenstalk.com/lighthouses-you-can-sleep-in/)
-- [cayman island things to do](https://travel.allwomenstalk.com/captivating-things-to-do-in-the-cayman-islands/)
-- [7 Ideas for Romantic Vacations ...](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [2nd honeymoon ideas](https://travel.allwomenstalk.com/destinations-for-your-second-honeymoon/)
+- [7 Ideas for Romantic Vacations](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 
 ## Site Information
 

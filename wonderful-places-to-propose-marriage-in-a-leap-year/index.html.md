@@ -1,12 +1,12 @@
 ---
-title: "8 Wonderful Places to Propose Marriage in a Leap Year ..."
-description: "Whitsundays, the Great Barrier Reef, Australia; Table Mountain, Cape Town, South Africa; Rainbow Valley, Central Australia; Ubud, Bali; Kenya, Africa"
+title: "8 Wonderful Places to Propose Marriage in a Leap Year"
+description: "To propose marriage is a major event in anyone’s lifetime."
 url: "https://travel.allwomenstalk.com/wonderful-places-to-propose-marriage-in-a-leap-year/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 8 Wonderful Places to Propose Marriage in a Leap Year ...
+# 8 Wonderful Places to Propose Marriage in a Leap Year
 
 To propose marriage is a major event in anyone’s lifetime. Traditionally marriage proposals call on the man, rather than the woman, to pluck up the courage and boldly go where he has not gone before, and with, perhaps the fear of rejection in the back of his mind, take the pivotal plunge and get down on one knee and declare undying love in a moving and romantic marriage proposal. However the right for a woman to make a leap year marriage proposal to her man on the 29th February every leap year goes back hundreds of years. In English law, the day was ‘’leapt over’’ and ignored, and it was declared that traditions had no legal status either. Hundreds of years ago, this was a life saving day for those women who may have been considered destined for the ‘’shelf’’. These days, is it not uncommon for women and men to both propose marriage, leap year or not. Here are 8 Wonderful Places to Propose Marriage in a Leap Year
 
@@ -47,17 +47,17 @@ To propose marriage is a huge milestone in anyone’s lifetime, and no matter ho
 ## Related Posts
 
 - [rustic country wedding cake ideas](https://wedding.allwomenstalk.com/rustic-wedding-cakes-to-complement-your-theme/)
+- [wedding things to remember](https://wedding.allwomenstalk.com/things-to-remember-when-choosing-your-wedding-dress/)
+- [extravagant wedding](https://wedding.allwomenstalk.com/totally-extravagant-weddings-of-the-past/)
+- [pros and cons of a courthouse wedding](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
+- [selling bridal gowns](https://wedding.allwomenstalk.com/best-sites-to-sell-your-used-wedding-dress/)
 - [who do you invite to a bachelorette party](https://wedding.allwomenstalk.com/tips-for-planning-the-perfect-bachelorette-party/)
 - [glow in the dark wedding dresses](https://wedding.allwomenstalk.com/ways-to-plan-a-neon-wedding/)
-- [wedding things to remember](https://wedding.allwomenstalk.com/things-to-remember-when-choosing-your-wedding-dress/)
-- [selling bridal gowns](https://wedding.allwomenstalk.com/best-sites-to-sell-your-used-wedding-dress/)
-- [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
 - [how was your wedding](https://wedding.allwomenstalk.com/truths-to-know-about-your-wedding-day/)
-- [extravagant wedding](https://wedding.allwomenstalk.com/totally-extravagant-weddings-of-the-past/)
+- [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
 - [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
-- [pros and cons of a courthouse wedding](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
-- [8 Crazy Ideas for a Wedding Venue ...](https://wedding.allwomenstalk.com/8-crazy-ideas-for-a-wedding-venue/)
-- [8 Great Sightseeing Honeymoon Destinations ...](https://wedding.allwomenstalk.com/great-sightseeing-honeymoon-destinations/)
+- [8 Crazy Ideas for a Wedding Venue](https://wedding.allwomenstalk.com/8-crazy-ideas-for-a-wedding-venue/)
+- [8 Great Sightseeing Honeymoon Destinations](https://wedding.allwomenstalk.com/great-sightseeing-honeymoon-destinations/)
 
 ## Site Information
 

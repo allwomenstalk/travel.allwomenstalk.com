@@ -1,12 +1,12 @@
 ---
-title: "8 Vegetarian Friendly Disney World Restaurants ..."
-description: "The Yak & Yeti Quick Service Counter; Pinocchio Village Haus; Sunshine Seasons; Cosmic Ray’s Starlight Cafe and Pecos Bill's; The Hollywood Brown Derby"
+title: "8 Vegetarian Friendly Disney World Restaurants"
+description: "Being a pescatarian, I know how difficult it can be to find vegetarian friendly restaurants at Disney World, especially ones that have a bit of health…"
 url: "https://travel.allwomenstalk.com/vegetarian-friendly-disney-world-restaurants/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Vegetarian Friendly Disney World Restaurants ...
+# 8 Vegetarian Friendly Disney World Restaurants
 
 Being a pescatarian, I know how difficult it can be to find vegetarian friendly restaurants at Disney World, especially ones that have a bit of health and taste good. It took quite some time, but after many visits, I have found some great restaurants that are vegetarian friendly and (gasp!) have good food too. Here are a few of my favorite vegetarian friendly restaurants at Disney World.
 
@@ -46,18 +46,18 @@ There we are, some of my favorite vegetarian friendly food options at Disney Wor
 
 ## Related Posts
 
-- [8 Things to do in Ireland ...](https://travel.allwomenstalk.com/things-to-do-in-ireland/)
-- [7 Great Sights to See in Stockholm ...](https://travel.allwomenstalk.com/great-sights-to-see-in-stockholm/)
-- [8 Things to Experience in Canada ...](https://travel.allwomenstalk.com/things-to-experience-in-canada/)
-- [8 Amazing Places to See the Northern Lights ...](https://travel.allwomenstalk.com/amazing-places-to-see-the-northern-lights/)
-- [12 Places to See the Top Sports Events of 2013 ...](https://travel.allwomenstalk.com/places-to-see-the-top-sports-events-of/)
-- [best cities to visit in canada](https://travel.allwomenstalk.com/best-cities-to-visit-in-canada/)
+- [7 Haunted Places in New York](https://paranormal.allwomenstalk.com/haunted-places-in-new-york/)
+- [8 Things to Experience in Canada](https://travel.allwomenstalk.com/things-to-experience-in-canada/)
+- [7 Great Sights to See in Stockholm](https://travel.allwomenstalk.com/great-sights-to-see-in-stockholm/)
+- [8 Things to do in Ireland](https://travel.allwomenstalk.com/things-to-do-in-ireland/)
+- [8 Amazing Places to See the Northern Lights](https://travel.allwomenstalk.com/amazing-places-to-see-the-northern-lights/)
+- [12 Places to See the Top Sports Events of 2013](https://travel.allwomenstalk.com/places-to-see-the-top-sports-events-of/)
+- [8 Must-do Things in Milan](https://travel.allwomenstalk.com/must-do-things-in-milan/)
 - [what to visit in belgrade](https://travel.allwomenstalk.com/great-reasons-to-visit-belgrade/)
+- [best cities to visit in canada](https://travel.allwomenstalk.com/best-cities-to-visit-in-canada/)
 - [top things to do in commercial drive](https://travel.allwomenstalk.com/top-things-to-do-in-vancouver/)
-- [7 Haunted Places in New York ...](https://paranormal.allwomenstalk.com/haunted-places-in-new-york/)
-- [8 Must-do Things in Milan ...](https://travel.allwomenstalk.com/must-do-things-in-milan/)
-- [8 Great Destinations for Vegetarians ...](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
-- [8 New York Michelin Star Restaurants ...](https://diet.allwomenstalk.com/new-york-michelin-star-restaurants/)
+- [8 Great Destinations for Vegetarians](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
+- [8 New York Michelin Star Restaurants](https://diet.allwomenstalk.com/new-york-michelin-star-restaurants/)
 
 ## Site Information
 

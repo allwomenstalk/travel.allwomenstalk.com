@@ -1,12 +1,12 @@
 ---
-title: "Top Holiday Islands around the World According to the 2015 Trip Advisor Travelers' Choices ..."
-description: "Nosy Be, Madagascar; Main Island, Mauritius; Boa Vista, Cabo Verde; Praslin Island, Seychelles; Nosy Borahah (aka Île Sainte-Marie), Madagascar"
+title: "Top Holiday Islands around the World According to the 2015 Trip Advisor Travelers' Choices"
+description: "Undecided about where to take your next vacation? Looking for a tropical paradise?"
 url: "https://travel.allwomenstalk.com/top-holiday-islands-around-the-world-according-to-the-trip-advisor-travelers-choices/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2015-03-24"
 ---
 
-# Top Holiday Islands around the World According to the 2015 Trip Advisor Travelers' Choices ...
+# Top Holiday Islands around the World According to the 2015 Trip Advisor Travelers' Choices
 
 Undecided about where to take your next vacation? Looking for a tropical paradise? You’ll find plenty in Africa, Asia and the South Pacific. Get some help in choosing from fellow holidaymakers who voted for their top islands in the Trip Advisor Traveler’s Choice Awards for 2015. Let’s kick off with …
 
@@ -140,18 +140,18 @@ Which island would have received your vote? I’d have picked any of the Whitsun
 
 ## Related Posts
 
-- [beaches in the northwest](https://travel.allwomenstalk.com/head-to-the-beaches-of-the-pacific-north-west-for-a-summer-to-remember/)
-- [Paradise on the Doorstep: Exotic Locations That Ar...](https://travel.allwomenstalk.com/paradise-on-the-doorstep-exotic-locations-that-are-part-of-the-usa/)
-- [Vacation Dreams: Beaches in India That Deserve a P...](https://travel.allwomenstalk.com/vacation-dreams-beaches-in-india-that-deserve-a-photo-on-instagram/)
-- [2015's Top Green Destinations for Eco-Friendly Gal...](https://travel.allwomenstalk.com/2015s-top-green-destinations-for-eco-friendly-gals/)
-- [bro bro going solo yolo](https://travel.allwomenstalk.com/yolo-reasons-to-be-a-rocking-solo-traveller-and-see-the-world/)
-- [Think You Can't Afford Europe This Year? These Cit...](https://travel.allwomenstalk.com/think-you-cant-afford-europe-this-year-these-cities-make-it-possible/)
-- [From Room to Sand: 7 Beachfront Hotels to Die for ...](https://travel.allwomenstalk.com/from-room-to-sand-beachfront-hotels-to-die-for/)
 - [secret travel](https://travel.allwomenstalk.com/these-secret-travel-places-will-blow-you-away/)
-- [Stunning Hotel Pools You'll Want to Dive Right int...](https://travel.allwomenstalk.com/stunning-hotel-pools-youll-want-to-dive-right-into/)
-- [Get behind the Wheel for the Most Budget Friendly ...](https://travel.allwomenstalk.com/get-behind-the-wheel-for-the-most-budget-friendly-road-trips/)
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
-- [10 Top Countries to Visit in 2013 ...](https://travel.allwomenstalk.com/top-countries-to-visit-in/)
+- [2015's Top Green Destinations for Eco-Friendly Gals](https://travel.allwomenstalk.com/2015s-top-green-destinations-for-eco-friendly-gals/)
+- [beaches in the northwest](https://travel.allwomenstalk.com/head-to-the-beaches-of-the-pacific-north-west-for-a-summer-to-remember/)
+- [Get behind the Wheel for the Most Budget Friendly Road Trips](https://travel.allwomenstalk.com/get-behind-the-wheel-for-the-most-budget-friendly-road-trips/)
+- [Think You Can't Afford Europe This Year? These Cities Make It Possible](https://travel.allwomenstalk.com/think-you-cant-afford-europe-this-year-these-cities-make-it-possible/)
+- [Paradise on the Doorstep: Exotic Locations That Are Part of the USA](https://travel.allwomenstalk.com/paradise-on-the-doorstep-exotic-locations-that-are-part-of-the-usa/)
+- [Vacation Dreams: Beaches in India That Deserve a Photo on Instagram](https://travel.allwomenstalk.com/vacation-dreams-beaches-in-india-that-deserve-a-photo-on-instagram/)
+- [From Room to Sand: 7 Beachfront Hotels to Die for](https://travel.allwomenstalk.com/from-room-to-sand-beachfront-hotels-to-die-for/)
+- [Stunning Hotel Pools You'll Want to Dive Right into](https://travel.allwomenstalk.com/stunning-hotel-pools-youll-want-to-dive-right-into/)
+- [bro bro going solo yolo](https://travel.allwomenstalk.com/yolo-reasons-to-be-a-rocking-solo-traveller-and-see-the-world/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
+- [10 Top Countries to Visit in 2013](https://travel.allwomenstalk.com/top-countries-to-visit-in/)
 
 ## Site Information
 

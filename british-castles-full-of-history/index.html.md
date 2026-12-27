@@ -1,12 +1,12 @@
 ---
-title: "51 British Castles Full of History ..."
-description: "Leeds Castle, Kent; Bolsover Castle, Derbyshire; Cawdor Castle, Inverness-shire; Alnwick Castle, Northumberland; Dunnottar Castle, Scotland"
+title: "51 British Castles Full of History"
+description: "British castles come in all shapes and sizes - all magnificent."
 url: "https://travel.allwomenstalk.com/british-castles-full-of-history/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 51 British Castles Full of History ...
+# 51 British Castles Full of History
 
 British castles come in all shapes and sizes - all magnificent. Some look like grandiose houses, others like those of fairytales, ones we dreamed of living in as a fairy princess when we were kids. Some British castles remain the seat of families who have lived in them for generations, even from the times they were built, some have passed into private hands and others are looked after for the nation by the National Trust or English Heritage. If you're visiting the UK on vacation, a trip to at least one of the British castles on this list should be on your itinerary.
 
@@ -418,18 +418,18 @@ British castles are indelibly linked with British history and visiting them is s
 
 ## Related Posts
 
-- [sights in madrid](https://travel.allwomenstalk.com/super-sights-of-madrid-for-a-flavor-of-spain/)
-- [oldest place in the world](https://travel.allwomenstalk.com/of-the-oldest-cities-in-the-world/)
 - [pod hotel 39 rooftop](https://travel.allwomenstalk.com/rooftop-bars-in-nyc-with-a-stunning-view/)
-- [sights of toronto](https://travel.allwomenstalk.com/umissable-sights-of-toronto/)
-- [sights in paris](https://travel.allwomenstalk.com/sights-of-paris-to-remind-you-of-its-beauty/)
-- [as roma wallpaper 4k iphone](https://travel.allwomenstalk.com/magnificent-and-memorable-sights-of-rome/)
 - [francis lee smith house](https://lifestyle.allwomenstalk.com/still-beautiful-abandoned-buildings-around-the-world/)
-- [london to visit places](https://travel.allwomenstalk.com/places-to-visit-in-britain-other-than-london/)
-- [best cities in the world 2023](https://money.allwomenstalk.com/cities-around-the-world-with-the-most-job-opportunities/)
 - [pic of volcanoes](https://travel.allwomenstalk.com/pictures-showing-the-awesome-force-of-volcanoes/)
-- [7 Magnificent French Chateaux ...](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [london to visit places](https://travel.allwomenstalk.com/places-to-visit-in-britain-other-than-london/)
+- [sights in madrid](https://travel.allwomenstalk.com/super-sights-of-madrid-for-a-flavor-of-spain/)
+- [sights in paris](https://travel.allwomenstalk.com/sights-of-paris-to-remind-you-of-its-beauty/)
+- [sights of toronto](https://travel.allwomenstalk.com/umissable-sights-of-toronto/)
+- [as roma wallpaper 4k iphone](https://travel.allwomenstalk.com/magnificent-and-memorable-sights-of-rome/)
+- [oldest place in the world](https://travel.allwomenstalk.com/of-the-oldest-cities-in-the-world/)
+- [best cities in the world 2023](https://money.allwomenstalk.com/cities-around-the-world-with-the-most-job-opportunities/)
+- [7 Magnificent French Chateaux](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

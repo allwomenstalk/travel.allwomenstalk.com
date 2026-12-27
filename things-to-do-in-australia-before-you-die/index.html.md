@@ -1,12 +1,12 @@
 ---
-title: "29 Things to do in Australia before You Die ..."
-description: "Get the Hump in Broome; Do Some Jail Time at Port Arthur; Make like a Tourist in the Margaret River Valley; Watch the Penguin Parade on Phillip Island"
+title: "29 Things to do in Australia before You Die"
+description: "Where do you start with the things to do in Australia before you die? More to the point, where do you end?"
 url: "https://travel.allwomenstalk.com/things-to-do-in-australia-before-you-die/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 29 Things to do in Australia before You Die ...
+# 29 Things to do in Australia before You Die
 
 Where do you start with the things to do in Australia before you die? More to the point, where do you end? This amazing continent-sized country is full of amazing beauty and natural wonders, vibrant cities and the most laid back people on the planet. You could probably make a list of 29,000 things to do in Australia, unfortunately, I’ve had to go with much fewer. Here’s my pick of 29 things to do in Australia before you die, and I can’t wait for our Aussie readers to chip in with all those they would have included.
 
@@ -186,18 +186,18 @@ Thanks for sticking it through to the end. Was your pick on the list?
 
 ## Related Posts
 
-- [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
-- [great british cities](https://travel.allwomenstalk.com/british-cities-to-visit-when-you-are-in-the-uk/)
-- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
-- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
-- [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
-- [pros and cons of living in the azores](https://travel.allwomenstalk.com/awesome-things-to-do-in-the-azores/)
-- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
-- [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
-- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
 - [attractions in kl](https://travel.allwomenstalk.com/attractions-of-kuala-lumpur-for-a-true-taste-of-asia/)
-- [10 Trips to Take before You Die …](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
-- [7 Unique Things to do at the Beach ...](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
+- [pros and cons of living in the azores](https://travel.allwomenstalk.com/awesome-things-to-do-in-the-azores/)
+- [great british cities](https://travel.allwomenstalk.com/british-cities-to-visit-when-you-are-in-the-uk/)
+- [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
+- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
+- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
+- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
+- [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
+- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
+- [best city for creatives](https://travel.allwomenstalk.com/cities-for-creatives-to-energize-their-mojo/)
+- [10 Trips to Take before You Die](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
+- [7 Unique Things to do at the Beach](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Most Haunted Hotels from around the World ..."
-description: "The Queen Mary in Long Beach, California; Stanley Hotel in Estes Park, Colorado; Langham Hilton in London, England"
+title: "7 Most Haunted Hotels from around the World"
+description: "Depending on which haunted hotel lists you refer too, the following hotels may or may not be on them."
 url: "https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Most Haunted Hotels from around the World ...
+# 7 Most Haunted Hotels from around the World
 
 Depending on which haunted hotel lists you refer too, the following hotels may or may not be on them. I chose these as my list of the 7 most haunted hotels from around the world. I think spending at least one night in any of these spooky places would be exciting. Feel free to add your own suggestions on a haunted hotel to stay in. I’m always looking for new ones to add to my ‘wish list’!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [suchitra prints](https://www.flickr.com/photos/chitrasudar/27
 
 ## Related Posts
 
-- [10 Things to See in Boston ...](https://travel.allwomenstalk.com/things-to-see-in-boston/)
-- [10 Must-Visit Places in England ...](https://travel.allwomenstalk.com/must-visit-places-in-england/)
-- [8 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy/)
-- [8 Amazing Places to See in Australia ...](https://travel.allwomenstalk.com/8-amazing-places-to-see-in-australia/)
-- [most expensive city in italy](https://travel.allwomenstalk.com/fabulous-free-thing-to-do-in-each-of-the-worlds-most-expensive-cities/)
-- [hipster things to do in paris](https://travel.allwomenstalk.com/things-to-do-in-paris/)
-- [8 Sights to See in Rome ...](https://travel.allwomenstalk.com/sights-to-see-in-rome/)
 - [sights in greece](https://travel.allwomenstalk.com/places-to-visit-in-greece/)
-- [7 Amazing Things to See in Florence ...](https://travel.allwomenstalk.com/amazing-things-to-see-in-florence/)
-- [what is the most unusual building you have ever se...](https://travel.allwomenstalk.com/8-ugliest-world-buildings/)
-- [7 Best Theme Parks from around the World ...](https://travel.allwomenstalk.com/best-theme-parks-from-around-the-world/)
-- [10 Best Luxury Hotels in the World ...](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
+- [hipster things to do in paris](https://travel.allwomenstalk.com/things-to-do-in-paris/)
+- [what is the most unusual building you have ever seen](https://travel.allwomenstalk.com/8-ugliest-world-buildings/)
+- [8 Amazing Places to See in Australia](https://travel.allwomenstalk.com/8-amazing-places-to-see-in-australia/)
+- [10 Must-Visit Places in England](https://travel.allwomenstalk.com/must-visit-places-in-england/)
+- [most expensive city in italy](https://travel.allwomenstalk.com/fabulous-free-thing-to-do-in-each-of-the-worlds-most-expensive-cities/)
+- [8 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy/)
+- [8 Sights to See in Rome](https://travel.allwomenstalk.com/sights-to-see-in-rome/)
+- [10 Things to See in Boston](https://travel.allwomenstalk.com/things-to-see-in-boston/)
+- [7 Amazing Things to See in Florence](https://travel.allwomenstalk.com/amazing-things-to-see-in-florence/)
+- [7 Best Theme Parks from around the World](https://travel.allwomenstalk.com/best-theme-parks-from-around-the-world/)
+- [10 Best Luxury Hotels in the World](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
 
 ## Site Information
 

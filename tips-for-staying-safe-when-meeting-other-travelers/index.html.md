@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Staying Safe when Meeting Other Travelers ..."
-description: "Public Places First; Inform a Friend; Emergency Help; Watch Your Drinks; Quick Exit"
+title: "7 Tips for Staying Safe when Meeting Other Travelers"
+description: "Making new friends is part of the adventure of travel but it’s very important to stay safe when meeting other travelers."
 url: "https://travel.allwomenstalk.com/tips-for-staying-safe-when-meeting-other-travelers/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Staying Safe when Meeting Other Travelers ...
+# 7 Tips for Staying Safe when Meeting Other Travelers
 
 Making new friends is part of the adventure of travel but it’s very important to stay safe when meeting other travelers. Not everyone you meet on the road has your best interests at heart, and it is wise to be cautious around strangers when away just as much as when at home – if not more so - because the risks are potentially greater. The last thing you want is your trip to go sour because you haven’t followed the basic rules for how to stay safe when meeting other travelers. Here they are.
 
@@ -42,18 +42,18 @@ Meeting other travelers can lead to rewarding friendships and experiences, and a
 
 ## Related Posts
 
+- [travel freebies](https://travel.allwomenstalk.com/best-travel-freebies/)
+- [how to prepare for an overnight flight](https://travel.allwomenstalk.com/simple-tips-for-surviving-overnight-flights/)
+- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
+- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
 - [ipad for travel](https://travel.allwomenstalk.com/tips-for-traveling-with-an-ipad/)
 - [tips for hitchhiking](https://travel.allwomenstalk.com/essential-tips-for-hitchhikers/)
-- [travel questions and answers](https://travel.allwomenstalk.com/most-common-travel-questions-and-answers/)
-- [travel freebies](https://travel.allwomenstalk.com/best-travel-freebies/)
-- [places to go to in london](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-london/)
-- [how to prepare for an overnight flight](https://travel.allwomenstalk.com/simple-tips-for-surviving-overnight-flights/)
-- [preparation for camping](https://lifestyle.allwomenstalk.com/essential-tips-you-should-know-to-prepare-for-a-camping-trip/)
 - [exercises on airplane](https://travel.allwomenstalk.com/in-flight-exercises-for-every-time-you-fly/)
-- [how to pick a hotel](https://travel.allwomenstalk.com/top-tips-for-choosing-the-right-hotel/)
+- [travel questions and answers](https://travel.allwomenstalk.com/most-common-travel-questions-and-answers/)
 - [florence souvenirs](https://travel.allwomenstalk.com/unique-souvenirs-to-get-abroad/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Choosing a Travel Buddy ...](https://travel.allwomenstalk.com/tips-for-choosing-a-travel-buddy/)
+- [preparation for camping](https://lifestyle.allwomenstalk.com/essential-tips-you-should-know-to-prepare-for-a-camping-trip/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Choosing a Travel Buddy](https://travel.allwomenstalk.com/tips-for-choosing-a-travel-buddy/)
 
 ## Site Information
 

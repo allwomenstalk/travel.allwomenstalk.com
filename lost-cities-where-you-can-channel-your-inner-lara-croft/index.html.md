@@ -1,12 +1,12 @@
 ---
-title: "Lost Cities Where You Can Channel Your Inner Lara Croft ..."
-description: "La Moskitia, Honduras; Angkor Wat, Cambodia; CIUDAD Perdida, COLOMBIA; Petra, Jordan; Choquequirao, Peru"
+title: "Lost Cities Where You Can Channel Your Inner Lara Croft"
+description: "Lost cities are being discovered recently thanks to a technique called Lidar."
 url: "https://travel.allwomenstalk.com/lost-cities-where-you-can-channel-your-inner-lara-croft/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Lost Cities Where You Can Channel Your Inner Lara Croft ...
+# Lost Cities Where You Can Channel Your Inner Lara Croft
 
 Lost cities are being discovered recently thanks to a technique called Lidar. Archaeologists bounce lasers off the ground to create a 3D model of the surface in the hopes it reveals hidden features of human habitation. So are they putting Lara Croft and Indiana Jones out of a job? Probably! But I’m sure we’ll always love their adventures. Let’s have a look at some of the world’s lost cities – some famous, others not so:
 
@@ -56,18 +56,18 @@ So, my darling Lara Croft wannabes, in which city would you love an adventure?
 
 ## Related Posts
 
-- [dangerous destinations](https://travel.allwomenstalk.com/dangerous-us-destinations-that-are-beyond-beautiful/)
-- [Unique European Vacation Destinations Calling out ...](https://travel.allwomenstalk.com/unique-european-destinations-calling-your-name/)
-- [The BIGGEST Bucket List Adventures for Girls Who W...](https://travel.allwomenstalk.com/some-of-the-biggest-bucket-list-adventures/)
-- [Amazing Places to Take a Dip in the Pool ...](https://travel.allwomenstalk.com/amazing-places-to-take-a-dip-in-the-pool/)
-- [New Travel Places That Are Trending Right Now ...](https://travel.allwomenstalk.com/new-travel-places-that-are-trending-right-now/)
-- [best places to learn how to surf](https://travel.allwomenstalk.com/amazing-places-where-you-can-learn-to-surf/)
-- [45 Travel Adventures for Girls to Take when They'r...](https://travel.allwomenstalk.com/solo-travel-adventures-for-independent-women/)
-- [Fall Destinations for Travelers Who Want to Be Ama...](https://travel.allwomenstalk.com/amazing-destinations-for-fall/)
+- [Incredible Places to Visit for People Who Love the Outdoors](https://travel.allwomenstalk.com/incredible-places-where-you-sleep-outdoors/)
 - [ethical experience](https://travel.allwomenstalk.com/ethical-girls-will-go-crazy-for-these-travel-experiences/)
-- [Incredible Places to Visit for People Who Love the...](https://travel.allwomenstalk.com/incredible-places-where-you-sleep-outdoors/)
-- [7 Lesser Known Ancient Ruins in Europe to Take You...](https://travel.allwomenstalk.com/lesser-known-ancient-ruins-in-europe-to-take-you-back-in-time/)
-- [7 Mystical Places You Can Actually Visit ...](https://travel.allwomenstalk.com/mystical-places-you-can-actually-visit/)
+- [Fall Destinations for Travelers Who Want to Be Amazed](https://travel.allwomenstalk.com/amazing-destinations-for-fall/)
+- [45 Travel Adventures for Girls to Take when They're Rolling Solo](https://travel.allwomenstalk.com/solo-travel-adventures-for-independent-women/)
+- [New Travel Places That Are Trending Right Now](https://travel.allwomenstalk.com/new-travel-places-that-are-trending-right-now/)
+- [Amazing Places to Take a Dip in the Pool](https://travel.allwomenstalk.com/amazing-places-to-take-a-dip-in-the-pool/)
+- [Unique European Vacation Destinations Calling out to the Adventurous Girl in You](https://travel.allwomenstalk.com/unique-european-destinations-calling-your-name/)
+- [dangerous destinations](https://travel.allwomenstalk.com/dangerous-us-destinations-that-are-beyond-beautiful/)
+- [The BIGGEST Bucket List Adventures for Girls Who Want Action](https://travel.allwomenstalk.com/some-of-the-biggest-bucket-list-adventures/)
+- [best places to learn how to surf](https://travel.allwomenstalk.com/amazing-places-where-you-can-learn-to-surf/)
+- [7 Lesser Known Ancient Ruins in Europe to Take You Back in Time](https://travel.allwomenstalk.com/lesser-known-ancient-ruins-in-europe-to-take-you-back-in-time/)
+- [7 Mystical Places You Can Actually Visit](https://travel.allwomenstalk.com/mystical-places-you-can-actually-visit/)
 
 ## Site Information
 

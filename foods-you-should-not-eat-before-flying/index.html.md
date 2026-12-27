@@ -1,12 +1,12 @@
 ---
-title: "7 Foods You Should Not Eat before Flying ..."
-description: "Fast Food; Garlic; Sugar-Free Gum and Candy; Beans; Booze"
+title: "7 Foods You Should Not Eat before Flying"
+description: "Because altitude and the on-board atmosphere can affect your body in all sorts of ways, there are some foods you should not eat before flying."
 url: "https://travel.allwomenstalk.com/foods-you-should-not-eat-before-flying/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Foods You Should Not Eat before Flying ...
+# 7 Foods You Should Not Eat before Flying
 
 Because altitude and the on-board atmosphere can affect your body in all sorts of ways, there are some foods you should not eat before flying. You can play a big part in how you feel after a flight, and even in-flight if you’re going long-haul, by what you choose to consume on-board. Your snacks, drinks and meals should be as much part of your travel plans as anything else, and these are some of the foods you should not eat before flying.
 
@@ -57,17 +57,17 @@ So now you know the foods you should not eat before flying, what should you be e
 ## Related Posts
 
 - [substitutes for yogurt in smoothies](https://food.allwomenstalk.com/healthy-vegan-substitutes-for-smoothies/)
+- [entree salads](https://food.allwomenstalk.com/tasty-entree-salads-to-help-you-get-your-veggie-fix/)
+- [8 sugars](https://health.allwomenstalk.com/sugars-your-body-needs-that-you-should-get-enough-of/)
+- [of the following foods, iron is best absorbed from](https://food.allwomenstalk.com/dishes-that-are-diet-friendly-and-delicious/)
+- [foods to make you run faster](https://food.allwomenstalk.com/foods-to-help-you-run-better/)
 - [best foods to lose love handles](https://food.allwomenstalk.com/low-calorie-foods-that-are-actually-delicious/)
 - [snacks to give you energy](https://food.allwomenstalk.com/healthy-snacks-for-energy-that-you-wont-be-able-to-get-enough-of/)
-- [of the following foods, iron is best absorbed from](https://food.allwomenstalk.com/dishes-that-are-diet-friendly-and-delicious/)
 - [best superfood protein powder](https://food.allwomenstalk.com/potent-superfoods-for-stress-that-can-help-you-cope-with-anxiety/)
 - [meats low in calories](https://food.allwomenstalk.com/healthy-cuts-of-meat-that-are-low-in-fat-and-calories/)
-- [entree salads](https://food.allwomenstalk.com/tasty-entree-salads-to-help-you-get-your-veggie-fix/)
-- [foods to make you run faster](https://food.allwomenstalk.com/foods-to-help-you-run-better/)
-- [8 sugars](https://health.allwomenstalk.com/sugars-your-body-needs-that-you-should-get-enough-of/)
 - [percentage of water in orange](https://food.allwomenstalk.com/foods-that-increase-your-water-intake/)
-- [7 Foods to Avoid While Pregnant ...](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
-- [7 Fast Foods to Avoid Altogether ...](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
+- [7 Foods to Avoid While Pregnant](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
+- [7 Fast Foods to Avoid Altogether](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
 
 ## Site Information
 

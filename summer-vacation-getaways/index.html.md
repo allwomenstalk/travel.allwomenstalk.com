@@ -1,12 +1,12 @@
 ---
-title: "7 Summer Vacation Getaways ..."
-description: "California; New York; Chicago, IL; Milwaukee, WI; Las Vegas, NV"
+title: "7 Summer Vacation Getaways"
+description: "YAY! It's finally time to pack up and get out for summer!"
 url: "https://travel.allwomenstalk.com/summer-vacation-getaways/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Summer Vacation Getaways ...
+# 7 Summer Vacation Getaways
 
 YAY! It's finally time to pack up and get out for summer! Guest contributor, Kay gives us the lowdown on the best summer vacation getaways! Thanks Kay. If you'd like to contribute to our website, please use [this form](https://kaushan.wufoo.com/forms/aws-contributors-form/)
 
@@ -58,18 +58,18 @@ Even if you don't have the opportunity (or cash) to travel this summer, make sur
 
 ## Related Posts
 
-- [exoctic places to visit](https://travel.allwomenstalk.com/exotic-destinations-for-sexy-couples-to-find-that-special-we-time/)
-- [british isles vacation](https://travel.allwomenstalk.com/of-the-british-isles/)
-- [ferris wheel junkies](https://travel.allwomenstalk.com/exciting-travel-locations-for-adrenaline-junkies/)
 - [diving in africa](https://travel.allwomenstalk.com/places-to-go-diving-in-south-africa/)
+- [ferris wheel junkies](https://travel.allwomenstalk.com/exciting-travel-locations-for-adrenaline-junkies/)
+- [beaches suriname](https://travel.allwomenstalk.com/stunning-south-american-beaches-to-dream-of-visiting/)
 - [tv shows about vacations](https://travel.allwomenstalk.com/tv-shows-that-will-make-you-want-to-travel/)
 - [saint lucia destinations](https://travel.allwomenstalk.com/fabulous-things-to-do-in-st-lucia/)
-- [playa negra honduras](https://travel.allwomenstalk.com/captivating-central-american-beaches-to-catch-the-suns-rays/)
-- [beaches suriname](https://travel.allwomenstalk.com/stunning-south-american-beaches-to-dream-of-visiting/)
-- [things to see in laos](https://travel.allwomenstalk.com/reasons-to-love-beautiful-laos-add-it-to-your-list/)
+- [exoctic places to visit](https://travel.allwomenstalk.com/exotic-destinations-for-sexy-couples-to-find-that-special-we-time/)
 - [five star hotels in buenos aires](https://travel.allwomenstalk.com/best-luxury-hotels-fit-for-a-queen-2/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [british isles vacation](https://travel.allwomenstalk.com/of-the-british-isles/)
+- [things to see in laos](https://travel.allwomenstalk.com/reasons-to-love-beautiful-laos-add-it-to-your-list/)
+- [playa negra honduras](https://travel.allwomenstalk.com/captivating-central-american-beaches-to-catch-the-suns-rays/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 
 ## Site Information
 

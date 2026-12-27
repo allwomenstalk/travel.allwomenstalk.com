@@ -1,12 +1,12 @@
 ---
-title: "9 Snippets about the Rockefeller Center Christmas Tree through the Ages ..."
-description: "The Ceremony Predates the Rockefeller Center; Selecting the Tree; Transporting the Tree; The Ornaments; Decorating the Tree"
+title: "9 Snippets about the Rockefeller Center Christmas Tree through the Ages"
+description: "In the UK it is the Trafalgar Square Christmas Tree in London (donated by Norway every year in remembrance of the support given in WWII), but the US…"
 url: "https://travel.allwomenstalk.com/snippets-about-the-rockefeller-center-christmas-tree-through-the-ages/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-18"
 ---
 
-# 9 Snippets about the Rockefeller Center Christmas Tree through the Ages ...
+# 9 Snippets about the Rockefeller Center Christmas Tree through the Ages
 
 In the UK it is the Trafalgar Square Christmas Tree in London (donated by Norway every year in remembrance of the support given in WWII), but the US counterpart – the Rockefeller Center Christmas Tree – is just as much of an institution. In fact – let’s be fair, more so of an institution because the tradition is older, by more than a decade. So what is there to know about the Rockefeller Center Christmas Tree?
 
@@ -50,18 +50,18 @@ I’ve not yet managed to be in New York at Christmastime but the Rockefeller Ce
 
 ## Related Posts
 
-- [mysteries that have been solved](https://lifestyle.allwomenstalk.com/strange-mysteries-that-have-been-recently-solved/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/weird-news-stories-from/)
 - [who hates christmas](https://lifestyle.allwomenstalk.com/everyone-who-hates-christmas-rejoice-today-is-humbug-day/)
-- [mineral memes](https://lifestyle.allwomenstalk.com/of-the-most-viral-memes-of/)
 - [when is december 25th](https://lifestyle.allwomenstalk.com/things-that-happened-on-december-25th/)
-- [everyone will remember that](https://lifestyle.allwomenstalk.com/things-everyone-will-remember-about/)
-- [life gif movie](https://funny.allwomenstalk.com/disney-gifs-that-describe-your-life-perfectly/)
-- [stories about kings and queens](https://lifestyle.allwomenstalk.com/of-the-craziest-kings-and-queens-in-history/)
 - [sia today](https://funny.allwomenstalk.com/the-holiday-version-of-sias-chandelier-is-the-funniest-thing-youll-watch-today/)
+- [everyone will remember that](https://lifestyle.allwomenstalk.com/things-everyone-will-remember-about/)
+- [stories about kings and queens](https://lifestyle.allwomenstalk.com/of-the-craziest-kings-and-queens-in-history/)
 - [unexplained artifacts](https://lifestyle.allwomenstalk.com/unexplained-ancient-artifacts-that-should-not-exist/)
-- [5 Facts on the Christmas Tree ...](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [9 Non-traditional and Fun Ways to Celebrate Christ...](https://lifestyle.allwomenstalk.com/non-traditional-and-fun-ways-to-celebrate-christmas-this-year/)
+- [life gif movie](https://funny.allwomenstalk.com/disney-gifs-that-describe-your-life-perfectly/)
+- [mysteries that have been solved](https://lifestyle.allwomenstalk.com/strange-mysteries-that-have-been-recently-solved/)
+- [mineral memes](https://lifestyle.allwomenstalk.com/of-the-most-viral-memes-of/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/weird-news-stories-from/)
+- [5 Facts on the Christmas Tree](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [9 Non-traditional and Fun Ways to Celebrate Christmas This Year](https://lifestyle.allwomenstalk.com/non-traditional-and-fun-ways-to-celebrate-christmas-this-year/)
 
 ## Site Information
 

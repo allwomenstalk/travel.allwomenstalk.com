@@ -1,12 +1,12 @@
 ---
-title: "7 River Cruises to Rock Your World Not Your Boat ..."
-description: "American Exploration Lewis & Clark Style; European Sampler; Portugal Wine Country Sailings; China’s Yangtze River Cruises; Discover the Danube"
+title: "7 River Cruises to Rock Your World Not Your Boat"
+description: "Cruising continues to grow in popularity and river cruises are a fun way to see some of the world’s great places."
 url: "https://travel.allwomenstalk.com/river-cruises-to-rock-your-world-not-your-boat/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 River Cruises to Rock Your World Not Your Boat ...
+# 7 River Cruises to Rock Your World Not Your Boat
 
 Cruising continues to grow in popularity and river cruises are a fun way to see some of the world’s great places. So the trip doesn’t take place on a liner as big as a small city but river cruise ships are well facilitated, and what’s not on board is in the ports of call anyway. River cruises can be a gentle meander through the most glorious scenic countryside, or can take in vibrant and culturally rich towns and cities. With many of the world’s greatest cities sitting on rivers, there are plenty of options for a hassle-free, carefree holiday. Here’s some river cruises that might rock your world.
 
@@ -56,18 +56,18 @@ Are you enticed by the idea of riverboat cruises?
 
 ## Related Posts
 
-- [7 Best Eco-Destinations for 2014 ...](https://travel.allwomenstalk.com/best-eco-destinations-for/)
-- [7 Awesome Weekend Trips You Will Love ...](https://travel.allwomenstalk.com/awesome-weekend-trips-you-will-love/)
-- [9 Trails for a Runner's Bucket List ...](https://travel.allwomenstalk.com/trails-for-a-runners-bucket-list/)
-- [7 Best Places for an Adventure in Europe ...](https://travel.allwomenstalk.com/best-places-for-an-adventure-in-europe/)
-- [7 Reasons Why Croatia is the Best Overlooked Count...](https://travel.allwomenstalk.com/reasons-why-croatia-is-the-best-overlooked-country/)
-- [Destination Races That You Should Be a Part of in ...](https://running.allwomenstalk.com/destination-races-that-you-should-run/)
-- [9 Travel Questions Mystery Lovers Can Seek Answers...](https://travel.allwomenstalk.com/travel-questions-mystery-lovers-can-seek-answers-for-in/)
+- [9 Travel Questions Mystery Lovers Can Seek Answers for in 2014](https://travel.allwomenstalk.com/travel-questions-mystery-lovers-can-seek-answers-for-in/)
+- [Destination Races That You Should Be a Part of in Your Lifetime](https://running.allwomenstalk.com/destination-races-that-you-should-run/)
+- [7 Awesome Weekend Trips You Will Love](https://travel.allwomenstalk.com/awesome-weekend-trips-you-will-love/)
+- [7 Best Eco-Destinations for 2014](https://travel.allwomenstalk.com/best-eco-destinations-for/)
+- [7 Best Places for an Adventure in Europe](https://travel.allwomenstalk.com/best-places-for-an-adventure-in-europe/)
+- [20 Best Beaches around the World You Need to Visit in Your Lifetime](https://travel.allwomenstalk.com/best-beaches-around-the-world-you-need-to-visit-in-your-lifetime/)
+- [7 Reasons Why Croatia is the Best Overlooked Country](https://travel.allwomenstalk.com/reasons-why-croatia-is-the-best-overlooked-country/)
+- [9 Trails for a Runner's Bucket List](https://travel.allwomenstalk.com/trails-for-a-runners-bucket-list/)
 - [snorkeling in bonaire netherlands antilles](https://travel.allwomenstalk.com/waters-to-snorkel-for-a-fabulous-look-at-the-ocean-world/)
-- [9 Things You Should Try in Southern Thailand ...](https://travel.allwomenstalk.com/things-you-should-try-in-southern-thailand/)
-- [20 Best Beaches around the World You Need to Visit...](https://travel.allwomenstalk.com/best-beaches-around-the-world-you-need-to-visit-in-your-lifetime/)
-- [7 River Trips of a Lifetime ...](https://travel.allwomenstalk.com/river-trips-of-a-lifetime/)
-- [7 Must Sail Amazing Cruises ...](https://allwomenstalk.com/7-must-sail-amazing-cruises/)
+- [9 Things You Should Try in Southern Thailand](https://travel.allwomenstalk.com/things-you-should-try-in-southern-thailand/)
+- [7 River Trips of a Lifetime](https://travel.allwomenstalk.com/river-trips-of-a-lifetime/)
+- [7 Must Sail Amazing Cruises](https://allwomenstalk.com/7-must-sail-amazing-cruises/)
 
 ## Site Information
 

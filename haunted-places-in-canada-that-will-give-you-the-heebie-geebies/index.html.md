@@ -1,12 +1,12 @@
 ---
-title: "7 Haunted Places in Canada That Will Give You the Heebie-geebies ..."
-description: "Fortress of Louisbourg, Cape Breton, Nova Scotia; Plains of Abraham, Quebec City, Quebec; The Keg Mansion, Toronto, Ontario"
+title: "7 Haunted Places in Canada That Will Give You the Heebie-geebies"
+description: "I like reading about the spooky and unknown and have always wanted to visit haunted places in Canada."
 url: "https://travel.allwomenstalk.com/haunted-places-in-canada-that-will-give-you-the-heebie-geebies/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 7 Haunted Places in Canada That Will Give You the Heebie\-geebies ...
+# 7 Haunted Places in Canada That Will Give You the Heebie\-geebies
 
 I like reading about the spooky and unknown and have always wanted to visit haunted places in Canada. Do I even need to describe just how beautiful and massive Canada is! It has loads of green space, structures, historical sites and interesting stories. There are many wonderful things to see and do especially if you are into history, the unexplained, or the paranormal. Some of the most beautiful places on earth are also the most haunted. I love learning about the history of an area and the legends that live on through its people. On my next out of state trip I will travel north and visit Canada. Until then, I share with you a little information about seven haunted places in Canada that will make you squirm…or, at least pique your interest. ;)
 
@@ -60,17 +60,17 @@ These seven haunted places in Canada are just a small sampling of the many locat
 ## Related Posts
 
 - [things you can only do in australia](https://travel.allwomenstalk.com/things-to-do-in-australia-before-you-die/)
-- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
-- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
 - [attractions in kl](https://travel.allwomenstalk.com/attractions-of-kuala-lumpur-for-a-true-taste-of-asia/)
-- [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
-- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
-- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
 - [pros and cons of living in the azores](https://travel.allwomenstalk.com/awesome-things-to-do-in-the-azores/)
-- [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
 - [great british cities](https://travel.allwomenstalk.com/british-cities-to-visit-when-you-are-in-the-uk/)
-- [5 Most Haunted Places ...](https://twilight.allwomenstalk.com/5-most-haunted-places/)
-- [5 Haunted Places ...](https://twilight.allwomenstalk.com/5-haunted-places/)
+- [most unique golf courses](https://travel.allwomenstalk.com/interesting-and-unique-golf-courses/)
+- [famous cities of the world](https://travel.allwomenstalk.com/infamous-and-famous-lost-cities-of-the-world/)
+- [my welsh castle](https://travel.allwomenstalk.com/welsh-castles-that-will-take-you-back-in-time/)
+- [irish bars in manchester](https://travel.allwomenstalk.com/best-irish-pubs-in-britain-to-celebrate-st-patricks-day/)
+- [ganong chocolate factory tours](https://travel.allwomenstalk.com/delicious-chocolate-museums-around-the-world/)
+- [bagdale hall](https://travel.allwomenstalk.com/of-the-worlds-creepiest-attractions/)
+- [5 Most Haunted Places](https://twilight.allwomenstalk.com/5-most-haunted-places/)
+- [5 Haunted Places](https://twilight.allwomenstalk.com/5-haunted-places/)
 
 ## Site Information
 

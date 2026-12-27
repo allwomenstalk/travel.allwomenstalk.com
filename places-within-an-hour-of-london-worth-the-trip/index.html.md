@@ -1,12 +1,12 @@
 ---
-title: "7 Places within an Hour of London Worth the Trip ..."
-description: "Windsor Castle; Oxford University; Hampton Court Palace; Hatfield House; Brighton"
+title: "7 Places within an Hour of London Worth the Trip"
+description: "Most tourists to the UK visit our amazingly awesome capital city, but if you’re up for a spot of sightseeing elsewhere there are places within an hour of…"
 url: "https://travel.allwomenstalk.com/places-within-an-hour-of-london-worth-the-trip/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Places within an Hour of London Worth the Trip ...
+# 7 Places within an Hour of London Worth the Trip
 
 Most tourists to the UK visit our amazingly awesome capital city, but if you’re up for a spot of sightseeing elsewhere there are places within an hour of London that really are worth the small effort to visit. Being only an hour away (or less) by train, car or coach, you might be surprised just where such a short journey can take you. That’s one of the great things about the UK. As a small country it’s easy to get around and cram in sightseeing. Here are some of my favorite places within an hour of London.
 
@@ -70,18 +70,18 @@ As you can see, the places to visit within an hour from London will see you padd
 
 ## Related Posts
 
-- [sustainable village](https://travel.allwomenstalk.com/sustainable-villages-in-the-world/)
-- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
-- [driest part of australia](https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/)
-- [surreal places on earth](https://travel.allwomenstalk.com/seriously-surreal-places-to-visit/)
 - [69th street transfer bridge](https://travel.allwomenstalk.com/under-appreciated-places-in-new-york-city/)
+- [surreal places on earth](https://travel.allwomenstalk.com/seriously-surreal-places-to-visit/)
+- [driest part of australia](https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/)
+- [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
+- [places i should visit before i die](https://travel.allwomenstalk.com/places-you-must-visit-before-you-die/)
 - [loreal paris riche le stylo plum](https://travel.allwomenstalk.com/geological-formations-that-you-must-see-to-believe/)
 - [italy capital](https://travel.allwomenstalk.com/hot-cities-in-the-boot-of-italy/)
+- [sustainable village](https://travel.allwomenstalk.com/sustainable-villages-in-the-world/)
 - [staten island places](https://travel.allwomenstalk.com/amazing-places-to-visit-in-staten-island/)
-- [places i should visit before i die](https://travel.allwomenstalk.com/places-you-must-visit-before-you-die/)
 - [where to meet potential dates](https://love.allwomenstalk.com/great-places-to-meet-potential-dates/)
-- [7 Places to Travel on a Budget ...](https://travel.allwomenstalk.com/7-places-to-travel-on-a-budget/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Places to Travel on a Budget](https://travel.allwomenstalk.com/7-places-to-travel-on-a-budget/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 
 ## Site Information
 

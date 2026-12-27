@@ -1,12 +1,12 @@
 ---
-title: "48 Glorious Sights of Northern Ireland ..."
-description: "The Dark Hedges, Ballymoney; The Mermaid's Cave, Bushmills; Stone Path, Newcastle; Giant’s Causeway, County Antrim"
+title: "48 Glorious Sights of Northern Ireland"
+description: "You’ve seen the sights of the Republic of Ireland, so it’s only right and proper to bring you some sights of Northern Ireland."
 url: "https://travel.allwomenstalk.com/glorious-sights-of-northern-ireland/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 48 Glorious Sights of Northern Ireland ...
+# 48 Glorious Sights of Northern Ireland
 
 You’ve seen the sights of the Republic of Ireland, so it’s only right and proper to bring you some sights of Northern Ireland. The two countries share the same island so of course, there is some similarity but there are differences to be celebrated too. Here’s my photo album of the sights of Northern Ireland. Enjoy!
 
@@ -365,18 +365,18 @@ Well, time to call a halt to our whizz around the sights of Northern Ireland. I 
 
 ## Related Posts
 
+- [waterfalls around the world](https://travel.allwomenstalk.com/awesome-waterfalls-around-the-world/)
 - [cambron covered bridge](https://travel.allwomenstalk.com/quaint-and-lovely-covered-bridges-around-the-usa/)
-- [disney themed places](https://travel.allwomenstalk.com/best-themed-restaurants-in-disney-world/)
-- [famouse cave](https://travel.allwomenstalk.com/of-the-worlds-amazing-caves-and-caverns/)
-- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
 - [american state fairs](https://travel.allwomenstalk.com/best-us-state-fairs-for-a-rollicking-good-time/)
-- [crazy things to do in dubai](https://travel.allwomenstalk.com/sights-of-dubai-not-to-be-missed/)
+- [disney themed places](https://travel.allwomenstalk.com/best-themed-restaurants-in-disney-world/)
 - [best preserved ruins in the world](https://travel.allwomenstalk.com/ancient-ruins-around-the-world/)
 - [mountain towns colorado](https://travel.allwomenstalk.com/small-and-wonderful-mountain-towns-in-the-western-united-states/)
+- [famouse cave](https://travel.allwomenstalk.com/of-the-worlds-amazing-caves-and-caverns/)
+- [crazy things to do in dubai](https://travel.allwomenstalk.com/sights-of-dubai-not-to-be-missed/)
 - [water towns china](https://travel.allwomenstalk.com/ancient-water-towns-near-shanghai/)
-- [waterfalls around the world](https://travel.allwomenstalk.com/awesome-waterfalls-around-the-world/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [7 Magnificent Sights of Madrid ...](https://travel.allwomenstalk.com/magnificent-sights-of-madrid/)
+- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [7 Magnificent Sights of Madrid](https://travel.allwomenstalk.com/magnificent-sights-of-madrid/)
 
 ## Site Information
 

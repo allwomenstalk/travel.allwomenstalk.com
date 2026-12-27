@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do in Montreal This Summer ..."
-description: "Hit up a Terrace; Take a Walk; Get Festive; Go for a Ride; Get High"
+title: "7 Things to do in Montreal This Summer"
+description: "Planning a visit to Montreal anytime soon? Here is Sofia's list of must-dos in Montreal this summer."
 url: "https://travel.allwomenstalk.com/things-to-do-in-montreal-this-summer/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to do in Montreal This Summer ...
+# 7 Things to do in Montreal This Summer
 
 Planning a visit to Montreal anytime soon? Here is Sofia's list of must-dos in Montreal this summer. Thanks Sofia!
 
@@ -44,18 +44,18 @@ Whether you’re looking for an adventure or to simply sightsee, the city’s Eu
 
 ## Related Posts
 
-- [making the most out of summer](https://lifestyle.allwomenstalk.com/wonderful-ways-to-make-the-most-out-of-your-summer/)
-- [beach bag checklist](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
-- [summer birthday themes](https://lifestyle.allwomenstalk.com/ideas-for-summer-party-themes/)
-- [zit greek drink](https://food.allwomenstalk.com/slimming-greek-yogurt-recipes/)
-- [enjoying your summer](https://lifestyle.allwomenstalk.com/ways-working-people-enjoy-summer-that-you-can-try-too/)
 - [get fit for summer](https://fitness.allwomenstalk.com/ways-to-get-fit-this-summer/)
 - [summer party cocktails](https://food.allwomenstalk.com/amazing-summer-cocktails/)
-- [things to do at home in the summer](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home-this-summer/)
-- [affordable summer camps](https://parenting.allwomenstalk.com/cheap-alternatives-to-summer-camp/)
 - [alternatives to internships](https://inspiration.allwomenstalk.com/alternatives-to-an-internship-this-summer/)
-- [7 Cool Things to do in Paris ...](https://travel.allwomenstalk.com/things-to-do-in-paris/)
-- [7 Most Fun Summer Activities ...](https://allwomenstalk.com/7-most-fun-summer-activities/)
+- [beach bag checklist](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
+- [affordable summer camps](https://parenting.allwomenstalk.com/cheap-alternatives-to-summer-camp/)
+- [zit greek drink](https://food.allwomenstalk.com/slimming-greek-yogurt-recipes/)
+- [summer birthday themes](https://lifestyle.allwomenstalk.com/ideas-for-summer-party-themes/)
+- [things to do at home in the summer](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home-this-summer/)
+- [making the most out of summer](https://lifestyle.allwomenstalk.com/wonderful-ways-to-make-the-most-out-of-your-summer/)
+- [enjoying your summer](https://lifestyle.allwomenstalk.com/ways-working-people-enjoy-summer-that-you-can-try-too/)
+- [7 Cool Things to do in Paris](https://travel.allwomenstalk.com/things-to-do-in-paris/)
+- [7 Most Fun Summer Activities](https://allwomenstalk.com/7-most-fun-summer-activities/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Must See Gaudi Buildings in Barcelona ..."
-description: "La Pedrera; Parc Gűell; Casa Vicens; El Drac De Gaudi at Finca Gŭell; Casa Calvet"
+title: "10 Must See Gaudi Buildings in Barcelona"
+description: "There are very few cities in this world that can be defined by a single architect, but Barcelona is one of them."
 url: "https://travel.allwomenstalk.com/must-see-gaudi-buildings-in-barcelona/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 10 Must See Gaudi Buildings in Barcelona ...
+# 10 Must See Gaudi Buildings in Barcelona
 
 There are very few cities in this world that can be defined by a single architect, but Barcelona is one of them. The man behind the most iconic buildings in the Spanish city is Antoni Gaudi, the founder of Catalan Modernism. His highly individual designs are instantly recognizable, drawing on all those things that influenced his creativity including mosaics, ceramics, stained glass, carpentry, and wrought iron work. Whether you’re interested in architecture as a student or just appreciate good, strong design, you can’t really explore and see the best of the Catalan capital without an itinerary that takes in the **best Gaudi buildings in Barcelona**.
 
@@ -72,18 +72,18 @@ Still under construction, the building of this church began in 1892 and is only 
 
 ## Related Posts
 
-- [biggest st patrick's day celebrations in the world](https://travel.allwomenstalk.com/awesome-st-patricks-day-parades-from-around-the-world-to-put-on-your-travel-bucket-list/)
-- [pretty pictures of israel](https://travel.allwomenstalk.com/the-most-beautiful-places-for-selfies-in-israel/)
-- [activities to do in cape town](https://travel.allwomenstalk.com/fun-things-to-do-in-cape-town/)
-- [unique restaurants in the world](https://travel.allwomenstalk.com/most-unique-restaurants-around-the-world-in-remote-places/)
-- [natural wonders](https://travel.allwomenstalk.com/natural-wonders-of-madagascar-for-eco-tourists/)
-- [beautiful destinations in australia](https://travel.allwomenstalk.com/natural-attractions-of-australia/)
 - [los angeles vacation attractions](https://travel.allwomenstalk.com/top-tourist-attractions-in-los-angeles/)
+- [beautiful destinations in australia](https://travel.allwomenstalk.com/natural-attractions-of-australia/)
+- [activities to do in cape town](https://travel.allwomenstalk.com/fun-things-to-do-in-cape-town/)
+- [biggest st patrick's day celebrations in the world](https://travel.allwomenstalk.com/awesome-st-patricks-day-parades-from-around-the-world-to-put-on-your-travel-bucket-list/)
 - [holi outside india](https://travel.allwomenstalk.com/best-places-to-celebrate-holi-outside-india/)
+- [natural wonders](https://travel.allwomenstalk.com/natural-wonders-of-madagascar-for-eco-tourists/)
 - [european travel bucket list](https://travel.allwomenstalk.com/top-places-to-visit-in-europe-that-need-to-be-on-your-travel-bucket-list/)
+- [pretty pictures of israel](https://travel.allwomenstalk.com/the-most-beautiful-places-for-selfies-in-israel/)
 - [what happens on a food tour?](https://food.allwomenstalk.com/what-to-expect-on-a-food-tour/)
-- [8 Places to Visit in Spain ...](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [unique restaurants in the world](https://travel.allwomenstalk.com/most-unique-restaurants-around-the-world-in-remote-places/)
+- [8 Places to Visit in Spain](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
 
 ## Site Information
 

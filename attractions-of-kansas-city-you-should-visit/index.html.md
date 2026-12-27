@@ -1,12 +1,12 @@
 ---
-title: "7 Attractions of Kansas City You Should Visit ..."
-description: "National World War 1 Museum; Union Station/Science City; Steamboat Arabia Museum; Nelson-Atkins Museum of Art; Loose Park"
+title: "7 Attractions of Kansas City You Should Visit"
+description: "After seeing the Wizard of Oz in the movie listings on TV - again - I decided I would look up some of the attractions of Kansas City."
 url: "https://travel.allwomenstalk.com/attractions-of-kansas-city-you-should-visit/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Attractions of Kansas City You Should Visit ...
+# 7 Attractions of Kansas City You Should Visit
 
 After seeing the Wizard of Oz in the movie listings on TV - again - I decided I would look up some of the attractions of Kansas City. Imagine my surprise when I learned that Kansas City was not actually in Kansas, but Missouri! Please forgive my ignorance - I'm British and had made an assumption! Obviously a wrong one. However, I had started so was determined to finish, because I learned it was an interesting place, and that visitors can find plenty of attractions of Kansas City to enjoy. Here are some of them:
 
@@ -56,18 +56,18 @@ There’s definitely places in Kansas City I want to see. What about you?
 
 ## Related Posts
 
-- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
-- [pinspiration grand junction](https://travel.allwomenstalk.com/unforgettable-sights-of-croatia/)
 - [famous arches around the world](https://travel.allwomenstalk.com/places-to-see-monumental-triumphal-arches/)
-- [best art galleries in the world](https://travel.allwomenstalk.com/must-see-art-galleries-around-the-world/)
+- [mykonos things to do](https://travel.allwomenstalk.com/best-things-to-do-in-mykonos/)
+- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
+- [in which african country can you find the acacus mountains?](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
+- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
 - [place to visit in key west](https://travel.allwomenstalk.com/places-to-visit-in-key-west/)
 - [why do people visit new mexico](https://travel.allwomenstalk.com/fabulous-places-to-visit-in-new-mexico/)
-- [what does disneyland do for new years eve](https://travel.allwomenstalk.com/best-places-to-see-new-years-eve-fireworks/)
-- [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
+- [pinspiration grand junction](https://travel.allwomenstalk.com/unforgettable-sights-of-croatia/)
 - [fashion city in the world](https://fashion.allwomenstalk.com/most-fashionable-cities-in-the-world/)
-- [in which african country can you find the acacus m...](https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/)
-- [7 Jaw-Dropping Places to Visit ...](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
-- [7 Cities You Must Visit in the U.S ...](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
+- [best art galleries in the world](https://travel.allwomenstalk.com/must-see-art-galleries-around-the-world/)
+- [7 Jaw-Dropping Places to Visit](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
+- [7 Cities You Must Visit in the U.S](https://allwomenstalk.com/7-cities-you-must-visit-in-the-u-s/)
 
 ## Site Information
 

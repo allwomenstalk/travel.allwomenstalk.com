@@ -1,12 +1,12 @@
 ---
-title: "61 Ancient Ruins around the World ..."
-description: "Colosseum, Rome; Forum, Rome; Hadrian's Villa, Tivoli, Rome; Parthenon, Athens; Theatre of Dionysus, Athens"
+title: "61 Ancient Ruins around the World"
+description: "I'm not ashamed to admit my passion for ancient ruins."
 url: "https://travel.allwomenstalk.com/ancient-ruins-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 61 Ancient Ruins around the World ...
+# 61 Ancient Ruins around the World
 
 I'm not ashamed to admit my passion for ancient ruins. They bring history to life and I love to wonder them imagining what life was like for the people who lived, worked, worshipped and played in them centuries ago. Do you? Let's indulge our mutual love for old stuff starting with a short tour of ancient ruins in Rome, Italy and then we're off around the world..
 
@@ -456,18 +456,18 @@ I wasn't able to capture ruins for every country or all types of ruins there are
 
 ## Related Posts
 
-- [famouse cave](https://travel.allwomenstalk.com/of-the-worlds-amazing-caves-and-caverns/)
-- [nebraska top attractions](https://travel.allwomenstalk.com/top-attractions-of-omaha-the-big-o/)
-- [madagscar characters](https://travel.allwomenstalk.com/sights-of-madagscar-to-wow-you/)
-- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
-- [water towns china](https://travel.allwomenstalk.com/ancient-water-towns-near-shanghai/)
 - [mountain towns colorado](https://travel.allwomenstalk.com/small-and-wonderful-mountain-towns-in-the-western-united-states/)
+- [famouse cave](https://travel.allwomenstalk.com/of-the-worlds-amazing-caves-and-caverns/)
+- [crazy things to do in dubai](https://travel.allwomenstalk.com/sights-of-dubai-not-to-be-missed/)
+- [water towns china](https://travel.allwomenstalk.com/ancient-water-towns-near-shanghai/)
+- [phoenix top tourist attractions](https://travel.allwomenstalk.com/top-attractions-of-phoenix-that-call-you-to-visit-the-valley/)
+- [madagscar characters](https://travel.allwomenstalk.com/sights-of-madagscar-to-wow-you/)
+- [nebraska top attractions](https://travel.allwomenstalk.com/top-attractions-of-omaha-the-big-o/)
 - [echo park craft fair](https://diy.allwomenstalk.com/indie-craft-fairs-every-one-should-go-to/)
 - [where's the harry potter castle](https://travel.allwomenstalk.com/harry-potter-filming-locations-you-can-visit/)
 - [seattle sightseeing](https://travel.allwomenstalk.com/essential-sights-of-seattle-for-every-visitor/)
-- [crazy things to do in dubai](https://travel.allwomenstalk.com/sights-of-dubai-not-to-be-missed/)
-- [10 Places to Visit in the World ...](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
-- [7 Jaw-Dropping Places to Visit ...](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
+- [10 Places to Visit in the World](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
+- [7 Jaw-Dropping Places to Visit](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
 
 ## Site Information
 

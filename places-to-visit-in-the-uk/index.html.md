@@ -1,12 +1,12 @@
 ---
-title: "8 Places to Visit in the UK ..."
-description: "Stonehenge; Dunvegan Castle and Gardens; The Forbidden Corner; Portmeirion; The Giant's Causeway"
+title: "8 Places to Visit in the UK"
+description: "Visiting the United Kingdom is a lifelong dream of mine. There are so many places I want to see and so many things I want to do!"
 url: "https://travel.allwomenstalk.com/places-to-visit-in-the-uk/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 8 Places to Visit in the UK ...
+# 8 Places to Visit in the UK
 
 Visiting the United Kingdom is a lifelong dream of mine. There are so many places I want to see and so many things I want to do! I want to travel all over the UK; there's not a single thing I want to experience. But that does beg the question about all the best places to visit in the UK, which got me to thinking – so naturally I had to put a list together! I hope you enjoy it – and please feel free to add spots onto the itinerary!
 
@@ -48,18 +48,18 @@ Top Photo Credit: [express000](https://www.flickr.com/photos/25653307@N03/329510
 
 ## Related Posts
 
-- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
-- [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
-- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
 - [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [10 Fabulous Festivals Happening in February 2012 ....](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
-- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
+- [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
 - [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [8 Places to Visit in France ...](https://travel.allwomenstalk.com/places-to-visit-in-france/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
+- [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
+- [10 Fabulous Festivals Happening in February 2012](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
+- [8 Places to Visit in France](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
 
 ## Site Information
 

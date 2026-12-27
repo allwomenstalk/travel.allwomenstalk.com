@@ -1,12 +1,12 @@
 ---
-title: "7 Attractions of Bath, the UK's Regency Jewel ..."
-description: "The Royal Crescent; Victoria Park; Roman Bath and Museum; The Canal; Pulteney Weir and Bridge"
+title: "7 Attractions of Bath, the UK's Regency Jewel"
+description: "The attractions of Bath have been calling to visitors for centuries."
 url: "https://travel.allwomenstalk.com/attractions-of-bath-the-uks-regency-jewel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Attractions of Bath, the UK's Regency Jewel ...
+# 7 Attractions of Bath, the UK's Regency Jewel
 
 The attractions of Bath have been calling to visitors for centuries. The Romans took advantage of the thermal waters and built a major public baths, calling the settlement Aquae Sulis. Eventually, Bath became a spa town and enjoyed a majorly rich cultural period during the Regency period, when everyone who was everyone took the waters in the city during “the season.” Today, many of the Roman and Regency features remain among the attractions of Bath, but it is a beautiful city full of sites and interesting things to do.
 
@@ -54,18 +54,18 @@ Bath is a very beautiful city and there’s still an olde worlde feel to it that
 
 ## Related Posts
 
-- [busiest airport world](https://travel.allwomenstalk.com/top-busiest-airports-in-the-world/)
 - [hill towns italy](https://travel.allwomenstalk.com/wonderful-hilltop-towns-in-tuscany/)
-- [prettiest cities to visit](https://travel.allwomenstalk.com/beautiful-cities-everyone-should-visit-at-least-once-in-their-lifetime/)
-- [example of recycling](https://lifestyle.allwomenstalk.com/brilliant-examples-of-recycling-around-the-world/)
-- [antigua new years](https://travel.allwomenstalk.com/wonderful-new-years-eve-celebrations-around-the-world-i-would-love-to-attend/)
 - [denver breakfast restaurant](https://food.allwomenstalk.com/delicious-breakfast-restaurants-in-denver-that-youve-got-to-try/)
-- [christmas cities usa](https://travel.allwomenstalk.com/places-called-christmas-where-santa-doesnt-live/)
-- [out of the ordinary things to do](https://travel.allwomenstalk.com/out-of-the-ordinary-places-to-visit-in-the-united-states/)
+- [prettiest cities to visit](https://travel.allwomenstalk.com/beautiful-cities-everyone-should-visit-at-least-once-in-their-lifetime/)
 - [best children's museum in us](https://travel.allwomenstalk.com/of-the-best-childrens-museums-in-the-united-states/)
+- [christmas cities usa](https://travel.allwomenstalk.com/places-called-christmas-where-santa-doesnt-live/)
+- [example of recycling](https://lifestyle.allwomenstalk.com/brilliant-examples-of-recycling-around-the-world/)
 - [canada vs america differences](https://travel.allwomenstalk.com/differences-between-america-and-canada/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [antigua new years](https://travel.allwomenstalk.com/wonderful-new-years-eve-celebrations-around-the-world-i-would-love-to-attend/)
+- [out of the ordinary things to do](https://travel.allwomenstalk.com/out-of-the-ordinary-places-to-visit-in-the-united-states/)
+- [busiest airport world](https://travel.allwomenstalk.com/top-busiest-airports-in-the-world/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

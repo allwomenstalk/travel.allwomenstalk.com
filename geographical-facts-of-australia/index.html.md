@@ -1,12 +1,12 @@
 ---
-title: "8 Geographical Facts of Australia ..."
-description: "Tallest Mountain in Australia; Longest River in Australia; Biggest Desert in Australia; Largest Islands in Australia; Hottest Place in Australia"
+title: "8 Geographical Facts of Australia"
+description: "When we run through the geographical facts of Australia we’ll enjoy some interesting surprises."
 url: "https://travel.allwomenstalk.com/geographical-facts-of-australia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-10-26"
 ---
 
-# 8 Geographical Facts of Australia ...
+# 8 Geographical Facts of Australia
 
 When we run through the geographical facts of Australia we’ll enjoy some interesting surprises. This amazing place is so far from other continental land masses that it has a mass of unique features both in its topography and wildlife. As well as it charming people who are among the most amiable on earth, the geographical facts of Australia are more than enough reason for travelers to make the trip down under.
 
@@ -46,18 +46,18 @@ So there you have it – some of the interesting geographical facts of Australia
 
 ## Related Posts
 
-- [things to know about massachusetts](https://travel.allwomenstalk.com/fun-facts-about-massachusetts-you-dont-know/)
-- [geographical facts about india](https://travel.allwomenstalk.com/geographical-facts-of-india/)
 - [about the uk](https://travel.allwomenstalk.com/geographical-facts-about-the-uk/)
 - [do pearls hurt oysters](https://jewelry.allwomenstalk.com/amazing-facts-about-pearls/)
-- [what is a fun fact about virginia](https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/)
-- [rose titanic real photo](https://movies.allwomenstalk.com/facts-about-the-movie-titanic-you-didnt-know/)
-- [major geographical features of new zealand](https://travel.allwomenstalk.com/geographical-facts-of-new-zealand/)
-- [highest mountain in brazil](https://travel.allwomenstalk.com/brilliant-facts-about-brazil/)
-- [chinese culture customs](https://travel.allwomenstalk.com/interesting-customs-of-chinese-culture/)
 - [gouffre mirolda](https://travel.allwomenstalk.com/geographical-facts-about-europe/)
-- [7 Facts on the United States ...](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
-- [10 Interesting Geography Facts ...](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [chinese culture customs](https://travel.allwomenstalk.com/interesting-customs-of-chinese-culture/)
+- [highest mountain in brazil](https://travel.allwomenstalk.com/brilliant-facts-about-brazil/)
+- [rose titanic real photo](https://movies.allwomenstalk.com/facts-about-the-movie-titanic-you-didnt-know/)
+- [things to know about massachusetts](https://travel.allwomenstalk.com/fun-facts-about-massachusetts-you-dont-know/)
+- [geographical facts about india](https://travel.allwomenstalk.com/geographical-facts-of-india/)
+- [major geographical features of new zealand](https://travel.allwomenstalk.com/geographical-facts-of-new-zealand/)
+- [what is a fun fact about virginia](https://travel.allwomenstalk.com/cool-fun-facts-about-west-virginia/)
+- [7 Facts on the United States](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
+- [10 Interesting Geography Facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
 
 ## Site Information
 

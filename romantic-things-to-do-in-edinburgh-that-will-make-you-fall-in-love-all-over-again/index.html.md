@@ -1,12 +1,12 @@
 ---
-title: "11 Romantic Things to do in Edinburgh That Will Make You Fall in Love All over Again ..."
-description: "Mary's Milk Bar, the Grassmarket; Walk the Royal Mile; Dine or Stay at the Witchery; Explore Edinburgh Castle; Climb Scott Monument"
+title: "11 Romantic Things to do in Edinburgh That Will Make You Fall in Love All over Again"
+description: "Paris may hold the title of \"City of Love\", but Scotland's capital city has its fair share of delights for lovers of all ages, and you'll find plenty of…"
 url: "https://travel.allwomenstalk.com/romantic-things-to-do-in-edinburgh-that-will-make-you-fall-in-love-all-over-again/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 11 Romantic Things to do in Edinburgh That Will Make You Fall in Love All over Again ...
+# 11 Romantic Things to do in Edinburgh That Will Make You Fall in Love All over Again
 
 Paris may hold the title of "City of Love", but Scotland's capital city has its fair share of delights for lovers of all ages, and you'll find plenty of romantic things to do in Edinburgh. From cozy tea rooms to quaint bars and perfect picnic spots, there are romantic things to do in Edinburgh hiding around every corner of this mysterious, intriguing city! So get ready for some inspiration and make sure you squeeze some of these into your busy schedule next time you visit.
 
@@ -80,18 +80,18 @@ Edinburgh is a city of contrasts, of old and new living side by side. Around eve
 
 ## Related Posts
 
-- [fist bump](https://love.allwomenstalk.com/adorable-types-of-hugs-a-man-can-give/)
+- [boyfriend said i love you](https://love.allwomenstalk.com/ways-guys-say-i-love-you-without-actually-saying-it/)
+- [date ideas for fall](https://love.allwomenstalk.com/wonderful-fall-first-date-ideas-that-will-make-you-fall-in-love/)
 - [romantic mivies](https://movies.allwomenstalk.com/romantic-movie-kisses-that-are-fun-to-reenact/)
-- [strong kiss photo](https://love.allwomenstalk.com/secrets-to-a-great-kiss-that-you-will-thanks-us-for/)
-- [alvarado mevagissey](https://love.allwomenstalk.com/hottest-london-date-ideas-for-your-romantic-city-break/)
+- [last minute at home date ideas](https://love.allwomenstalk.com/fun-last-minute-date-night-ideas-to-try/)
 - [best poetic words](https://love.allwomenstalk.com/romantic-words-to-use-in-your-love-poems/)
 - [dog friendly dates](https://love.allwomenstalk.com/dog-friendly-date-ideas-that-you-will-love/)
+- [alvarado mevagissey](https://love.allwomenstalk.com/hottest-london-date-ideas-for-your-romantic-city-break/)
 - [simple gestures of love](https://love.allwomenstalk.com/simple-yet-meaningful-romantic-gestures-for-your-significant-other/)
-- [date ideas for fall](https://love.allwomenstalk.com/wonderful-fall-first-date-ideas-that-will-make-you-fall-in-love/)
-- [last minute at home date ideas](https://love.allwomenstalk.com/fun-last-minute-date-night-ideas-to-try/)
-- [boyfriend said i love you](https://love.allwomenstalk.com/ways-guys-say-i-love-you-without-actually-saying-it/)
-- [8 Romantic Ideas for Summer Dates ...](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
-- [7 Romantic Winter Date Ideas ...](https://love.allwomenstalk.com/romantic-winter-date-ideas/)
+- [strong kiss photo](https://love.allwomenstalk.com/secrets-to-a-great-kiss-that-you-will-thanks-us-for/)
+- [fist bump](https://love.allwomenstalk.com/adorable-types-of-hugs-a-man-can-give/)
+- [8 Romantic Ideas for Summer Dates](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
+- [7 Romantic Winter Date Ideas](https://love.allwomenstalk.com/romantic-winter-date-ideas/)
 
 ## Site Information
 

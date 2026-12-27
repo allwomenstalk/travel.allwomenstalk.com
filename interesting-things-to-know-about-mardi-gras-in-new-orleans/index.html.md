@@ -1,12 +1,12 @@
 ---
-title: "9 Interesting Things to Know about Mardi Gras in New Orleans ..."
-description: "Where Does Mardi Gras Happen?; Why Throw Beads?; Mardi Gras is Just One Day; Why is It Called Fat Tuesday?; They Don’t Just Toss Beads"
+title: "9 Interesting Things to Know about Mardi Gras in New Orleans"
+description: "New Orleans is a Mardi Gras madhouse."
 url: "https://travel.allwomenstalk.com/interesting-things-to-know-about-mardi-gras-in-new-orleans/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Interesting Things to Know about Mardi Gras in New Orleans ...
+# 9 Interesting Things to Know about Mardi Gras in New Orleans
 
 New Orleans is a Mardi Gras madhouse. If you’re heading down NOLA way for the party of a lifetime, there’s definitely some **things you should know about Mardi Gras**.
 
@@ -50,18 +50,18 @@ Are you heading down NOLA way for Mardi Gras? Can I tag along?
 
 ## Related Posts
 
-- [controversial inventions](https://lifestyle.allwomenstalk.com/controversial-discoveries-of-modern-times/)
-- [paris la maximalist eyeshadow glistening garnet](https://lifestyle.allwomenstalk.com/unusual-facts-about-easter-celebrations-that-will-surprise-you/)
-- [the surface area of pluto is about 16.7 million sq...](https://lifestyle.allwomenstalk.com/facts-that-seem-ridiculous-but-are-actually-true/)
 - [what you need to know about chinese new year](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-chinese-new-year/)
-- [fun with fractals](https://lifestyle.allwomenstalk.com/fascinating-facts-about-fractals/)
+- [controversial inventions](https://lifestyle.allwomenstalk.com/controversial-discoveries-of-modern-times/)
 - [dark web facts](https://lifestyle.allwomenstalk.com/facts-you-didnt-know-about-the-deep-web/)
-- [weird facts about pythagoras](https://lifestyle.allwomenstalk.com/crazy-facts-about-historic-figures-you-will-not-believe-what-happened-to-pythagoras/)
+- [the surface area of pluto is about 16.7 million square kilometers.](https://lifestyle.allwomenstalk.com/facts-that-seem-ridiculous-but-are-actually-true/)
+- [fun with fractals](https://lifestyle.allwomenstalk.com/fascinating-facts-about-fractals/)
 - [lonely facts](https://inspiration.allwomenstalk.com/facts-about-loneliness-that-may-surprise-you/)
 - [myths about easter](https://lifestyle.allwomenstalk.com/wait-till-you-see-these-strange-myths-about-easter/)
 - [strangest things found in space](https://lifestyle.allwomenstalk.com/strangest-things-in-the-universe-that-you-need-to-see-to-believe/)
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [8 Things to See in France ...](https://travel.allwomenstalk.com/things-to-see-in-france/)
+- [weird facts about pythagoras](https://lifestyle.allwomenstalk.com/crazy-facts-about-historic-figures-you-will-not-believe-what-happened-to-pythagoras/)
+- [paris la maximalist eyeshadow glistening garnet](https://lifestyle.allwomenstalk.com/unusual-facts-about-easter-celebrations-that-will-surprise-you/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
+- [8 Things to See in France](https://travel.allwomenstalk.com/things-to-see-in-france/)
 
 ## Site Information
 

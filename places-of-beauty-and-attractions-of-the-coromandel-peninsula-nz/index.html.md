@@ -1,12 +1,12 @@
 ---
-title: "7 Places of Beauty and Attractions of the Coromandel Peninsula, NZ ..."
-description: "Cathedral Cove; Sleeping God Canyon; Miranda Foreshore; The Pinnacles; Rapaura Water Gardens"
+title: "7 Places of Beauty and Attractions of the Coromandel Peninsula, NZ"
+description: "It’s a hard task to single out just a few attractions of the Coromandel Peninsula."
 url: "https://travel.allwomenstalk.com/places-of-beauty-and-attractions-of-the-coromandel-peninsula-nz/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Places of Beauty and Attractions of the Coromandel Peninsula, NZ ...
+# 7 Places of Beauty and Attractions of the Coromandel Peninsula, NZ
 
 It’s a hard task to single out just a few attractions of the Coromandel Peninsula. This area of the New Zealand (in the central north of North Island) is blessed with so much beauty. Come with me on a wee tour of the attractions of the Coromandel Peninsula and see if you agree with me.
 
@@ -56,18 +56,18 @@ There are charming towns dotted around the peninsula as well as camp sites, so y
 
 ## Related Posts
 
-- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [neighborhoods now](https://travel.allwomenstalk.com/made-over-neighborhoods-now-worth-visiting/)
-- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
-- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
-- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
 - [book bench](https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/)
 - [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
+- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
+- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
+- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
-- [7 Main Attractions of the Big Island ...](https://travel.allwomenstalk.com/7-main-attractions-of-the-big-island/)
-- [7 Jaw-Dropping Places to Visit ...](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
+- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [7 Main Attractions of the Big Island](https://travel.allwomenstalk.com/7-main-attractions-of-the-big-island/)
+- [7 Jaw-Dropping Places to Visit](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
 
 ## Site Information
 

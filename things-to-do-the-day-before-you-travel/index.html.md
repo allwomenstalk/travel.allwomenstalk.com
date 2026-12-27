@@ -1,12 +1,12 @@
 ---
-title: "9 Things to do the Day before You Travel ..."
-description: "Check the Weather; Pack and Check; Charge Your Electronics; Download at Home; Call Your Bank"
+title: "9 Things to do the Day before You Travel"
+description: "It’s so very exciting getting ready for a trip or vacation but you really must not forget there is a whole slew of things to do the day before you travel."
 url: "https://travel.allwomenstalk.com/things-to-do-the-day-before-you-travel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Things to do the Day before You Travel ...
+# 9 Things to do the Day before You Travel
 
 It’s so very exciting getting ready for a trip or vacation but you really must not forget there is a whole slew of things to do the day before you travel. This list is essential for organized travelers who don’t want to be rushing around at the last minute trying to think if they have remembered everything. On my actual traveling day, I personally want to look at my packed suitcase and tick the final thing off my to–do list and then just wait for the hours to tick by until it’s time to leave. Here’s my list of the things to do the day before you travel.
 
@@ -50,18 +50,18 @@ You’ll feel so much better once you have completed all these things to do the 
 
 ## Related Posts
 
-- [9 Best Bits of Advice for Surviving Long Bus Trips...](https://travel.allwomenstalk.com/best-bits-of-advice-for-surviving-long-bus-trips/)
-- [7 Rules to Live by when Traveling ...](https://travel.allwomenstalk.com/rules-to-live-by-when-traveling/)
-- [7 Tips for Traveling during Hurricane or Monsoon S...](https://travel.allwomenstalk.com/tips-for-traveling-during-hurricane-or-monsoon-season/)
-- [7 Ways to Get through Long Haul Flights ...](https://travel.allwomenstalk.com/ways-to-get-through-long-haul-flights/)
-- [7 Things to Check about Your Arrival Airport befor...](https://travel.allwomenstalk.com/things-to-check-about-your-arrival-airport-before-you-travel/)
-- [7 Ways to Ensure You Get the Best Seat on the Plan...](https://travel.allwomenstalk.com/ways-to-ensure-you-get-the-best-seat-on-the-plane/)
-- [11 Road Trip Necessities ...](https://travel.allwomenstalk.com/road-trip-necessities/)
-- [9 Top Tips for How to Prepare for Your First Ski V...](https://travel.allwomenstalk.com/top-tips-for-how-to-prepare-for-your-first-ski-vacation/)
-- [7 Top Tips for Seeking out Local Treasures on Your...](https://travel.allwomenstalk.com/top-tips-for-seeking-out-local-treasures-on-your-travels/)
-- [9 Essential Tips for Booking Holiday Flights This ...](https://travel.allwomenstalk.com/essential-tips-for-booking-holiday-flights-this-year/)
-- [7 Tips to Help You Pack for Your Holiday ...](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
-- [7 Travel Tips You Should Know ...](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
+- [9 Best Bits of Advice for Surviving Long Bus Trips](https://travel.allwomenstalk.com/best-bits-of-advice-for-surviving-long-bus-trips/)
+- [7 Ways to Ensure You Get the Best Seat on the Plane](https://travel.allwomenstalk.com/ways-to-ensure-you-get-the-best-seat-on-the-plane/)
+- [9 Top Tips for How to Prepare for Your First Ski Vacation](https://travel.allwomenstalk.com/top-tips-for-how-to-prepare-for-your-first-ski-vacation/)
+- [9 Essential Tips for Booking Holiday Flights This Year](https://travel.allwomenstalk.com/essential-tips-for-booking-holiday-flights-this-year/)
+- [7 Tips for Traveling during Hurricane or Monsoon Season](https://travel.allwomenstalk.com/tips-for-traveling-during-hurricane-or-monsoon-season/)
+- [7 Rules to Live by when Traveling](https://travel.allwomenstalk.com/rules-to-live-by-when-traveling/)
+- [7 Top Tips for Seeking out Local Treasures on Your Travels](https://travel.allwomenstalk.com/top-tips-for-seeking-out-local-treasures-on-your-travels/)
+- [11 Road Trip Necessities](https://travel.allwomenstalk.com/road-trip-necessities/)
+- [7 Ways to Get through Long Haul Flights](https://travel.allwomenstalk.com/ways-to-get-through-long-haul-flights/)
+- [7 Things to Check about Your Arrival Airport before You Travel](https://travel.allwomenstalk.com/things-to-check-about-your-arrival-airport-before-you-travel/)
+- [7 Tips to Help You Pack for Your Holiday](https://travel.allwomenstalk.com/tips-to-help-you-pack-for-your-holiday/)
+- [7 Travel Tips You Should Know](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Best Places for High Tea around the World ..."
-description: "Tiffin Room, Raffles Hotel, Singapore; Eastern & Oriental, Penang, Malaysia; Mount Nelson, Cape Town, South Africa; Claridges, London, UK"
+title: "9 Best Places for High Tea around the World"
+description: "The places for high tea conjure up images of elegant olde worlde dining rooms, palm court orchestras, fine bone china, delicate cucumber sandwiches and…"
 url: "https://travel.allwomenstalk.com/best-places-for-high-tea-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Best Places for High Tea around the World ...
+# 9 Best Places for High Tea around the World
 
 The places for high tea conjure up images of elegant olde worlde dining rooms, palm court orchestras, fine bone china, delicate cucumber sandwiches and petit fours. And, to be honest, nothing has really changed since fashionable ladies used to gather to see and be seen. Some of the best hotels stick to the tradition and not always in countries where there has been a British colonial past. If you want to escape back to a bygone age of sophistication and elegance, maybe one of these places for high tea will suit.
 
@@ -68,18 +68,18 @@ Which of these places for afternoon would you choose?
 
 ## Related Posts
 
-- [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
-- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
-- [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
 - [designer shops in ibiza](https://travel.allwomenstalk.com/unmissable-places-to-go-shopping-in-ibiza/)
-- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
 - [100 things to do before i die](https://travel.allwomenstalk.com/things-to-do-in-uk-before-you-die/)
-- [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
-- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
-- [best ethnic restaurants nyc](https://travel.allwomenstalk.com/best-ethnic-restaurants-in-new-york/)
 - [british stores in america](https://travel.allwomenstalk.com/british-themed-shops-in-the-usa/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [10 Must-Visit Places in England ...](https://travel.allwomenstalk.com/must-visit-places-in-england/)
+- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
+- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
+- [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
+- [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
+- [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
+- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
+- [best ethnic restaurants nyc](https://travel.allwomenstalk.com/best-ethnic-restaurants-in-new-york/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [10 Must-Visit Places in England](https://travel.allwomenstalk.com/must-visit-places-in-england/)
 
 ## Site Information
 

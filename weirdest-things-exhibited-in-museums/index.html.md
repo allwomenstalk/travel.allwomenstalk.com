@@ -1,12 +1,12 @@
 ---
-title: "10 Weirdest Things Exhibited in Museums ..."
-description: "A Slice of Route 66; A Book Bound in Human Skin; Interactive Asylums; The Head Press; The Mechanized Monk"
+title: "10 Weirdest Things Exhibited in Museums"
+description: "If, when thinking about weird artifacts in museums, you’re reminded of an old whale tooth, or maybe an uncommon gun from the 1700s, you might want to…"
 url: "https://travel.allwomenstalk.com/weirdest-things-exhibited-in-museums/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 10 Weirdest Things Exhibited in Museums ...
+# 10 Weirdest Things Exhibited in Museums
 
 If, when thinking about weird artifacts in museums, you’re reminded of an old whale tooth, or maybe an uncommon gun from the 1700s, you might want to revise your definition of “weird”. You can't imagine what strange items are exhibited in some museums – many of which very few people would ever think about preserving! Let's check out a few of the most interesting ones.
 
@@ -81,18 +81,18 @@ Sources:
 
 ## Related Posts
 
-- [important festivals of china](https://travel.allwomenstalk.com/traditional-festivals-in-china/)
+- [little italy providence](https://travel.allwomenstalk.com/places-to-visit-little-italy-in-the-usa/)
+- [columbus ohio things to see](https://travel.allwomenstalk.com/things-to-see-and-do-in-columbus/)
 - [old time spring shops](https://travel.allwomenstalk.com/things-to-see-and-do-in-houston/)
-- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
+- [important festivals of china](https://travel.allwomenstalk.com/traditional-festivals-in-china/)
+- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
 - [cyprus attractions](https://travel.allwomenstalk.com/top-attractions-of-cyprus/)
 - [best gelato in cassis french riviera cote d'azur](https://travel.allwomenstalk.com/provence-bucket-list/)
-- [columbus ohio things to see](https://travel.allwomenstalk.com/things-to-see-and-do-in-columbus/)
-- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
-- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
 - [historical places in peru](https://travel.allwomenstalk.com/sites-of-ancient-ruins-in-peru-other-than-machu-picchu/)
-- [little italy providence](https://travel.allwomenstalk.com/places-to-visit-little-italy-in-the-usa/)
-- [10 Incredibly Obscure but Amazing Places ...](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
-- [8 Bizarre Virtual Museums ...](https://lifestyle.allwomenstalk.com/bizarre-virtual-museums/)
+- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
+- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
+- [10 Incredibly Obscure but Amazing Places](https://travel.allwomenstalk.com/incredibly-obscure-but-amazing-places/)
+- [8 Bizarre Virtual Museums](https://lifestyle.allwomenstalk.com/bizarre-virtual-museums/)
 
 ## Site Information
 

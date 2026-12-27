@@ -1,12 +1,12 @@
 ---
-title: "7 Top Travel Guides Worth Packing ..."
-description: "Fodor’s Travel Guides; Hedonist’s Guide; Footprint Travel Guides; Z-Guides; Rough Guides"
+title: "7 Top Travel Guides Worth Packing"
+description: "You might think that the top travel guides to pack are apps on your smartphone or websites you can look up on your tablet. Wrong!"
 url: "https://travel.allwomenstalk.com/top-travel-guides-worth-packing/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-07-16"
 ---
 
-# 7 Top Travel Guides Worth Packing ...
+# 7 Top Travel Guides Worth Packing
 
 You might think that the top travel guides to pack are apps on your smartphone or websites you can look up on your tablet. Wrong! While those are great, I still love books. There’s still something so special reading about places from a printed page and seeing photographs that have no issues with sizing or resolution – plus you still get more in books than on websites, generally. If you agree and want to know which top travel guides you should be carrying with you on a trip, here we go...
 
@@ -50,18 +50,18 @@ Making your selection of the top travel guides is a fun part of planning your va
 
 ## Related Posts
 
-- [things to pack for a cruise](https://travel.allwomenstalk.com/unusual-items-to-pack-for-a-cruise/)
-- [tips for first cruise](https://travel.allwomenstalk.com/tips-to-know-before-you-take-your-first-cruise/)
-- [what to check on car before long trip](https://travel.allwomenstalk.com/things-to-check-in-your-car-before-a-road-trip/)
-- [things to do when moving to a new country](https://travel.allwomenstalk.com/things-to-take-when-moving-to-a-new-country/)
-- [easy commuting](https://lifestyle.allwomenstalk.com/ways-to-make-commuting-easier/)
-- [traveling with a purpose](https://travel.allwomenstalk.com/ways-to-travel-with-a-purpose/)
-- [how to pass time at an airport](https://travel.allwomenstalk.com/ways-to-pass-time-at-the-airport/)
 - [camper van trip](https://travel.allwomenstalk.com/tips-to-have-an-amazing-camper-van-trip/)
+- [traveling with a purpose](https://travel.allwomenstalk.com/ways-to-travel-with-a-purpose/)
+- [what to check on car before long trip](https://travel.allwomenstalk.com/things-to-check-in-your-car-before-a-road-trip/)
+- [things to pack for a cruise](https://travel.allwomenstalk.com/unusual-items-to-pack-for-a-cruise/)
+- [easy commuting](https://lifestyle.allwomenstalk.com/ways-to-make-commuting-easier/)
+- [tips for first cruise](https://travel.allwomenstalk.com/tips-to-know-before-you-take-your-first-cruise/)
 - [kind of travelers](https://travel.allwomenstalk.com/types-of-travelers-which-kind-are-you/)
 - [make money while on vacation](https://travel.allwomenstalk.com/ways-to-make-money-on-vacation/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [how to pass time at an airport](https://travel.allwomenstalk.com/ways-to-pass-time-at-the-airport/)
+- [things to do when moving to a new country](https://travel.allwomenstalk.com/things-to-take-when-moving-to-a-new-country/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 

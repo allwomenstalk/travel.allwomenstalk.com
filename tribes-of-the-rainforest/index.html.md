@@ -1,12 +1,12 @@
 ---
-title: "7 Tribes of the Rainforest ..."
-description: "The Huli; Yanomami; Cashinahua; Kayapo; Witoto"
+title: "7 Tribes of the Rainforest"
+description: "If you’ve read some of my other recent articles, you’ll know I’ve become just a little bit obsessed with the rainforest lately, and I’ve now moved on to…"
 url: "https://travel.allwomenstalk.com/tribes-of-the-rainforest/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Tribes of the Rainforest ...
+# 7 Tribes of the Rainforest
 
 If you’ve read some of my other recent articles, you’ll know I’ve become just a little bit obsessed with the rainforest lately, and I’ve now moved on to tribes of the rainforest. Because rainforest is found in a number of places, there is more diversity among the people who call the forests home than you might imagine. The tribes of the rainforest are decreasing in number because their habitat is being destroyed. Where they are able to maintain their home, they live life pretty much the same way they have done for centuries. Let’s examine and learn a bit more about some tribes of the rainforest, together, shall we?
 
@@ -58,16 +58,16 @@ It would be so easy to think that all tribes of the rainforest are pretty much t
 
 - [sitcoms from the 1990s](https://movies.allwomenstalk.com/90s-sitcoms-we-need-to-see-make-a-revival/)
 - [sarah hughes skater wedding](https://celebs.allwomenstalk.com/great-olympic-ice-skaters-from-past-olympics/)
-- [tv bromances](https://movies.allwomenstalk.com/tv-bromances-that-i-cant-get-enough-of/)
+- [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
 - [american stereotypes in europe](https://travel.allwomenstalk.com/stereotypes-of-americans-held-by-other-countries/)
+- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
+- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
 - [most famous black scientists](https://lifestyle.allwomenstalk.com/brilliant-black-scientists-to-celebrate/)
 - [outstanding scientists](https://lifestyle.allwomenstalk.com/most-outstanding-scientists-who-have-made-lifesaving-discoveries/)
-- [wales myths and legends](https://lifestyle.allwomenstalk.com/welsh-myths-and-legends-to-rival-hollywood/)
-- [friends rolling stone cover](https://movies.allwomenstalk.com/best-90s-shows-that-i-miss-dearly/)
 - [tlc dating shows](https://movies.allwomenstalk.com/interesting-and-bizarre-shows-on-tlc/)
-- [asiantv only for love](https://movies.allwomenstalk.com/great-asian-tv-shows-you-should-be-watching/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [tv bromances](https://movies.allwomenstalk.com/tv-bromances-that-i-cant-get-enough-of/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
 
 ## Site Information
 

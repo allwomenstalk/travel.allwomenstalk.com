@@ -1,12 +1,12 @@
 ---
-title: "8 Fabulous Places to Spend January 1st ..."
-description: "The Bahamas: Junkanoo; London, UK: New Year's Day Parade; Scheveningen, the Netherlands: New Year's Day Dive"
+title: "8 Fabulous Places to Spend January 1st"
+description: "Would you rather spend January 1st nursing a huge hangover or doing something really fun?"
 url: "https://travel.allwomenstalk.com/fabulous-places-to-spend-january-1st/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Fabulous Places to Spend January 1st ...
+# 8 Fabulous Places to Spend January 1st
 
 Would you rather spend January 1st nursing a huge hangover or doing something really fun? You could of course hit the New Year sales but so many start before Jan 1 these days. TV is boring and often New Year’s Day can be a bit of an anti-climax after all the fun of Christmas and New Year’s Eve. But not if you spend it in one of these places:
 
@@ -63,17 +63,17 @@ What’s on your menu for New Year’s Day?
 ## Related Posts
 
 - [eben ice caves photos](https://travel.allwomenstalk.com/pictures-of-paradise-that-will-give-you-travel-envy/)
-- [exotic islands that start with k](https://travel.allwomenstalk.com/secret-islands-if-you-want-a-really-exotic-destination/)
 - [cheapest skiing in europe](https://travel.allwomenstalk.com/best-budget-ski-destinations-in-europe/)
 - [oldest cities in germany](https://travel.allwomenstalk.com/secret-destinations-youll-really-want-to-visit/)
-- [spring break trips](https://travel.allwomenstalk.com/spring-break-trips-for-fun-loving-girls/)
-- [private meet and greet with disney characters](https://travel.allwomenstalk.com/disney-park-secrets-thatll-make-your-vacation-better-than-ever/)
-- [iceland national motto](https://travel.allwomenstalk.com/destinations-where-the-motto-is-chillax/)
-- [asia travel bucket list](https://travel.allwomenstalk.com/your-ultimate-travel-bucket-list-for-asia/)
 - [national geographic trips](https://travel.allwomenstalk.com/national-geographics-recommended-trips-for/)
 - [nashville lonely planet](https://travel.allwomenstalk.com/which-cities-does-lonely-planet-say-to-visit-in/)
-- [7 Wonderfully Awesome and Fabulous Destinations fo...](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
-- [10 Fantastically Festive Places to Celebrate the N...](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
+- [spring break trips](https://travel.allwomenstalk.com/spring-break-trips-for-fun-loving-girls/)
+- [asia travel bucket list](https://travel.allwomenstalk.com/your-ultimate-travel-bucket-list-for-asia/)
+- [private meet and greet with disney characters](https://travel.allwomenstalk.com/disney-park-secrets-thatll-make-your-vacation-better-than-ever/)
+- [iceland national motto](https://travel.allwomenstalk.com/destinations-where-the-motto-is-chillax/)
+- [exotic islands that start with k](https://travel.allwomenstalk.com/secret-islands-if-you-want-a-really-exotic-destination/)
+- [7 Wonderfully Awesome and Fabulous Destinations for the Winter Holidays](https://travel.allwomenstalk.com/wonderfully-awesome-and-fabulous-destinations-for-the-winter-holidays/)
+- [10 Fantastically Festive Places to Celebrate the New Year](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
 
 ## Site Information
 

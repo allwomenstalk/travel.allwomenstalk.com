@@ -1,9 +1,9 @@
 ---
 title: "What Awaits in the Lavish Cabins of the Orient Express Venezia"
-description: "The Art of Restoration: Bringing History to Life; Dining Like Royalty: A Culinary Experience; Luxurious Comfort: Where Dreams Take Shape"
+description: "Imagine stepping into a world where history whispers through luxurious halls and every corner tells a tale of opulence and intrigue."
 url: "https://travel.allwomenstalk.com/rediscover-luxury-at-orient-express-venezia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-04-02"
 ---
 
 # What Awaits in the Lavish Cabins of the Orient Express Venezia

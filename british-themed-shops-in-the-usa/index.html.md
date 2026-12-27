@@ -1,12 +1,12 @@
 ---
-title: "7 Authentic British Themed Shops in the USA ..."
-description: "Touch of Britain, North Highlands, CA; Mrs Bridges’ Pantry, South Woodstock, Connecticut; London Pride, Largo, Florida"
+title: "7 Authentic British Themed Shops in the USA"
+description: "If you’re an Anglophile, ex-pat or foodie, you’ll be interested in British themed shops in the USA."
 url: "https://travel.allwomenstalk.com/british-themed-shops-in-the-usa/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Authentic British Themed Shops in the USA ...
+# 7 Authentic British Themed Shops in the USA
 
 If you’re an Anglophile, ex-pat or foodie, you’ll be interested in British themed shops in the USA. Selling ranges of goods that are household names in Britain, the products offer either a new experience or a taste of home. If you’re craving some Jacob’s cream crackers, or want to know why Brits swear by Colman’s mustard, or maybe want a Union Jack cushion, check out these British themed shops in the USA.
 
@@ -56,18 +56,18 @@ There are shops in the US selling goods from Britain all over – in fact, every
 
 ## Related Posts
 
-- [lavish locations](https://travel.allwomenstalk.com/of-the-most-lavish-prime-spots-to-visit-in-the-big-bad-world/)
-- [best ethnic restaurants nyc](https://travel.allwomenstalk.com/best-ethnic-restaurants-in-new-york/)
-- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
-- [best places to meet new people](https://lifestyle.allwomenstalk.com/of-the-best-places-to-meet-new-people/)
 - [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
 - [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
 - [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
-- [visiting riga](https://travel.allwomenstalk.com/reasons-to-visit-riga-for-a-true-latvian-experience/)
 - [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
 - [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
-- [7 Amazing Online Vintage Stores ...](https://allwomenstalk.com/7-amazing-online-vintage-stores/)
-- [7 Great Stores for Indie-Look Clothes ...](https://allwomenstalk.com/7-great-stores-for-indie-look-clothes/)
+- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
+- [best ethnic restaurants nyc](https://travel.allwomenstalk.com/best-ethnic-restaurants-in-new-york/)
+- [best places to meet new people](https://lifestyle.allwomenstalk.com/of-the-best-places-to-meet-new-people/)
+- [lavish locations](https://travel.allwomenstalk.com/of-the-most-lavish-prime-spots-to-visit-in-the-big-bad-world/)
+- [visiting riga](https://travel.allwomenstalk.com/reasons-to-visit-riga-for-a-true-latvian-experience/)
+- [7 Amazing Online Vintage Stores](https://allwomenstalk.com/7-amazing-online-vintage-stores/)
+- [7 Great Stores for Indie-Look Clothes](https://allwomenstalk.com/7-great-stores-for-indie-look-clothes/)
 
 ## Site Information
 

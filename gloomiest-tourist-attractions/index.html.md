@@ -1,12 +1,12 @@
 ---
-title: "8 Gloomiest Tourist Attractions ..."
-description: "KGB Museum, Vilnius, Lithuania; Colditz Castle, Leipzig, Germany; Cimetière Du Père-Lachaise, Paris, France; Titan Missile Museum, Sahuarita, Arizona"
+title: "8 Gloomiest Tourist Attractions"
+description: "Popular tourist attractions don’t have to be all nice, pretty, surrounded by palm trees, ancient buildings or hot waitresses serving Pina Coladas."
 url: "https://travel.allwomenstalk.com/gloomiest-tourist-attractions/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 8 Gloomiest Tourist Attractions ...
+# 8 Gloomiest Tourist Attractions
 
 Popular tourist attractions don’t have to be all nice, pretty, surrounded by palm trees, ancient buildings or hot waitresses serving Pina Coladas. Oh, no! Some of them are actually quite scary, maybe even depressing and definitely gloomy. So gloomy, in fact, that they deserve to be mentioned as a part of one special list- list of the gloomiest tourist attraction ever. That’s why I’ve researched a bit and came up with this list of 8 places I consider the gloomiest tourist attractions, so check them out and tell me what do you think about them!
 
@@ -48,18 +48,18 @@ Top Photo Credit: [Phillie Casablanca](https://www.flickr.com/photos/philliecasa
 
 ## Related Posts
 
-- [7 Things to do in NYC ...](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
-- [why visit vienna](https://travel.allwomenstalk.com/enthusiastic-and-convincing-reasons-to-visit-vienna/)
-- [10 Fabulous Festivals Happening in February 2012 ....](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
-- [10 Absolute Musts to do in Spain ...](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
-- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [7 Things to do in NYC](https://travel.allwomenstalk.com/things-to-do-in-nyc/)
 - [athens consignment sale](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
+- [10 Fabulous Festivals Happening in February 2012](https://travel.allwomenstalk.com/fabulous-festivals-happening-in-february/)
+- [7 Tiny Countries](https://travel.allwomenstalk.com/7-tiny-countries/)
+- [10 Top Places for Afternoon Tea in London](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
+- [scenic cable](https://travel.allwomenstalk.com/magnificently-scenic-and-thrilling-cable-car-rides/)
 - [places where they speak french](https://travel.allwomenstalk.com/la-francophonie-countries-where-they-speak-french-as-an-official-language/)
-- [10 Top Places for Afternoon Tea in London ...](https://travel.allwomenstalk.com/top-places-for-afternoon-tea-in-london/)
-- [7 Tiny Countries ...](https://travel.allwomenstalk.com/7-tiny-countries/)
-- [8 Great Road Trip Destinations ...](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
-- [8 Mystical Places ...](https://travel.allwomenstalk.com/8-mystical-places/)
+- [10 Absolute Musts to do in Spain](https://travel.allwomenstalk.com/amazing-things-to-do-in-spain/)
+- [why visit vienna](https://travel.allwomenstalk.com/enthusiastic-and-convincing-reasons-to-visit-vienna/)
+- [8 Great Road Trip Destinations](https://travel.allwomenstalk.com/8-great-road-trip-destinations/)
+- [8 Mystical Places](https://travel.allwomenstalk.com/8-mystical-places/)
 
 ## Site Information
 

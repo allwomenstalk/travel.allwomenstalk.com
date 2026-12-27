@@ -1,12 +1,12 @@
 ---
-title: "7 Types of People You Need to Avoid at the Airport ..."
-description: "The Tipsy Traveler; Free-Range Children; The Gate Guard; The Privileged Peacock; The Shameless Celly"
+title: "7 Types of People You Need to Avoid at the Airport"
+description: "The experience of an airport can be bad enough but if there’s one thing guaranteed to make it worse, it is certain types of people."
 url: "https://travel.allwomenstalk.com/types-of-people-you-need-to-avoid-at-the-airport/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Types of People You Need to Avoid at the Airport ...
+# 7 Types of People You Need to Avoid at the Airport
 
 The experience of an airport can be bad enough but if there’s one thing guaranteed to make it worse, it is certain types of people. An airport is a melting pot so it’s a sure thing there will be personalities that will rub you up the wrong way. Here are 7 types of people you really hope you don’t bump into.
 
@@ -42,18 +42,18 @@ These are my least favorite kinds of people to meet at the airport. What charact
 
 ## Related Posts
 
-- [loreal color riche le stylo eye always pearly](https://love.allwomenstalk.com/things-your-man-should-never-say-to-you/)
-- [goodside grocery](https://food.allwomenstalk.com/heres-what-most-people-do-wrong-at-the-grocery-store/)
-- [loreal paris riche stylo eye pearl](https://inspiration.allwomenstalk.com/things-you-should-never-take-personally/)
-- [Never do These 7 Things when You're Stressed ...](https://inspiration.allwomenstalk.com/never-do-these-things-when-youre-stressed/)
-- [Confidence Checklist - What Confident People Never...](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
 - [never ever emma twitter](https://apps.allwomenstalk.com/here-are-the-things-you-should-never-ever-do-on-twitter/)
-- [You Must Stop Wearing These Things when You Turn 3...](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
-- [What You Should Always do (and Never do) on a Firs...](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
-- [7 Things a Woman Doesn't Need to Be Successful ...](https://inspiration.allwomenstalk.com/things-a-woman-doesnt-need-to-be-successful/)
-- [You'll Lose Friends if You Keep Doing These 7 Thin...](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips for Traveling Safely ...](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
+- [You Must Stop Wearing These Things when You Turn 30](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
+- [Confidence Checklist - What Confident People Never do](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
+- [You'll Lose Friends if You Keep Doing These 7 Things](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
+- [What You Should Always do (and Never do) on a First Date](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
+- [Never do These 7 Things when You're Stressed](https://inspiration.allwomenstalk.com/never-do-these-things-when-youre-stressed/)
+- [7 Things a Woman Doesn't Need to Be Successful](https://inspiration.allwomenstalk.com/things-a-woman-doesnt-need-to-be-successful/)
+- [loreal paris riche stylo eye pearl](https://inspiration.allwomenstalk.com/things-you-should-never-take-personally/)
+- [goodside grocery](https://food.allwomenstalk.com/heres-what-most-people-do-wrong-at-the-grocery-store/)
+- [loreal color riche le stylo eye always pearly](https://love.allwomenstalk.com/things-your-man-should-never-say-to-you/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips for Traveling Safely](https://travel.allwomenstalk.com/tips-for-traveling-safely/)
 
 ## Site Information
 

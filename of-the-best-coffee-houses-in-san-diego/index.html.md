@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best Coffee Houses in San Diego ..."
-description: "Pappalecco Caffé; Extraordinary Desserts; Caffé Calabria; Café Bassam; Pannikin Coffee & Tea"
+title: "7 of the Best Coffee Houses in San Diego"
+description: "If you’re like me, you probably wouldn’t associate San Diego with coffee, but I think that some of the best coffee houses in San Diego are on par with…"
 url: "https://travel.allwomenstalk.com/of-the-best-coffee-houses-in-san-diego/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-31"
 ---
 
-# 7 of the Best Coffee Houses in San Diego ...
+# 7 of the Best Coffee Houses in San Diego
 
 If you’re like me, you probably wouldn’t associate San Diego with coffee, but I think that some of the best coffee houses in San Diego are on par with those found in Seattle, Portland and San Francisco. The selections below roast their own coffees, are independent in that they only have a few locations and their staff members are unpretentious! Should you find yourself on the west coast, I hope you get to sample some of the best coffee houses in San Diego.
 
@@ -59,15 +59,15 @@ Some amazing coffee houses! Have you been to any of these before and are there o
 - [food throwing festivals](https://travel.allwomenstalk.com/best-food-fight-festivals-around-the-world/)
 - [manchester trafford center japanese restaurant](https://travel.allwomenstalk.com/reasons-to-visit-manchester-for-a-taste-of-the-north/)
 - [captains bar shanghai](https://travel.allwomenstalk.com/enviable-rooftop-bars-youve-got-to-visit/)
-- [abraham lincoln thumbs up](https://travel.allwomenstalk.com/places-to-pay-homage-to-abraham-lincoln/)
 - [must see tourist attractions](https://travel.allwomenstalk.com/most-visited-tourist-attractions-in-the-world/)
-- [popular shopping malls](https://travel.allwomenstalk.com/best-shopping-malls-in-america/)
-- [fun company franchise](https://lifestyle.allwomenstalk.com/companies-with-incredibly-fun-offices/)
 - [lesser known museums in london](https://travel.allwomenstalk.com/lesser-known-london-museums-you-must-visit/)
-- [katz deli seattle](https://travel.allwomenstalk.com/of-the-most-delicious-delis-in-america/)
 - [rooftop restaurants in ub city](https://travel.allwomenstalk.com/most-beautiful-rooftop-restaurants-in-the-world/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Best Beaches in the USA ...](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
+- [popular shopping malls](https://travel.allwomenstalk.com/best-shopping-malls-in-america/)
+- [abraham lincoln thumbs up](https://travel.allwomenstalk.com/places-to-pay-homage-to-abraham-lincoln/)
+- [fun company franchise](https://lifestyle.allwomenstalk.com/companies-with-incredibly-fun-offices/)
+- [katz deli seattle](https://travel.allwomenstalk.com/of-the-most-delicious-delis-in-america/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Best Beaches in the USA](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "US Beaches That Allow Alcohol ..."
-description: "Tybee Island, Georgia; Cumberland Island, Georgia; Sunset Beach, Florida; Panama City Beach, Florida; Playalinda Beach, Florida"
+title: "US Beaches That Allow Alcohol"
+description: "Looking for some US beaches that allow alcohol ?"
 url: "https://travel.allwomenstalk.com/us-beaches-that-allow-alcohol/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# US Beaches That Allow Alcohol ...
+# US Beaches That Allow Alcohol
 
 Looking for some **US beaches that allow alcohol**? Whether you are on Spring Break, your honeymoon, or a relaxing vacation, it is nice to know where you can drink legally. Having a margarita at the beach and watching the waves come in is a great way to unwind. There are still some beaches along the East Coast and in Florida where it is legal to consume your favorite alcoholic beverage while enjoying the sand. Here is a list of 14 **US beaches that allow alcohol** that you might want to check out the next time you plan a beach get-away.
 
@@ -96,18 +96,18 @@ Fire Island is an outer barrier island that sits parallel to the shout shore of 
 
 ## Related Posts
 
-- [cute fourth of july hairstyles](https://travel.allwomenstalk.com/best-beach-towns-to-celebrate-4th-of-july/)
-- [expensive hotel suites](https://travel.allwomenstalk.com/the-most-expensive-hotel-suites-in-the-world/)
-- [romantic amsterdam hotels](https://travel.allwomenstalk.com/the-most-romantic-hotels-in-the-world/)
-- [cape town woman](https://travel.allwomenstalk.com/amazing-adventures-in-africa-one-womans-travels-from-cape-town-to-kilimanjaro/)
-- [top island destinations in the world](https://travel.allwomenstalk.com/holidays-in-paradise-top-island-destinations-for/)
-- [france off the beaten track](https://travel.allwomenstalk.com/beautiful-off-the-beaten-track-destinations-in-france/)
 - [safari island lombok](https://travel.allwomenstalk.com/must-do-experiences-in-lombok/)
-- [adventure holiday ideas for couples](https://travel.allwomenstalk.com/adventure-holiday-ideas-for-couples/)
+- [romantic amsterdam hotels](https://travel.allwomenstalk.com/the-most-romantic-hotels-in-the-world/)
+- [cute fourth of july hairstyles](https://travel.allwomenstalk.com/best-beach-towns-to-celebrate-4th-of-july/)
 - [foodie road trips](https://travel.allwomenstalk.com/road-trips-for-food-lovers/)
+- [adventure holiday ideas for couples](https://travel.allwomenstalk.com/adventure-holiday-ideas-for-couples/)
+- [france off the beaten track](https://travel.allwomenstalk.com/beautiful-off-the-beaten-track-destinations-in-france/)
+- [top island destinations in the world](https://travel.allwomenstalk.com/holidays-in-paradise-top-island-destinations-for/)
+- [expensive hotel suites](https://travel.allwomenstalk.com/the-most-expensive-hotel-suites-in-the-world/)
+- [cape town woman](https://travel.allwomenstalk.com/amazing-adventures-in-africa-one-womans-travels-from-cape-town-to-kilimanjaro/)
 - [world top 10 beaches](https://travel.allwomenstalk.com/top-beaches-in-the-world/)
-- [8 Coastal Holiday Destinations ...](https://travel.allwomenstalk.com/coastal-holiday-destinations/)
-- [There is Something about Beach ...](https://allwomenstalk.com/there-is-something-about-beach/)
+- [8 Coastal Holiday Destinations](https://travel.allwomenstalk.com/coastal-holiday-destinations/)
+- [There is Something about Beach](https://allwomenstalk.com/there-is-something-about-beach/)
 
 ## Site Information
 

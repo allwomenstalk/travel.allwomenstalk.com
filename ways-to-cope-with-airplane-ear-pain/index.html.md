@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Cope with Airplane Ear Pain ..."
-description: "Prep Work; Filtered Earplugs; Proactive Rituals; Be Sleepy but Stay Awake; Young Children"
+title: "7 Ways to Cope with Airplane Ear Pain"
+description: "The hassles of airports are bad enough without the uncomfortable pressure that builds inside your ears during airplane flights, also known as ear…"
 url: "https://travel.allwomenstalk.com/ways-to-cope-with-airplane-ear-pain/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Ways to Cope with Airplane Ear Pain ...
+# 7 Ways to Cope with Airplane Ear Pain
 
 The hassles of airports are bad enough without the uncomfortable pressure that builds inside your ears during airplane flights, also known as ear barotrauma. Ear barotrauma occurs when the eustachian tubes get blocked and your body cannot balance the air pressure inside and outside the eardrums. The temporary hearing loss has only one benefit: It comes in handy when you encounter the misfortune of sitting near a nonstop loud talker. Unfortunately for some people, however, ear barotrauma is much more than discomfort; it’s downright painful. Planning ahead is key. There are ways to minimize the effects of airplane ear pain.
 
@@ -48,18 +48,18 @@ _ent.med.nyu.edu_
 
 ## Related Posts
 
-- [uses for tea](https://diy.allwomenstalk.com/interesting-ways-you-can-use-tea/)
-- [exercises to help with period cramps](https://fitness.allwomenstalk.com/the-cure-to-menstrual-cramps-exercises-to-do-during-your-period/)
-- [What Are the Tricks to Avoid Urinary Tract Infecti...](https://health.allwomenstalk.com/what-are-the-tricks-to-avoid-urinary-tract-infections/)
 - [honey for warts](https://health.allwomenstalk.com/homemade-remedies-for-warts/)
-- [overcome jet lag](https://travel.allwomenstalk.com/the-most-natural-ways-to-overcome-jet-lag/)
-- [bearable app](https://health.allwomenstalk.com/that-time-of-the-month-heres-how-to-make-your-period-more-bearable/)
 - [how to properly use vicks](https://diy.allwomenstalk.com/ways-to-use-vicks-vapor-rub/)
-- [how to get rid of red eyes from allergies](https://beauty.allwomenstalk.com/how-to-cure-your-red-eyes-from-allergies/)
 - [combating water retention](https://health.allwomenstalk.com/ways-to-fight-water-retention/)
+- [uses for tea](https://diy.allwomenstalk.com/interesting-ways-you-can-use-tea/)
 - [how to hide a hangover](https://beauty.allwomenstalk.com/got-a-hangover-surefire-ways-to-hide-it/)
-- [8 Tips for Coping with Plane Trips ...](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
-- [7 Tips to Avoid Flight Sickness ...](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
+- [bearable app](https://health.allwomenstalk.com/that-time-of-the-month-heres-how-to-make-your-period-more-bearable/)
+- [exercises to help with period cramps](https://fitness.allwomenstalk.com/the-cure-to-menstrual-cramps-exercises-to-do-during-your-period/)
+- [how to get rid of red eyes from allergies](https://beauty.allwomenstalk.com/how-to-cure-your-red-eyes-from-allergies/)
+- [overcome jet lag](https://travel.allwomenstalk.com/the-most-natural-ways-to-overcome-jet-lag/)
+- [What Are the Tricks to Avoid Urinary Tract Infections?](https://health.allwomenstalk.com/what-are-the-tricks-to-avoid-urinary-tract-infections/)
+- [8 Tips for Coping with Plane Trips](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
+- [7 Tips to Avoid Flight Sickness](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
 
 ## Site Information
 

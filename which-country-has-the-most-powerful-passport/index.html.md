@@ -1,9 +1,9 @@
 ---
 title: "Which Country Has the Most Powerful Passport ?"
-description: "Wondering which country has the most powerful passport ? Passports are tickets to the world and some hold more power than others. According to the 2017 Global…"
+description: "Wondering which country has the most powerful passport ? Passports are tickets to the world and some hold more power than others."
 url: "https://travel.allwomenstalk.com/which-country-has-the-most-powerful-passport/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
 # Which Country Has the Most Powerful Passport ?
@@ -15,15 +15,15 @@ Founded as a British trading colony in the 19th century, Singapore is a bustling
 ## Related Posts
 
 - [questions to help you find your passion](https://inspiration.allwomenstalk.com/questions-to-answer-to-discover-your-passion/)
-- [What Makes 🤔 a Strong Woman ?](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman-2/)
 - [Are You in Love or Just Lust for Your Partner ?](https://love.allwomenstalk.com/are-you-in-love-or-lust/)
-- [Are You in the Know on Teenage Drug Abuse ?](https://parenting.allwomenstalk.com/are-you-clued-up-about-teenage-drug-abuse/)
-- [What Type 🤔 of Guy 🧔 Should You Date This Valent...](https://love.allwomenstalk.com/what-type-of-guy-should-you-date-on-valentines-day/)
-- [paris color stylo smoky eye emerald](https://inspiration.allwomenstalk.com/who-are-we-to-judge/)
-- [What is 🤔 the Mediterranean Diet ?](https://diet.allwomenstalk.com/what-is-the-mediterranean-diet/)
 - [Why 🤔 do Women Fake Orgasms ?](https://love.allwomenstalk.com/why-do-women-fake-orgasms/)
-- [Watch This Video to Find out What Type of Teenager...](https://teen.allwomenstalk.com/what-type-of-teenager-are-you/)
 - [What is 🤔 the Whole30 Diet 🥗?](https://diet.allwomenstalk.com/what-is-the-whole30-diet/)
+- [What is 🤔 the Mediterranean Diet ?](https://diet.allwomenstalk.com/what-is-the-mediterranean-diet/)
+- [Are You in the Know on Teenage Drug Abuse ?](https://parenting.allwomenstalk.com/are-you-clued-up-about-teenage-drug-abuse/)
+- [What Type 🤔 of Guy 🧔 Should You Date This Valentine's Day ?](https://love.allwomenstalk.com/what-type-of-guy-should-you-date-on-valentines-day/)
+- [Watch This Video to Find out What Type of Teenager 🤔 Are You?](https://teen.allwomenstalk.com/what-type-of-teenager-are-you/)
+- [paris color stylo smoky eye emerald](https://inspiration.allwomenstalk.com/who-are-we-to-judge/)
+- [What Makes 🤔 a Strong Woman ?](https://inspiration.allwomenstalk.com/what-makes-a-strong-woman-2/)
 - [Where Have I Been?](https://allwomenstalk.com/where-have-i-been/)
 - [Amsterdam: Who Wants to Be a Millionaire?](https://allwomenstalk.com/amsterdam-who-wants-to-be-a-millionaire/)
 

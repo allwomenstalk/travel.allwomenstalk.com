@@ -1,12 +1,12 @@
 ---
-title: "Vacation Activities That Are Fun and Keep You Fit ..."
-description: "Explore on Foot; Swimming; Beach Volleyball; Paddleboarding; Tai Chi"
+title: "Vacation Activities That Are Fun and Keep You Fit"
+description: "Personally, the idea of exercising on holiday – as in doing a workout – abhors me."
 url: "https://travel.allwomenstalk.com/vacation-activities-that-are-fun-and-keep-you-fit/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Vacation Activities That Are Fun and Keep You Fit ...
+# Vacation Activities That Are Fun and Keep You Fit
 
 Personally, the idea of exercising on holiday – as in doing a workout – abhors me. Vacations are for R&R and not worrying about your weight and fitness routine. However, I do know that some of you will disagree with that. What I’m going to suggest, to help those polar opposites meet in the middle, are fun activities that you can do on vacation that won’t feel remotely like exercise or working yet still have similar benefits. They can be effortlessly incorporated into your vacation and more importantly, you’ll still be having fun.
 
@@ -46,18 +46,18 @@ If you’re anything like me, you can see that keeping fit on vacation doesn’t
 
 ## Related Posts
 
-- [banish boredom](https://lifestyle.allwomenstalk.com/how-to-banish-boredom-when-youre-alone/)
-- [never have i ever questions girls night](https://funny.allwomenstalk.com/the-best-never-have-i-ever-game-questions/)
-- [which of the following statements is not true abou...](https://books.allwomenstalk.com/heres-where-you-can-go-when-tired-of-the-internet/)
-- [fall bucket list for teens](https://lifestyle.allwomenstalk.com/the-ultimate-fall-bucket-list/)
-- [monday.com hacks](https://lifestyle.allwomenstalk.com/hack-your-sunday-for-a-better-week/)
 - [activities to do alone](https://lifestyle.allwomenstalk.com/inspirational-activities-to-do-solo-this-weekend/)
+- [which of the following statements is not true about snacks?a.snacks can be a problem if you choose unhealthy foods, such as chips.b.healthy snacks can be beneficial and can help a person maintain a good weight.c.all snacks should be avoided because they can cause a person to gain weight.d.healthy snacks include fruit, yogurt, or granola bars.](https://books.allwomenstalk.com/heres-where-you-can-go-when-tired-of-the-internet/)
 - [rotten apples cards against humanity](https://funny.allwomenstalk.com/fun-card-games-youve-never-played-before/)
-- [best games for intelligence](https://lifestyle.allwomenstalk.com/fun-games-thatll-make-you-more-intelligent/)
-- [things to do alone when bored](https://lifestyle.allwomenstalk.com/fun-things-to-do-during-your-alone-time/)
 - [best movie dates](https://movies.allwomenstalk.com/best-dates-in-the-movies/)
-- [7 Fun Ways a Busy Mom Can Exercise ...](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
-- [7 Jobs Where You'll Get a Lot of Exercise ...](https://allwomenstalk.com/7-jobs-where-youll-get-a-lot-of-exercise/)
+- [monday.com hacks](https://lifestyle.allwomenstalk.com/hack-your-sunday-for-a-better-week/)
+- [things to do alone when bored](https://lifestyle.allwomenstalk.com/fun-things-to-do-during-your-alone-time/)
+- [never have i ever questions girls night](https://funny.allwomenstalk.com/the-best-never-have-i-ever-game-questions/)
+- [banish boredom](https://lifestyle.allwomenstalk.com/how-to-banish-boredom-when-youre-alone/)
+- [best games for intelligence](https://lifestyle.allwomenstalk.com/fun-games-thatll-make-you-more-intelligent/)
+- [fall bucket list for teens](https://lifestyle.allwomenstalk.com/the-ultimate-fall-bucket-list/)
+- [7 Fun Ways a Busy Mom Can Exercise](https://parenting.allwomenstalk.com/7-fun-ways-a-busy-mom-can-exercise/)
+- [7 Jobs Where You'll Get a Lot of Exercise](https://allwomenstalk.com/7-jobs-where-youll-get-a-lot-of-exercise/)
 
 ## Site Information
 

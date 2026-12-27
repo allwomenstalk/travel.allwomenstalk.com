@@ -1,12 +1,12 @@
 ---
-title: "7 Dog-friendly Stores in Los Angeles ..."
-description: "Bloomingdale’s; Anthropologie; Fashion Island; Origins; Crate and Barrel"
+title: "7 Dog-friendly Stores in Los Angeles"
+description: "If you love spending time with your pooch but want to take the fun out of the dog park, I discovered 7 dog friendly stores in LA where you can shop while…"
 url: "https://travel.allwomenstalk.com/dog-friendly-stores-in-los-angeles/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Dog\-friendly Stores in Los Angeles ...
+# 7 Dog\-friendly Stores in Los Angeles
 
 If you love spending time with your pooch but want to take the fun out of the dog park, I discovered 7 dog friendly stores in LA where you can shop while enjoying the company of your fur baby! Angelenos love their pets and more businesses are making their stores dog-friendly to accommodate those who love spending quality time with their pet! Grab your dog and get ready for a day of shopping and exploring!
 
@@ -47,22 +47,20 @@ The Westfield Century City Mall’s Gap is another one of the dog friendly store
 
 There are lots of dog friendly stores in LA and hopefully the list keeps growing so that your dog can accompany you to run all your errands and get a glimpse of what you do and where you go while she’s waiting at home. Your dog will enjoy visiting these stores that allows dogs which should be a nice change of pace from the pet supply store! Ready, set, shop!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/21929592)
-
 ## Related Posts
 
-- [how to pick a puppy personality](https://lifestyle.allwomenstalk.com/tips-for-picking-the-right-puppy-from-a-litter/)
-- [pet boyfriend](https://love.allwomenstalk.com/ways-to-deal-with-your-boyfriends-pet/)
 - [what to get before adopting a cat](https://lifestyle.allwomenstalk.com/things-to-consider-before-adopting-a-cat/)
-- [unique pets to have](https://lifestyle.allwomenstalk.com/unique-pets-you-can-own/)
-- [small dog breeds](https://lifestyle.allwomenstalk.com/best-small-dog-breeds-for-indoor-pets/)
-- [tips for puppy owners](https://lifestyle.allwomenstalk.com/housetraining-tips-for-first-time-puppy-owners/)
+- [how to pick a puppy personality](https://lifestyle.allwomenstalk.com/tips-for-picking-the-right-puppy-from-a-litter/)
 - [the right dog breed for me](https://lifestyle.allwomenstalk.com/tips-for-selecting-the-right-dog-breed/)
-- [benifits of owning a dog](https://lifestyle.allwomenstalk.com/benefits-of-owning-a-dog/)
-- [internet pets](https://celebs.allwomenstalk.com/famous-internet-animals-we-love/)
+- [tips for puppy owners](https://lifestyle.allwomenstalk.com/housetraining-tips-for-first-time-puppy-owners/)
+- [unique pets to have](https://lifestyle.allwomenstalk.com/unique-pets-you-can-own/)
+- [pet boyfriend](https://love.allwomenstalk.com/ways-to-deal-with-your-boyfriends-pet/)
 - [bringing kittens home](https://lifestyle.allwomenstalk.com/tips-for-bringing-a-new-kitten-home/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Places for Shopping in Athens ...](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
+- [benifits of owning a dog](https://lifestyle.allwomenstalk.com/benefits-of-owning-a-dog/)
+- [small dog breeds](https://lifestyle.allwomenstalk.com/best-small-dog-breeds-for-indoor-pets/)
+- [internet pets](https://celebs.allwomenstalk.com/famous-internet-animals-we-love/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Places for Shopping in Athens](https://travel.allwomenstalk.com/places-for-shopping-in-athens/)
 
 ## Site Information
 

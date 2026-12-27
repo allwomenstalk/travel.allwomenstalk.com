@@ -1,12 +1,12 @@
 ---
-title: "7 Weekend Getaways from NYC ..."
-description: "New Paltz, NY; Montauk, NY; Sea Bright, NJ; Philadelphia, PA; The Berkshires, MA"
+title: "7 Weekend Getaways from NYC"
+description: "If you read the title of this post and said “’weekend getaways FROM NYC? ’”, allow me to explain."
 url: "https://travel.allwomenstalk.com/weekend-getaways-from-nyc/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Weekend Getaways from NYC ...
+# 7 Weekend Getaways from NYC
 
 If you read the title of this post and said “’weekend getaways FROM NYC? What?!’”, allow me to explain. New York City is definitely a beautiful and stunning city, but if you live there, sometimes a weekend escape is desperately needed. As a native suburbanite, I often find myself longing for some greenery and fresh air while living in the city. As glamorous as NYC is, sometimes the chaos, rude people, and well, filth, is just too much. I’ve compiled a list of some of the best weekend getaways from NYC to give you some serious R&R and help recharge your battery:
 
@@ -56,18 +56,18 @@ We get that New York’s the city that never sleeps, but sometimes all you want 
 
 ## Related Posts
 
-- [alaska postcards](https://travel.allwomenstalk.com/postcards-from-alaska-youd-love-to-receive/)
-- [romantic train journeys](https://travel.allwomenstalk.com/beautifully-romantic-train-journeys/)
-- [9 Less Traditional Destinations to Explore This Ch...](https://travel.allwomenstalk.com/less-traditional-destinations-to-explore-this-christmas/)
-- [best ski resorts in iceland](https://travel.allwomenstalk.com/ski-resorts-to-inspire-your-winter-travel-plans/)
-- [tropical views](https://travel.allwomenstalk.com/views-of-tropical-islands-that-youll-never-forget/)
-- [romantic new year's eve destinations usa](https://travel.allwomenstalk.com/romantic-places-to-see-in-the-new-year/)
-- [mediterranean destinations](https://travel.allwomenstalk.com/mediterranean-destinations-to-consider-for-next-years-vacation/)
 - [uk holiday destinations for couples](https://travel.allwomenstalk.com/hidden-holiday-destinations-in-the-uk/)
-- [Are You Brave Enough to Visit the Deadliest Touris...](https://travel.allwomenstalk.com/of-the-deadliest-tourist-destinations-in-the-world/)
+- [tropical views](https://travel.allwomenstalk.com/views-of-tropical-islands-that-youll-never-forget/)
+- [romantic train journeys](https://travel.allwomenstalk.com/beautifully-romantic-train-journeys/)
+- [alaska postcards](https://travel.allwomenstalk.com/postcards-from-alaska-youd-love-to-receive/)
+- [mediterranean destinations](https://travel.allwomenstalk.com/mediterranean-destinations-to-consider-for-next-years-vacation/)
+- [best ski resorts in iceland](https://travel.allwomenstalk.com/ski-resorts-to-inspire-your-winter-travel-plans/)
 - [well deserved vacations](https://travel.allwomenstalk.com/christmas-destinations-for-a-well-deserved-vacation/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
+- [9 Less Traditional Destinations to Explore This Christmas](https://travel.allwomenstalk.com/less-traditional-destinations-to-explore-this-christmas/)
+- [romantic new year's eve destinations usa](https://travel.allwomenstalk.com/romantic-places-to-see-in-the-new-year/)
+- [Are You Brave Enough to Visit the Deadliest Tourist Destinations in the World?](https://travel.allwomenstalk.com/of-the-deadliest-tourist-destinations-in-the-world/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [Top 7 Vacation Spots](https://travel.allwomenstalk.com/top-7-vacation-spots/)
 
 ## Site Information
 

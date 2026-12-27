@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Should Know about InterRailing ..."
-description: "Where Can You Travel to?; Who is the Pass for?; What Are the Types of Passes Available?; Do They Offer 1st Class, or Student Fare?; Reservations"
+title: "9 Things You Should Know about InterRailing"
+description: "When I was in my teens, one of the popular ways to take a holiday was InterRailing."
 url: "https://travel.allwomenstalk.com/things-you-should-know-about-interrailing/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 9 Things You Should Know about InterRailing ...
+# 9 Things You Should Know about InterRailing
 
 When I was in my teens, one of the popular ways to take a holiday was InterRailing. Back in the 70s and 80s, the gap year wasn’t as common or popular as today, but many students and young adults spent their summer holidays InterRailing around Europe. For the uninitiated, InterRailing is basically travelling on a rail pass that allows you to hop on and off trains, as you like, all over Europe. Even though it as waned in popularity, it is still an amazing way to travel and one of the cheapest, so read on to learn more and I may have just helped you decide on your next travel adventure.
 
@@ -58,18 +58,18 @@ Resources
 
 ## Related Posts
 
-- [what to check on car before long trip](https://travel.allwomenstalk.com/things-to-check-in-your-car-before-a-road-trip/)
-- [leaving the house](https://lifestyle.allwomenstalk.com/things-to-check-before-leaving-the-house/)
-- [how to pack quickly for a trip](https://travel.allwomenstalk.com/easy-tips-for-packing-in-a-hurry/)
-- [camper van trip](https://travel.allwomenstalk.com/tips-to-have-an-amazing-camper-van-trip/)
 - [momentous sleep pack](https://teen.allwomenstalk.com/quick-tips-to-follow-for-your-senior-trip/)
-- [easy commuting](https://lifestyle.allwomenstalk.com/ways-to-make-commuting-easier/)
-- [things to pack for a cruise](https://travel.allwomenstalk.com/unusual-items-to-pack-for-a-cruise/)
-- [traveling with a purpose](https://travel.allwomenstalk.com/ways-to-travel-with-a-purpose/)
+- [leaving the house](https://lifestyle.allwomenstalk.com/things-to-check-before-leaving-the-house/)
 - [volunteer programs that pay for travel](https://travel.allwomenstalk.com/volunteer-programs-for-budget-travelers/)
+- [how to pack quickly for a trip](https://travel.allwomenstalk.com/easy-tips-for-packing-in-a-hurry/)
 - [hedonists guide](https://travel.allwomenstalk.com/top-travel-guides-worth-packing/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [camper van trip](https://travel.allwomenstalk.com/tips-to-have-an-amazing-camper-van-trip/)
+- [traveling with a purpose](https://travel.allwomenstalk.com/ways-to-travel-with-a-purpose/)
+- [what to check on car before long trip](https://travel.allwomenstalk.com/things-to-check-in-your-car-before-a-road-trip/)
+- [things to pack for a cruise](https://travel.allwomenstalk.com/unusual-items-to-pack-for-a-cruise/)
+- [easy commuting](https://lifestyle.allwomenstalk.com/ways-to-make-commuting-easier/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 

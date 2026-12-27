@@ -1,12 +1,12 @@
 ---
-title: "10 Famous British Pubs ..."
-description: "Ye Olde Trip to Jerusalem, Nottingham; Spaniards Inn, Hampstead, London; The Eagle, Cambridge; The Skirrid Mountain Inn, Llanfihangel Crucorney, Wales"
+title: "10 Famous British Pubs"
+description: "The word Pub seems to be synonymous with drinking establishments of the UK and Ireland."
 url: "https://travel.allwomenstalk.com/10-famous-british-pubs/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-04-13"
 ---
 
-# 10 Famous British Pubs ...
+# 10 Famous British Pubs
 
 The word Pub seems to be synonymous with drinking establishments of the UK and Ireland. Most other countries tend to call them bars, other than perhaps Australia, and if you do find a pub outside GB/Eire it’s most likely been modelled on our country’s examples anyway. The village pub is usually the heart of every rural community and even in the largest towns and cities there is a regular clientele that claims a particular pub to be their “local”. With being such a focal point of the social life of GB/Eire for hundreds of years it’s no surprise that many an event is associated with them and here are 10 famous British pubs.
 
@@ -56,18 +56,18 @@ I hope you all get to experience a glass of traditional ale by a traditional hea
 
 ## Related Posts
 
+- [8 Places to Visit in Spain](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
+- [8 over-rated Tourist Places](https://travel.allwomenstalk.com/over-rated-tourist-places/)
+- [10 Fantastically Festive Places to Celebrate the New Year](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
 - [best cities for runners](https://travel.allwomenstalk.com/amazing-cities-a-runners-paradise/)
-- [10 Fantastically Festive Places to Celebrate the N...](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
-- [8 Things to See in Paris ...](https://travel.allwomenstalk.com/things-to-see-in-paris/)
-- [8 over-rated Tourist Places ...](https://travel.allwomenstalk.com/over-rated-tourist-places/)
-- [8 Places to Visit in Spain ...](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
-- [9 European Cities Not to Miss ...](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
-- [theme parks in cape town](https://travel.allwomenstalk.com/best-theme-parks-from-around-the-world/)
 - [top 10 skylines in the us](https://travel.allwomenstalk.com/best-city-skylines-in-the-world/)
-- [7 Amazing Things to See in Rome ...](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [8 Essentially English Pubs ...](https://travel.allwomenstalk.com/essentially-english-pubs/)
+- [7 Amazing Things to See in Rome](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
+- [8 Things to See in Paris](https://travel.allwomenstalk.com/things-to-see-in-paris/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [9 European Cities Not to Miss](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
+- [theme parks in cape town](https://travel.allwomenstalk.com/best-theme-parks-from-around-the-world/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [8 Essentially English Pubs](https://travel.allwomenstalk.com/essentially-english-pubs/)
 
 ## Site Information
 

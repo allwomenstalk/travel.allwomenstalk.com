@@ -1,12 +1,12 @@
 ---
-title: "7 Travel Pioneers Who Deserve Our Admiration and Thanks ..."
-description: "Thomas Cook; Orville and Wilbur Wright; Karl Baedeker; Marco Polo; Jacques Cousteau"
+title: "7 Travel Pioneers Who Deserve Our Admiration and Thanks"
+description: "When we go on a trip these days, we take so much for granted and most of us probably never give any thought to the travel pioneers who paved the way…"
 url: "https://travel.allwomenstalk.com/travel-pioneers-who-deserve-our-admiration-and-thanks/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Travel Pioneers Who Deserve Our Admiration and Thanks ...
+# 7 Travel Pioneers Who Deserve Our Admiration and Thanks
 
 When we go on a trip these days, we take so much for granted and most of us probably never give any thought to the travel pioneers who paved the way, making it possible for us to reach all corners of the globe. Travel pioneers gave us ways to travel, made travel easier and opened up the world so that pretty much anywhere is accessible. Here are 7 pioneers of travel I am grateful to:
 
@@ -42,18 +42,18 @@ As a passionate traveler, these travel pioneers are among my list of heroes. Who
 
 ## Related Posts
 
+- [7 Places to Go in Vietnam to Really Get to Know the Country](https://travel.allwomenstalk.com/places-to-go-in-vietnam-to-really-get-to-know-the-country/)
+- [7 Super Soul-Lifting Reasons to Visit Seoul](https://travel.allwomenstalk.com/super-soul-lifting-reasons-to-visit-seoul/)
+- [7 Travel Traditions in Danger of Being Lost or Forgotten](https://travel.allwomenstalk.com/travel-traditions-in-danger-of-being-lost-or-forgotten/)
+- [9 Attractions of Philadelphia to Relive the History of a Nation](https://travel.allwomenstalk.com/attractions-of-philadelphia-to-relive-the-history-of-a-nation/)
 - [bosawas biosphere reserve](https://travel.allwomenstalk.com/simply-brilliant-things-to-do-in-nicaragua/)
-- [7 Travel Traditions in Danger of Being Lost or For...](https://travel.allwomenstalk.com/travel-traditions-in-danger-of-being-lost-or-forgotten/)
-- [7 Super Soul-Lifting Reasons to Visit Seoul ...](https://travel.allwomenstalk.com/super-soul-lifting-reasons-to-visit-seoul/)
-- [7 Fantastic Cities to Visit for Your Next Road Tri...](https://travel.allwomenstalk.com/fantastic-cities-to-visit-if-you-love-food-for-your-next-road-trip/)
-- [9 Fun Attractions in France That Will Blow Your Mi...](https://travel.allwomenstalk.com/fun-attractions-in-france-that-will-blow-your-mind/)
-- [7 Places to Go in Vietnam to Really Get to Know th...](https://travel.allwomenstalk.com/places-to-go-in-vietnam-to-really-get-to-know-the-country/)
-- [7 MARVELOUS and Magical Things to do in Madeira .....](https://travel.allwomenstalk.com/marvelous-and-magical-things-to-do-in-madeira/)
-- [9 Attractions of Philadelphia to Relive the Histor...](https://travel.allwomenstalk.com/attractions-of-philadelphia-to-relive-the-history-of-a-nation/)
-- [7 Stunning Natural Attractions of India to Stir Yo...](https://travel.allwomenstalk.com/stunning-natural-attractions-of-india-to-stir-your-soul/)
-- [9 Most Visited Countries According to the World To...](https://travel.allwomenstalk.com/most-visited-countries-according-to-the-world-tourist-organization/)
-- [7 Cameras to Love ...](https://lifestyle.allwomenstalk.com/cameras-to-love/)
-- [14 Modern Inventions That You Shouldn't Take for G...](https://allwomenstalk.com/14-modern-inventions-that-you-shouldnt-take-for-granted/)
+- [7 Stunning Natural Attractions of India to Stir Your Soul](https://travel.allwomenstalk.com/stunning-natural-attractions-of-india-to-stir-your-soul/)
+- [9 Fun Attractions in France That Will Blow Your Mind](https://travel.allwomenstalk.com/fun-attractions-in-france-that-will-blow-your-mind/)
+- [7 MARVELOUS and Magical Things to do in Madeira](https://travel.allwomenstalk.com/marvelous-and-magical-things-to-do-in-madeira/)
+- [9 Most Visited Countries According to the World Tourist Organization](https://travel.allwomenstalk.com/most-visited-countries-according-to-the-world-tourist-organization/)
+- [7 Fantastic Cities to Visit for Your Next Road Trip if You Love Food](https://travel.allwomenstalk.com/fantastic-cities-to-visit-if-you-love-food-for-your-next-road-trip/)
+- [7 Cameras to Love](https://lifestyle.allwomenstalk.com/cameras-to-love/)
+- [14 Modern Inventions That You Shouldn't Take for Granted](https://allwomenstalk.com/14-modern-inventions-that-you-shouldnt-take-for-granted/)
 
 ## Site Information
 

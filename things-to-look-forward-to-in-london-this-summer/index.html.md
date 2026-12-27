@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Look Forward to in London This Summer ..."
-description: "London in the Sunshine; London Fashion in the '80s; The Chelsea Flower Show; Field Day; Canal Way Cavalcade"
+title: "7 Things to Look Forward to in London This Summer"
+description: "Today is officially the beginning of British summertime, and it's time to start thinking about things to look forward to in London this summer."
 url: "https://travel.allwomenstalk.com/things-to-look-forward-to-in-london-this-summer/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Look Forward to in London This Summer ...
+# 7 Things to Look Forward to in London This Summer
 
 Today is officially the beginning of British summertime, and it's time to start thinking about things to look forward to in London this summer. It might still be snowing outside, there may still be ice on our cars in the morning, but it's time to gird our loins and brave the outside world anyway. So, in the great spirit of British fortitude, here are the some of the things to look forward to in London this summer.
 
@@ -42,18 +42,18 @@ Of course, one of the best things about visiting London in the summer is how eas
 
 ## Related Posts
 
-- [montreal summer](https://travel.allwomenstalk.com/things-to-do-in-montreal-this-summer/)
-- [zit greek drink](https://food.allwomenstalk.com/slimming-greek-yogurt-recipes/)
 - [what fruit and vegetables are in season right now](https://food.allwomenstalk.com/best-spring-seasonal-fruits/)
 - [best summer activity](https://lifestyle.allwomenstalk.com/must-do-summer-activities/)
-- [beach bag checklist](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
-- [affordable summer camps](https://parenting.allwomenstalk.com/cheap-alternatives-to-summer-camp/)
-- [get fit for summer](https://fitness.allwomenstalk.com/ways-to-get-fit-this-summer/)
 - [whats summer fling](https://love.allwomenstalk.com/facts-about-summer-flings/)
+- [montreal summer](https://travel.allwomenstalk.com/things-to-do-in-montreal-this-summer/)
+- [get fit for summer](https://fitness.allwomenstalk.com/ways-to-get-fit-this-summer/)
 - [summer party cocktails](https://food.allwomenstalk.com/amazing-summer-cocktails/)
 - [alternatives to internships](https://inspiration.allwomenstalk.com/alternatives-to-an-internship-this-summer/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
-- [10 Places to Visit in the U.K ...](https://allwomenstalk.com/10-places-to-visit-in-the-u-k/)
+- [beach bag checklist](https://lifestyle.allwomenstalk.com/essentials-for-your-beach-bag/)
+- [affordable summer camps](https://parenting.allwomenstalk.com/cheap-alternatives-to-summer-camp/)
+- [zit greek drink](https://food.allwomenstalk.com/slimming-greek-yogurt-recipes/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [10 Places to Visit in the U.K](https://allwomenstalk.com/10-places-to-visit-in-the-u-k/)
 
 ## Site Information
 

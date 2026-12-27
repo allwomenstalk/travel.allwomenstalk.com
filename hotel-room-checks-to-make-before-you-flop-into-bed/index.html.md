@@ -1,12 +1,12 @@
 ---
-title: "7 Hotel Room Checks to Make before You Flop into Bed ..."
-description: "Check Your Climate Control; Examine Your Room for Bedbugs!; Check the Alarm Clock in Your Room; Ensure Everything is Sanitary; Inspect Your Bedspread"
+title: "7 Hotel Room Checks to Make before You Flop into Bed"
+description: "No matter what standard or star rating you’ve booked into, there are some hotel room checks to make when you first enter."
 url: "https://travel.allwomenstalk.com/hotel-room-checks-to-make-before-you-flop-into-bed/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Hotel Room Checks to Make before You Flop into Bed ...
+# 7 Hotel Room Checks to Make before You Flop into Bed
 
 No matter what standard or star rating you’ve booked into, there are some hotel room checks to make when you first enter. You’ve endured a long flight, the transfer from the airport took ages, and your comfortable shoes are starting to pinch. All you want is a warm shower or to flop into bed. No matter how jaded you’re feeling, spend a few minutes carrying out some simple hotel room checks for your sanity and safety. If you find anything wrong, it is so much easier to ask for a new room before you’ve unpacked and settled in.
 
@@ -42,18 +42,18 @@ I have a very laissez-faire attitude and very few things bother me, but I do car
 
 ## Related Posts
 
+- [7 Ways to Be Safer Anywhere You Go](https://health.allwomenstalk.com/ways-to-be-safer-anywhere-you-go/)
+- [7 Tips for Dealing with Flight Delays and Cancellations](https://travel.allwomenstalk.com/tips-for-dealing-with-flight-delays-and-cancellations/)
 - [hotel travel tips](https://travel.allwomenstalk.com/best-hotel-tips-for-family-travel/)
-- [7 Tips to Make Your Disneyland Trip More Enjoyable...](https://travel.allwomenstalk.com/tips-to-make-your-disneyland-trip-more-enjoyable/)
-- [7 Carry-on Essentials for a Stress Free Flight ...](https://travel.allwomenstalk.com/carry-on-essentials-for-a-stress-free-flight/)
-- [7 Ways to Be Safer Anywhere You Go ...](https://health.allwomenstalk.com/ways-to-be-safer-anywhere-you-go/)
-- [7 Essential Items You Should Take on a Hike ...](https://travel.allwomenstalk.com/essential-items-you-should-take-on-a-hike/)
-- [7 Budget Backpacking Tips for First Time Backpacke...](https://travel.allwomenstalk.com/budget-backpacking-tips-for-first-time-backpackers/)
-- [7 Top Travel Tips for Disabled Travelers ...](https://travel.allwomenstalk.com/top-travel-tips-for-disabled-travelers/)
-- [7 Things to Know about a Working Holiday in Austra...](https://travel.allwomenstalk.com/things-to-know-about-a-working-holiday-in-australia/)
-- [7 Tips for Dealing with Flight Delays and Cancella...](https://travel.allwomenstalk.com/tips-for-dealing-with-flight-delays-and-cancellations/)
-- [7 Tips for Flying with Babies ...](https://parenting.allwomenstalk.com/tips-for-flying-with-babies/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips for Getting a Great Hotel Deal ...](https://travel.allwomenstalk.com/tips-gor-getting-a-great-hotel-deal/)
+- [7 Things to Know about a Working Holiday in Australia](https://travel.allwomenstalk.com/things-to-know-about-a-working-holiday-in-australia/)
+- [7 Budget Backpacking Tips for First Time Backpackers](https://travel.allwomenstalk.com/budget-backpacking-tips-for-first-time-backpackers/)
+- [7 Tips for Flying with Babies](https://parenting.allwomenstalk.com/tips-for-flying-with-babies/)
+- [7 Tips to Make Your Disneyland Trip More Enjoyable](https://travel.allwomenstalk.com/tips-to-make-your-disneyland-trip-more-enjoyable/)
+- [7 Top Travel Tips for Disabled Travelers](https://travel.allwomenstalk.com/top-travel-tips-for-disabled-travelers/)
+- [7 Essential Items You Should Take on a Hike](https://travel.allwomenstalk.com/essential-items-you-should-take-on-a-hike/)
+- [7 Carry-on Essentials for a Stress Free Flight](https://travel.allwomenstalk.com/carry-on-essentials-for-a-stress-free-flight/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips for Getting a Great Hotel Deal](https://travel.allwomenstalk.com/tips-gor-getting-a-great-hotel-deal/)
 
 ## Site Information
 

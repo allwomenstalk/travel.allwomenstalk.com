@@ -1,12 +1,12 @@
 ---
-title: "8 UK Cities to Visit besides London ..."
-description: "Edinburgh; Oxford; Belfast; Cardiff; Bath"
+title: "8 UK Cities to Visit besides London"
+description: "No-one would disagree that London is a fabulous place, but there are other UK cities to visit that offer a fabulous experience."
 url: "https://travel.allwomenstalk.com/uk-cities-to-visit-besides-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 UK Cities to Visit besides London ...
+# 8 UK Cities to Visit besides London
 
 No-one would disagree that London is a fabulous place, but there are other UK cities to visit that offer a fabulous experience. Whilst not having the sheer quantity of attractions or the pomp and circumstance of London, all UK cities are full of character, history and tons of things to see and do. Out of the 66 there are, here are my suggestions for UK cities that should be on a travel itinerary.
 
@@ -62,18 +62,18 @@ Any Brits reading this will ask how come I’ve included Manchester but not Live
 
 ## Related Posts
 
-- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
-- [portland oregon sights](https://travel.allwomenstalk.com/sights-to-see-in-portland/)
-- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
-- [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
-- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
-- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [chile things](https://travel.allwomenstalk.com/brilliant-things-to-do-in-chile/)
+- [portland oregon sights](https://travel.allwomenstalk.com/sights-to-see-in-portland/)
 - [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
+- [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
 - [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
 - [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
-- [8 US Cities I'd like to Visit ...](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
+- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
+- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
+- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
+- [8 US Cities I'd like to Visit](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
 
 ## Site Information
 

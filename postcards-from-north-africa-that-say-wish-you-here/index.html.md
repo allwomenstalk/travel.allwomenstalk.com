@@ -1,12 +1,12 @@
 ---
-title: "50 Postcards from North Africa That Say Wish You Here ..."
-description: "Sahara Desert; Sidi Bou Saïd, Tunisia; Hoggar Mountains, Algeria; Colors of Tunisia; Bab El Bahr, Tunis, Tunisia"
+title: "50 Postcards from North Africa That Say Wish You Here"
+description: "Oh so many fabulous sights of North Africa ... where to start?"
 url: "https://travel.allwomenstalk.com/postcards-from-north-africa-that-say-wish-you-here/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 50 Postcards from North Africa That Say Wish You Here ...
+# 50 Postcards from North Africa That Say Wish You Here
 
 Oh so many fabulous sights of North Africa ... where to start? And for the purpose of this article North Africa means Algeria, Libya, Tunisia, Morocco and Western Sahara. Let's take a whirlwind tour of just some of the most magnificent, wonderful and splendid sights of North Africa.
 
@@ -349,17 +349,17 @@ I'm sorry to stop it there. I'd love to share so many other sights of North Afri
 ## Related Posts
 
 - [marseille attraction](https://travel.allwomenstalk.com/top-attractions-of-marseille/)
-- [taurid meteor shower](https://travel.allwomenstalk.com/stargazing-events-happening-in/)
 - [place to visit in key west](https://travel.allwomenstalk.com/places-to-visit-in-key-west/)
-- [best art galleries in the world](https://travel.allwomenstalk.com/must-see-art-galleries-around-the-world/)
 - [why do people visit new mexico](https://travel.allwomenstalk.com/fabulous-places-to-visit-in-new-mexico/)
-- [unexplored land](https://travel.allwomenstalk.com/least-explored-places-on-earth/)
 - [pinspiration grand junction](https://travel.allwomenstalk.com/unforgettable-sights-of-croatia/)
-- [weirdest thing in the world](https://travel.allwomenstalk.com/weirdest-things-exhibited-in-museums/)
-- [norway images](https://travel.allwomenstalk.com/pictures-that-prove-norway-really-is-nirvana/)
 - [fashion city in the world](https://fashion.allwomenstalk.com/most-fashionable-cities-in-the-world/)
-- [7 Unique Souvenirs to Get Abroad ...](https://travel.allwomenstalk.com/unique-souvenirs-to-get-abroad/)
-- [50 Most Visited Tourist Attractions in the World ....](https://travel.allwomenstalk.com/most-visited-tourist-attractions-in-the-world/)
+- [best art galleries in the world](https://travel.allwomenstalk.com/must-see-art-galleries-around-the-world/)
+- [norway images](https://travel.allwomenstalk.com/pictures-that-prove-norway-really-is-nirvana/)
+- [taurid meteor shower](https://travel.allwomenstalk.com/stargazing-events-happening-in/)
+- [unexplored land](https://travel.allwomenstalk.com/least-explored-places-on-earth/)
+- [weirdest thing in the world](https://travel.allwomenstalk.com/weirdest-things-exhibited-in-museums/)
+- [7 Unique Souvenirs to Get Abroad](https://travel.allwomenstalk.com/unique-souvenirs-to-get-abroad/)
+- [50 Most Visited Tourist Attractions in the World](https://travel.allwomenstalk.com/most-visited-tourist-attractions-in-the-world/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Manmade Ancient Wonders of Asia ..."
-description: "Banaue Rice Terraces, the Philippines; Taj Mahal, India; Angkor Wat, Cambodia; Potala Palace, Tibet; Borobudur Temple, Indonesia"
+title: "8 Manmade Ancient Wonders of Asia"
+description: "The manmade ancient wonders of Asia are a far cry from the huge engineering projects and high rise buildings that now litter the region."
 url: "https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-01-18"
 ---
 
-# 8 Manmade Ancient Wonders of Asia ...
+# 8 Manmade Ancient Wonders of Asia
 
 The manmade ancient wonders of Asia are a far cry from the huge engineering projects and high rise buildings that now litter the region. As wondrous as these modern feats of engineering are, they don’t have the mystique and romance of their antique cousins. The ancient wonders of Asia are hugely popular with travelers and feature on many a bucket list. Here are some of the most incredible manmade ancient wonders of Asia.
 
@@ -62,18 +62,18 @@ Does your mind reel just thinking about how the ancient wonders of Asia were bui
 
 ## Related Posts
 
-- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
 - [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
-- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
-- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
-- [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
-- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
-- [beautiful german cities](https://travel.allwomenstalk.com/amazing-cities-of-germany/)
-- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
 - [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [8 Amazing Bridges ...](https://lifestyle.allwomenstalk.com/amazing-bridges/)
+- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
+- [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
+- [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
+- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
+- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
+- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
+- [beautiful german cities](https://travel.allwomenstalk.com/amazing-cities-of-germany/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [8 Amazing Bridges](https://lifestyle.allwomenstalk.com/amazing-bridges/)
 
 ## Site Information
 

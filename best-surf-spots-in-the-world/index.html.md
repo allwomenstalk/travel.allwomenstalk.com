@@ -1,12 +1,12 @@
 ---
-title: "9 Best Surf Spots in the World ..."
-description: "Lagos, Portugal; San Onofre State Beach in Southern California, USA; Hikkaduwa, Southwest Sri Lanka; Surfer’s Point, Barbados; Cocoa Beach, Florida"
+title: "9 Best Surf Spots in the World"
+description: "Here is my list of the 9 best surf spots in the world for beginners."
 url: "https://travel.allwomenstalk.com/best-surf-spots-in-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 9 Best Surf Spots in the World ...
+# 9 Best Surf Spots in the World
 
 Here is my list of the 9 best surf spots in the world for beginners. Each location has easy waves to start out on and gorgeous scenery to gaze at while you bob around on your board waiting for the next wave to roll by. It’s difficult to truly put these locations in order on a scale from 1 to 9. Some have sandy ocean bottoms which make it much safer when you fall off your board, while others offer perfect gentle waves on top of coral reefs that could be potentially dangerous if caution isn’t taken. Take a look at my selection and see what you think!
 
@@ -52,18 +52,18 @@ Top Photo Credit: [fifthconspiracy](https://www.flickr.com/photos/fifthconspirac
 
 ## Related Posts
 
-- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
-- [10 Charmingly Restful Yoga Retreats ...](https://fitene.com/charmingly-restful-yoga-retreats/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
 - [poverty flats camping](https://travel.allwomenstalk.com/best-places-to-camp-this-fall/)
-- [10 Best Destinations for 2012 ...](https://travel.allwomenstalk.com/best-destinations-for/)
-- [best places to visit for vegetarians](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
-- [10 Unlikely Honeymoon Destinations That You Might ...](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
-- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
 - [new zealand romantic getaway](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
+- [gourmet cooking vacations](https://travel.allwomenstalk.com/8-culinary-vacations-for-all-tastes/)
+- [best green hotels](https://travel.allwomenstalk.com/best-green-hotels-for-holidays/)
+- [10 Best Destinations for 2012](https://travel.allwomenstalk.com/best-destinations-for/)
 - [flaine nightlife](https://travel.allwomenstalk.com/top-ski-resorts/)
-- [9 Exciting Spring Break Destinations ...](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
-- [7 Best Beaches in the USA ...](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [10 Unlikely Honeymoon Destinations That You Might Just Enjoy](https://travel.allwomenstalk.com/unlikely-honeymoon-destinations-that-you-might-just-enjoy/)
+- [best places to visit for vegetarians](https://travel.allwomenstalk.com/great-destinations-for-vegetarians/)
+- [10 Charmingly Restful Yoga Retreats](https://fitene.com/charmingly-restful-yoga-retreats/)
+- [9 Exciting Spring Break Destinations](https://travel.allwomenstalk.com/9-exciting-spring-break-destinations/)
+- [7 Best Beaches in the USA](https://travel.allwomenstalk.com/7-best-beaches-in-the-usa/)
 
 ## Site Information
 

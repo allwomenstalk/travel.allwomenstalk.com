@@ -1,12 +1,12 @@
 ---
-title: "7 of the Driest Places in the World ..."
-description: "Antarctica; Sahara Desert; Gobi Desert; Atacama Desert, South America; Yuma, Arizona"
+title: "7 of the Driest Places in the World"
+description: "The UK has had so much rain this winter (oh and the summer, and spring, and fall too, when I think about it), but instead of thinking about building an…"
 url: "https://travel.allwomenstalk.com/of-the-driest-places-in-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-18"
 ---
 
-# 7 of the Driest Places in the World ...
+# 7 of the Driest Places in the World
 
 The UK has had so much rain this winter (oh and the summer, and spring, and fall too, when I think about it), but instead of thinking about building an ark, maybe we should just take off to visit some of the driest places in the world. But then again, I’m not sure the driest places in the world would be much fun either. It’s a hard choice, isn’t it? Be sopping wet or parched dry?
 
@@ -56,18 +56,18 @@ The world’s driest places have their uses, even if it’s only a feature of na
 
 ## Related Posts
 
-- [where to meet potential dates](https://love.allwomenstalk.com/great-places-to-meet-potential-dates/)
-- [what to see in the city](https://travel.allwomenstalk.com/ways-to-see-more-of-your-city/)
-- [room 873 banff springs hotel](https://travel.allwomenstalk.com/haunted-places-in-canada-that-will-give-you-the-heebie-geebies/)
 - [places i want to visit](https://travel.allwomenstalk.com/places-you-cant-visit-but-probably-dont-want-to-anyway/)
 - [places i should visit before i die](https://travel.allwomenstalk.com/places-you-must-visit-before-you-die/)
-- [the world theatre](https://lifestyle.allwomenstalk.com/different-types-of-theater-from-around-the-world/)
-- [staten island places](https://travel.allwomenstalk.com/amazing-places-to-visit-in-staten-island/)
 - [loreal paris riche le stylo plum](https://travel.allwomenstalk.com/geological-formations-that-you-must-see-to-believe/)
 - [italy capital](https://travel.allwomenstalk.com/hot-cities-in-the-boot-of-italy/)
 - [sustainable village](https://travel.allwomenstalk.com/sustainable-villages-in-the-world/)
-- [7 Most Horrific Natural Disasters in the World ...](https://allwomenstalk.com/7-most-horrific-natural-disasters-in-the-world/)
-- [7 Jaw-Dropping Places to Visit ...](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
+- [staten island places](https://travel.allwomenstalk.com/amazing-places-to-visit-in-staten-island/)
+- [where to meet potential dates](https://love.allwomenstalk.com/great-places-to-meet-potential-dates/)
+- [what to see in the city](https://travel.allwomenstalk.com/ways-to-see-more-of-your-city/)
+- [the world theatre](https://lifestyle.allwomenstalk.com/different-types-of-theater-from-around-the-world/)
+- [room 873 banff springs hotel](https://travel.allwomenstalk.com/haunted-places-in-canada-that-will-give-you-the-heebie-geebies/)
+- [7 Most Horrific Natural Disasters in the World](https://allwomenstalk.com/7-most-horrific-natural-disasters-in-the-world/)
+- [7 Jaw-Dropping Places to Visit](https://allwomenstalk.com/7-jaw-dropping-places-to-visit/)
 
 ## Site Information
 

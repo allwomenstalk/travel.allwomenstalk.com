@@ -1,12 +1,12 @@
 ---
-title: "7 Best Luxury Hotels Fit for a Queen ..."
-description: "Art Deco, Anyone?; New York Boutique Hotel; Let’s Go to Paris; Italy; The Savoy"
+title: "7 Best Luxury Hotels Fit for a Queen"
+description: "Are you like me and think that a weekend stay in one of the best luxury hotels would be a wonderful thing?"
 url: "https://travel.allwomenstalk.com/best-luxury-hotels-fit-for-a-queen/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Best Luxury Hotels Fit for a Queen ...
+# 7 Best Luxury Hotels Fit for a Queen
 
 Are you like me and think that a weekend stay in one of the best luxury hotels would be a wonderful thing? Whether you’re a busy single mom, a single woman in the working world, going to school full time, or perhaps a mom with a hubby and five boys, we all need time to ourselves. I believe there is no truer statement than "you have to take care of yourself before you can fully take care of your family and all the things in your life." This is no easy thing to do, of course, because as women we feel like we have to do it all. We take quick showers, throw on whatever clothes are easy, and if you’re like me can’t remember the last time you shaved your legs. While these hotels are truly some of the best luxury hotels around, and you may think you can’t afford even a night at one of them, with all the travel and hotel discount web sites, it’s becoming easier for us to take time for ourselves. Take a look at my list here and consider a couple of nights taking care of you: reading, meditating, visiting a spa, sleeping, or just watching television. Whatever you enjoy doing that will help you to refresh yourself, do it!
 
@@ -42,18 +42,18 @@ While this list of some of the best luxury hotels may be out of our budgets, don
 
 ## Related Posts
 
-- [9 Tantalizing Beaches of Turkey That Will Delight ...](https://travel.allwomenstalk.com/tantalizing-beaches-of-turkey-that-will-delight-you/)
-- [7 Handsome Beaches of Hawaii for Halcyon Days ...](https://travel.allwomenstalk.com/handsome-beaches-of-hawaii-for-halcyon-days/)
 - [best multi generational family vacations usa](https://travel.allwomenstalk.com/brilliant-us-destinations-for-a-multi-generational-family-vacation/)
+- [7 Fabulous Destinations with Kid-Friendly Food](https://travel.allwomenstalk.com/fabulous-destinations-with-kid-friendly-food/)
+- [7 Best European Destinations for Cycling Enthusiasts](https://travel.allwomenstalk.com/best-european-destinations-for-cycling-enthusiasts/)
+- [7 Gorgeous Greek Island Beaches for Serious R&R](https://travel.allwomenstalk.com/gorgeous-greek-island-beaches-for-serious-rr/)
+- [7 Handsome Beaches of Hawaii for Halcyon Days](https://travel.allwomenstalk.com/handsome-beaches-of-hawaii-for-halcyon-days/)
+- [7 Iconic Railway Trips That Capture Yesteryear Travel](https://travel.allwomenstalk.com/iconic-railway-trips-that-capture-yesteryear-travel/)
+- [9 Tantalizing Beaches of Turkey That Will Delight You](https://travel.allwomenstalk.com/tantalizing-beaches-of-turkey-that-will-delight-you/)
+- [9 West Virginia Hotspots That Fly below the Radar](https://travel.allwomenstalk.com/west-virginia-hotspots-that-fly-below-the-radar/)
+- [7 Gorgeous Beaches You'd Secretly Love to Be Shipwrecked on](https://travel.allwomenstalk.com/gorgeous-beaches-youd-secretly-love-to-be-shipwrecked-on/)
 - [best foodie hotels](https://travel.allwomenstalk.com/delectable-foodie-hotels-in-the-us-youll-find-irresistible/)
-- [7 Fabulous Destinations with Kid-Friendly Food ...](https://travel.allwomenstalk.com/fabulous-destinations-with-kid-friendly-food/)
-- [7 Gorgeous Greek Island Beaches for Serious R&R .....](https://travel.allwomenstalk.com/gorgeous-greek-island-beaches-for-serious-rr/)
-- [7 Gorgeous Beaches You'd Secretly Love to Be Shipw...](https://travel.allwomenstalk.com/gorgeous-beaches-youd-secretly-love-to-be-shipwrecked-on/)
-- [9 West Virginia Hotspots That Fly below the Radar ...](https://travel.allwomenstalk.com/west-virginia-hotspots-that-fly-below-the-radar/)
-- [7 Best European Destinations for Cycling Enthusias...](https://travel.allwomenstalk.com/best-european-destinations-for-cycling-enthusiasts/)
-- [7 Iconic Railway Trips That Capture Yesteryear Tra...](https://travel.allwomenstalk.com/iconic-railway-trips-that-capture-yesteryear-travel/)
-- [7 Hottest Resorts for Holidaying This Year ...](https://allwomenstalk.com/7-hottest-resorts-for-holidaying-this-year/)
-- [7 Bizarre Hotels ...](https://allwomenstalk.com/7-bizarre-hotels/)
+- [7 Hottest Resorts for Holidaying This Year](https://allwomenstalk.com/7-hottest-resorts-for-holidaying-this-year/)
+- [7 Bizarre Hotels](https://allwomenstalk.com/7-bizarre-hotels/)
 
 ## Site Information
 

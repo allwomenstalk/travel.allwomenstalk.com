@@ -1,12 +1,12 @@
 ---
-title: "7 Massive Monuments in Moscow ..."
-description: "Yuri Dolgoruky, Tverskaya Street; Peter the Great, Moscow River; Alexander Pushkin, Pushkinskaya Square; The White Knight of the Soviet Union, Red Square"
+title: "7 Massive Monuments in Moscow"
+description: "Tourists flock to Red Square, The Kremlin and Lenin’s Mausoleum and on the way to these amazing attractions they pass some massive Moscow monuments…"
 url: "https://travel.allwomenstalk.com/massive-monuments-in-moscow/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 Massive Monuments in Moscow ...
+# 7 Massive Monuments in Moscow
 
 Tourists flock to Red Square, The Kremlin and Lenin’s Mausoleum and on the way to these amazing attractions they pass some massive Moscow monuments, probably even without a glance. These monuments are so endemic to the unique atmosphere and experience of the Russian capital and really shouldn’t be passed over. Here’s some of the greatest Moscow monuments to included in your sightseeing itinerary:-
 
@@ -56,18 +56,18 @@ It might seem that once you start looking, the monuments of Moscow stand on ever
 
 ## Related Posts
 
-- [8 Things to See in Paris ...](https://travel.allwomenstalk.com/things-to-see-in-paris/)
-- [top 10 skylines in the us](https://travel.allwomenstalk.com/best-city-skylines-in-the-world/)
-- [8 Places to Visit in Spain ...](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
-- [9 European Cities Not to Miss ...](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
-- [7 Amazing Things to See in Rome ...](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
-- [10 Fantastically Festive Places to Celebrate the N...](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
-- [best cities for runners](https://travel.allwomenstalk.com/amazing-cities-a-runners-paradise/)
 - [pubs in britain](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [8 over-rated Tourist Places ...](https://travel.allwomenstalk.com/over-rated-tourist-places/)
-- [7 Massive Monuments in Moscow ...](https://travel.allwomenstalk.com/massive-monuments-in-moscow/)
-- [10 Marvelous Moscow Attractions ...](https://travel.allwomenstalk.com/marvelous-moscow-attractions/)
+- [8 Places to Visit in Spain](https://travel.allwomenstalk.com/places-to-visit-in-spain/)
+- [8 over-rated Tourist Places](https://travel.allwomenstalk.com/over-rated-tourist-places/)
+- [10 Fantastically Festive Places to Celebrate the New Year](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
+- [best cities for runners](https://travel.allwomenstalk.com/amazing-cities-a-runners-paradise/)
+- [top 10 skylines in the us](https://travel.allwomenstalk.com/best-city-skylines-in-the-world/)
+- [7 Amazing Things to See in Rome](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
+- [8 Things to See in Paris](https://travel.allwomenstalk.com/things-to-see-in-paris/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [9 European Cities Not to Miss](https://travel.allwomenstalk.com/european-cities-not-to-miss/)
+- [7 Massive Monuments in Moscow](https://travel.allwomenstalk.com/massive-monuments-in-moscow/)
+- [10 Marvelous Moscow Attractions](https://travel.allwomenstalk.com/marvelous-moscow-attractions/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Crazy Festivals Where You Throw Things ..."
-description: "La Tomatina; The Battle of the Oranges; Gulal; Songkran Festival; Els Enfarinats"
+title: "7 Crazy Festivals Where You Throw Things"
+description: "There are a number of crazy festivals that take place all around the world. Some of the most bizarre festivals involve throwing things."
 url: "https://travel.allwomenstalk.com/crazy-festivals-where-you-throw-things/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Crazy Festivals Where You Throw Things ...
+# 7 Crazy Festivals Where You Throw Things
 
 There are a number of crazy festivals that take place all around the world. Some of the most bizarre festivals involve throwing things. Yep, that’s right. Throwing things. From tomatoes to flour to plain old water, there are a range of throwing festivals that people take part in each year. Have you got a mean pitcher’s arm? Then check out these crazy festivals where you throw things.
 
@@ -56,18 +56,18 @@ These are just some crazy throwing festivals you could take part in if you ever 
 
 ## Related Posts
 
-- [funny gender reveal for husband](https://parenting.allwomenstalk.com/gender-reveal-party-ideas-youll-love/)
-- [how to celebrate your irish heritage](https://lifestyle.allwomenstalk.com/ways-to-celebrate-being-irish-on-st-patricks-day/)
-- [when are you at most daring meaning](https://inspiration.allwomenstalk.com/daring-things-to-do-while-youre-young/)
-- [family dates](https://parenting.allwomenstalk.com/fun-family-dates-at-home/)
-- [wedding grand exit](https://wedding.allwomenstalk.com/fun-grand-exit-ideas/)
-- [themed nights ideas](https://lifestyle.allwomenstalk.com/fun-ideas-for-a-girls-night-in/)
 - [kid games board](https://lifestyle.allwomenstalk.com/board-games-i-loved-as-a-kid/)
-- [fun educational websites for kids](https://parenting.allwomenstalk.com/fun-websites-for-kids/)
+- [themed nights ideas](https://lifestyle.allwomenstalk.com/fun-ideas-for-a-girls-night-in/)
+- [wedding grand exit](https://wedding.allwomenstalk.com/fun-grand-exit-ideas/)
+- [when are you at most daring meaning](https://inspiration.allwomenstalk.com/daring-things-to-do-while-youre-young/)
+- [how to celebrate your irish heritage](https://lifestyle.allwomenstalk.com/ways-to-celebrate-being-irish-on-st-patricks-day/)
 - [things to do with spare time](https://inspiration.allwomenstalk.com/productive-things-to-do-in-your-free-time/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/50s-party-ideas/)
-- [7 Fun Things to do in San Francisco ...](https://allwomenstalk.com/7-fun-things-to-do-in-san-francisco/)
-- [7 Fun Things to do on the Weekend ...](https://allwomenstalk.com/7-fun-things-to-do-on-the-weekend/)
+- [funny gender reveal for husband](https://parenting.allwomenstalk.com/gender-reveal-party-ideas-youll-love/)
+- [fun educational websites for kids](https://parenting.allwomenstalk.com/fun-websites-for-kids/)
+- [family dates](https://parenting.allwomenstalk.com/fun-family-dates-at-home/)
+- [7 Fun Things to do in San Francisco](https://allwomenstalk.com/7-fun-things-to-do-in-san-francisco/)
+- [7 Fun Things to do on the Weekend](https://allwomenstalk.com/7-fun-things-to-do-on-the-weekend/)
 
 ## Site Information
 

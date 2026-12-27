@@ -1,12 +1,12 @@
 ---
-title: "7 Things to See and do in Houston ..."
-description: "The Houston Space Center; Shop the Galleria; Gerald D. Hines Waterfall Park; The Houston Museum District; Go Rodeo!"
+title: "7 Things to See and do in Houston"
+description: "Houston we have a problem! You have too many things to see and do!"
 url: "https://travel.allwomenstalk.com/things-to-see-and-do-in-houston/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Things to See and do in Houston ...
+# 7 Things to See and do in Houston
 
 Houston we have a problem! You have too many things to see and do! Seriously though, no visitor will be disappointed by everything this big-time city with a small town southern feel offers. And it’s big. Houston is the 4th most populous city in the US which means plenty of attractions and entertainment - day and night. Stick on your cowboy boots and ten gallon hat and get ready to hear about some of the things to do in Houston.
 
@@ -54,18 +54,18 @@ Houston’s calling! Are you ready to answer?
 
 ## Related Posts
 
-- [best gelato in cassis french riviera cote d'azur](https://travel.allwomenstalk.com/provence-bucket-list/)
-- [natural beauty switzerland](https://travel.allwomenstalk.com/stunning-natural-sights-of-switzerland/)
-- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
-- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
-- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
-- [angkor wat temple area in acres](https://travel.allwomenstalk.com/reasons-to-visit-angkor-wat/)
 - [important festivals of china](https://travel.allwomenstalk.com/traditional-festivals-in-china/)
-- [las vegas restaurants to try](https://travel.allwomenstalk.com/las-vegas-restaurants-you-must-try/)
+- [amazon rainforest things to do](https://travel.allwomenstalk.com/sights-of-the-amazon-rainforest-to-make-you-go-ooh/)
 - [cyprus attractions](https://travel.allwomenstalk.com/top-attractions-of-cyprus/)
+- [best gelato in cassis french riviera cote d'azur](https://travel.allwomenstalk.com/provence-bucket-list/)
 - [historical places in peru](https://travel.allwomenstalk.com/sites-of-ancient-ruins-in-peru-other-than-machu-picchu/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [berlin trip itinerary](https://travel.allwomenstalk.com/berlin-travel-itinerary/)
+- [tourist attractions near cincinnati ohio](https://travel.allwomenstalk.com/attractions-of-cincinnati/)
+- [natural beauty switzerland](https://travel.allwomenstalk.com/stunning-natural-sights-of-switzerland/)
+- [las vegas restaurants to try](https://travel.allwomenstalk.com/las-vegas-restaurants-you-must-try/)
+- [angkor wat temple area in acres](https://travel.allwomenstalk.com/reasons-to-visit-angkor-wat/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
 
 ## Site Information
 

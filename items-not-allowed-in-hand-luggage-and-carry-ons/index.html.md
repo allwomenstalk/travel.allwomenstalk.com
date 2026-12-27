@@ -1,12 +1,12 @@
 ---
-title: "7 Items Not Allowed in Hand Luggage and Carry-Ons ..."
-description: "No Lighting up; Chemicals and Arms; Medical Necessities; Sports Equipment; Tools of the Trade"
+title: "7 Items Not Allowed in Hand Luggage and Carry-Ons"
+description: "You may think you are a savvy traveler, but how clued up are you on items not allowed in hand luggage?"
 url: "https://travel.allwomenstalk.com/items-not-allowed-in-hand-luggage-and-carry-ons/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Items Not Allowed in Hand Luggage and Carry\-Ons ...
+# 7 Items Not Allowed in Hand Luggage and Carry\-Ons
 
 You may think you are a savvy traveler, but how clued up are you on items not allowed in hand luggage? I’m sure most of us know the obvious and keep up to date with the situation regarding liquids we’re allowed to carry, but staying abreast of other restrictions is not so easy because there are some surprising items not allowed in hand luggage – like fishing rods for example!
 
@@ -43,17 +43,17 @@ That last piece of advice pretty much applies across the board. If you are unsur
 ## Related Posts
 
 - [how do i travel with a group](https://travel.allwomenstalk.com/tips-for-travelling-in-a-group/)
-- [leaving the house](https://lifestyle.allwomenstalk.com/things-to-check-before-leaving-the-house/)
-- [what should we do to visit another country](https://travel.allwomenstalk.com/things-you-must-do-when-visiting-another-country/)
 - [trip with parents](https://travel.allwomenstalk.com/questions-your-parents-will-ask-when-you-tell-them-youre-taking-a-round-the-world-trip/)
-- [books for interrailing](https://travel.allwomenstalk.com/things-you-should-know-about-interrailing/)
 - [how to fulfill your wanderlust](https://travel.allwomenstalk.com/ways-to-feed-your-wanderlust/)
+- [what should we do to visit another country](https://travel.allwomenstalk.com/things-you-must-do-when-visiting-another-country/)
 - [what do i do during a layover](https://travel.allwomenstalk.com/fine-ways-to-keep-yourself-busy-during-a-layover/)
 - [take off one accessory before leaving the house](https://lifestyle.allwomenstalk.com/important-things-to-do-before-you-leave-the-house/)
+- [books for interrailing](https://travel.allwomenstalk.com/things-you-should-know-about-interrailing/)
 - [momentous sleep pack](https://teen.allwomenstalk.com/quick-tips-to-follow-for-your-senior-trip/)
+- [leaving the house](https://lifestyle.allwomenstalk.com/things-to-check-before-leaving-the-house/)
 - [volunteer programs that pay for travel](https://travel.allwomenstalk.com/volunteer-programs-for-budget-travelers/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Tips for Traveling Light ...](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Tips for Traveling Light](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
 
 ## Site Information
 

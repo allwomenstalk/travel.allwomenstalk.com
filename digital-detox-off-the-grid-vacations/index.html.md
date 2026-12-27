@@ -1,12 +1,12 @@
 ---
-title: "Digital Detox: 7 off the Grid Vacations ..."
-description: "The Outlook Lodge, Green Mountain Falls, Colorado, USA; Refugia Lodge, Chiloé Island, Chile; Uma by COMO, Punakha Valley, Thinyelgang, Bhutan"
+title: "Digital Detox: 7 off the Grid Vacations"
+description: "Your annual vacation is the one time where there should be no argument about having a digital detox."
 url: "https://travel.allwomenstalk.com/digital-detox-off-the-grid-vacations/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-02"
 ---
 
-# Digital Detox: 7 off the Grid Vacations ...
+# Digital Detox: 7 off the Grid Vacations
 
 Your annual vacation is the one time where there should be no argument about having a digital detox. I remember the days when we went on holiday and the only contact with folks back home was a postcard. You didn’t even think about calling friends or family on the phone. A holiday was a holiday – from everything. Nowadays, people’s luggage includes smartphones, tablets and laptops. For me, the question is why? You spend 50 weeks a year working, being available 24/7, possibly saving hard for your 2 week vacation, so you should be off the grid. I’ve found 7 places where it’s practically impossible to connect with the outside world.
 
@@ -56,18 +56,18 @@ I’d be perfectly at home in any of these places. How do you feel about staying
 
 ## Related Posts
 
-- [a weekend to never forget](https://travel.allwomenstalk.com/weekend-trips-youll-never-forget/)
-- [mont megantic dark sky reserve](https://travel.allwomenstalk.com/these-dark-sky-reserves-are-the-best-places-to-go-stargazing/)
-- [hotel concepts](https://travel.allwomenstalk.com/new-hotel-concepts-that-are-hitting-the-travel-scene/)
-- [the man of your dreams](https://love.allwomenstalk.com/here-are-the-best-places-to-meet-the-man-of-your-dreams/)
-- [town under water](https://travel.allwomenstalk.com/chilling-underwater-ghost-towns-and-buildings/)
-- [deardorff apple orchard](https://love.allwomenstalk.com/pick-your-own-apple-farms-thatll-make-for-great-dates/)
-- [bungee jumping yosemite](https://travel.allwomenstalk.com/scream-for-your-life-at-these-brilliant-bungee-jump-locations-in-the-usa/)
-- [place to escape](https://travel.allwomenstalk.com/places-where-you-really-escape-the-rat-race/)
 - [hammock at beach](https://travel.allwomenstalk.com/best-us-island-beaches-to-hang-up-your-hammock/)
+- [place to escape](https://travel.allwomenstalk.com/places-where-you-really-escape-the-rat-race/)
+- [bungee jumping yosemite](https://travel.allwomenstalk.com/scream-for-your-life-at-these-brilliant-bungee-jump-locations-in-the-usa/)
+- [hotel concepts](https://travel.allwomenstalk.com/new-hotel-concepts-that-are-hitting-the-travel-scene/)
+- [mont megantic dark sky reserve](https://travel.allwomenstalk.com/these-dark-sky-reserves-are-the-best-places-to-go-stargazing/)
+- [town under water](https://travel.allwomenstalk.com/chilling-underwater-ghost-towns-and-buildings/)
 - [la sagesse beach](https://travel.allwomenstalk.com/beaches-thatll-make-you-want-to-quit-your-job/)
-- [7 Tips for Traveling Light ...](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
-- [7 Awesome Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
+- [a weekend to never forget](https://travel.allwomenstalk.com/weekend-trips-youll-never-forget/)
+- [the man of your dreams](https://love.allwomenstalk.com/here-are-the-best-places-to-meet-the-man-of-your-dreams/)
+- [deardorff apple orchard](https://love.allwomenstalk.com/pick-your-own-apple-farms-thatll-make-for-great-dates/)
+- [7 Tips for Traveling Light](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
+- [7 Awesome Ways to Travel on a Budget](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
 
 ## Site Information
 

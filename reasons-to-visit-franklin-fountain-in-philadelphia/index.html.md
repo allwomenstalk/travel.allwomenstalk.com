@@ -1,12 +1,12 @@
 ---
-title: "Cool Reasons to Visit the Franklin Fountain in Philadelphia ..."
-description: "Old-time Feel; Only the Best Ingredients; There Are Other Treats Too; What to Order"
+title: "Cool Reasons to Visit the Franklin Fountain in Philadelphia"
+description: "Have you ever been to Philadelphia? There are some great reasons to visit Franklin Fountain in Philadelphia ."
 url: "https://travel.allwomenstalk.com/reasons-to-visit-franklin-fountain-in-philadelphia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# Cool Reasons to Visit the Franklin Fountain in Philadelphia ...
+# Cool Reasons to Visit the Franklin Fountain in Philadelphia
 
 Have you ever been to Philadelphia? There are some great **reasons to visit Franklin Fountain in Philadelphia**. It's not really a fountain though, Located on Market Street in the Old City of Philly, there is an old-style ice cream shop called the Franklin Fountain. It is open all year round and is one of the coolest spots in the city. (I know the pun was cheesy but it just felt right). It is so popular that it even made an appearance on the show "Man vs. Food" back in 2010. The best time to go is right at 12 pm, which is when the shop opens. Have a cheat day and get ice cream for lunch because if you wait until after lunch like everyone else, you will be waiting in a long line that goes down the street. Thankfully, I haven’t experienced the long line and got my ice cream right away. So what are the **reasons to visit Franklin Fountain in Philadelphia**?
 
@@ -36,18 +36,18 @@ Personally, when I get the chance to go, I order a cup with two scoops of ice cr
 
 ## Related Posts
 
-- [10 places to visit in germany](https://travel.allwomenstalk.com/top-places-to-visit-in-germany/)
-- [places to go with dogs](https://travel.allwomenstalk.com/places-to-take-your-dog-in-newcastle/)
 - [prague underground history](https://travel.allwomenstalk.com/underground-attractions-in-prague/)
 - [wicklow to dublin](https://travel.allwomenstalk.com/best-places-to-visit-in-county-wicklow/)
 - [haunted niagara on the lake hotels](https://travel.allwomenstalk.com/things-to-do-in-niagara-on-the-lake/)
-- [torrefazione cannaregio](https://food.allwomenstalk.com/must-visit-coffee-shops-around-the-world/)
 - [best mountain biking trails in the world](https://travel.allwomenstalk.com/the-best-mountain-bike-trails-in-the-world/)
+- [places to go with dogs](https://travel.allwomenstalk.com/places-to-take-your-dog-in-newcastle/)
 - [st pattys day parade](https://travel.allwomenstalk.com/biggest-st-patricks-day-parades-in-the-usa/)
 - [chicago vegetarian restaurant](https://food.allwomenstalk.com/top-rated-vegan-restaurants-around-the-world/)
+- [10 places to visit in germany](https://travel.allwomenstalk.com/top-places-to-visit-in-germany/)
+- [torrefazione cannaregio](https://food.allwomenstalk.com/must-visit-coffee-shops-around-the-world/)
 - [hotspots in the us](https://travel.allwomenstalk.com/must-visit-antique-hotspots-across-the-us/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "7 Creative Airline Safety Videos That Are Actually Entertaining"
-description: "Delta Airlines: Party like Its 1980; Southwest Airlines: Safety with Sass; Air New Zealand: Barely There; Virgin America: do the Safety Dance"
+description: "Airline safety is a serious subject, but delivering a vital message can still be done in a fun way."
 url: "https://travel.allwomenstalk.com/entertaining-airline-safety-videos-that-will-keep-you-giggling-after-take-off/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-05-25"
 ---
 
 # 7 Creative Airline Safety Videos That Are Actually Entertaining
@@ -12,7 +12,8 @@ Airline safety is a serious subject, but delivering a vital message can still be
 
 ## 1. Delta Airlines: Party like Its 1980
 
-This tongue-in-cheek video features dozens of now-laughable fashions and technology from the 1980s. The hilarious airline safety video shows a modern central figure reciting all the rules for traveling on the plane that we may have heard many times, but with hilarious accompaniment – when asked to place small items under the seat, a passenger removes his Devo hat and obliges. Two women switch places when their big hair blocks the aisle. When instructions about using the air masks are presented, a passenger helps Alf adjust his mask. It finishes with Kareem Abdul Jabbar reprising his role in _Airplane!_. You can check out the latest updates from [Delta Airlines](https://www.delta.com/) on their official site.
+_
+This tongue-in-cheek video features dozens of now-laughable fashions and technology from the 1980s. The hilarious airline safety video shows a modern central figure reciting all the rules for traveling on the plane that we may have heard many times, but with hilarious accompaniment – when asked to place small items under the seat, a passenger removes his Devo hat and obliges. Two women switch places when their big hair blocks the aisle. When instructions about using the air masks are presented, a passenger helps Alf adjust his mask. It finishes with Kareem Abdul Jabbar reprising his role in Airplane!_. You can check out the latest updates from [Delta Airlines](https://www.delta.com/) on their official site.
 
 ## 2. Southwest Airlines: Safety with Sass
 
@@ -42,18 +43,18 @@ Don’t you think this is a great way of getting across the message of airline s
 
 ## Related Posts
 
-- [The Feels! Meet Alexander & Jeanette Toczko, Marri...](https://love.allwomenstalk.com/the-feels-meet-alexander-jeanette-toczko-married-for-years/)
-- [13 Laws around the World That Don't Make Sense ...](https://funny.allwomenstalk.com/laws-around-the-world-that-dont-make-sense/)
-- [15 Game of Thrones Characters We Miss ...](https://movies.allwomenstalk.com/game-of-thrones-characters-we-miss/)
-- [This is How Super-Heroes Pay Their Bills ...](https://funny.allwomenstalk.com/this-is-how-super-heroes-pay-their-bills/)
-- [7 Mythical Medieval Personalities – You Will Not B...](https://lifestyle.allwomenstalk.com/mythical-medieval-personalities-you-will-not-believe-5/)
-- [This is What Happens when You Binge Watch TV ...](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
-- [These Comics Will Make You Spit Coffee out Your No...](https://funny.allwomenstalk.com/these-comics-will-make-you-spit-coffee-out-your-nose/)
+- [7 Mythical Medieval Personalities – You Will Not Believe #5!](https://lifestyle.allwomenstalk.com/mythical-medieval-personalities-you-will-not-believe-5/)
+- [These Comics Will Make You Spit Coffee out Your Nose](https://funny.allwomenstalk.com/these-comics-will-make-you-spit-coffee-out-your-nose/)
 - [adorable cartoons](https://funny.allwomenstalk.com/need-a-giggle-these-adorable-cartoons-can-help/)
-- [7 True Horror Tales That Will Leave Even Stephen K...](https://lifestyle.allwomenstalk.com/true-horror-tales-that-will-leave-even-stephen-king-speechless/)
-- [New Embeds ...](https://parenting.allwomenstalk.com/new-embeds/)
-- [7 Seriously Funny Bloopers ...](https://7fun.net/7-seriously-funny-bloopers/)
-- [7 of My Favorite Funny Youtube Videos ...](https://7fun.net/7-of-my-favorite-funny-youtube-videos/)
+- [13 Laws around the World That Don't Make Sense](https://funny.allwomenstalk.com/laws-around-the-world-that-dont-make-sense/)
+- [This is What Happens when You Binge Watch TV](https://movies.allwomenstalk.com/this-is-what-happens-when-you-binge-watch-tv/)
+- [7 True Horror Tales That Will Leave Even Stephen King Speechless](https://lifestyle.allwomenstalk.com/true-horror-tales-that-will-leave-even-stephen-king-speechless/)
+- [This is How Super-Heroes Pay Their Bills](https://funny.allwomenstalk.com/this-is-how-super-heroes-pay-their-bills/)
+- [New Embeds](https://parenting.allwomenstalk.com/new-embeds/)
+- [The Feels! Meet Alexander & Jeanette Toczko, Married for 75 Years](https://love.allwomenstalk.com/the-feels-meet-alexander-jeanette-toczko-married-for-years/)
+- [15 Game of Thrones Characters We Miss](https://movies.allwomenstalk.com/game-of-thrones-characters-we-miss/)
+- [7 Seriously Funny Bloopers](https://7fun.net/7-seriously-funny-bloopers/)
+- [7 of My Favorite Funny Youtube Videos](https://7fun.net/7-of-my-favorite-funny-youtube-videos/)
 
 ## Site Information
 

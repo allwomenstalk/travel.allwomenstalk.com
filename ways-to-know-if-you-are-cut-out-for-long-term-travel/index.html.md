@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Know if You Are Cut out for Long Term Travel ..."
-description: "You Can Stick to a Budget; You’re Not High Maintenance; You Don’t Mind Being Alone; You’re Not Worried about Missing out on Something at Home"
+title: "7 Ways to Know if You Are Cut out for Long Term Travel"
+description: "Making the decision to do a round the world trip or just strap on the backpack and head off for months is a huge decision not easily made, so it’s…"
 url: "https://travel.allwomenstalk.com/ways-to-know-if-you-are-cut-out-for-long-term-travel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Know if You Are Cut out for Long Term Travel ...
+# 7 Ways to Know if You Are Cut out for Long Term Travel
 
 Making the decision to do a round the world trip or just strap on the backpack and head off for months is a huge decision not easily made, so it’s important to evaluate if you are cut out for long term travel. So, the next time you hear about someone who has done exactly that, instead of just thinking “I wish I could do that,” why not check out these ways to see if you are indeed cut out for long term travel and if the world might well be your oyster?
 
@@ -42,18 +42,18 @@ Have you answered the questions? Are you cut out for long term travel? Will you 
 
 ## Related Posts
 
-- [7 Tips to Make the Most of Your Museum Trip ...](https://travel.allwomenstalk.com/tips-to-make-the-most-of-your-museum-trip/)
-- [9 Free Things at Airports That You'll Love for Sur...](https://travel.allwomenstalk.com/free-things-at-airports-that-youll-love-for-sure/)
-- [miss a plane](https://travel.allwomenstalk.com/common-mistakes-that-make-you-miss-a-flight/)
-- [7 Ultimate Tips for Girl Travelers in Australia .....](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-australia/)
-- [loreal paris color riche stylo shadow unforgettabl...](https://travel.allwomenstalk.com/tips-on-how-to-plan-a-vacation-that-will-be-unforgettable/)
-- [things a girl should carry while travelling](https://travel.allwomenstalk.com/things-every-girl-should-bring-on-a-trip-with-her/)
-- [7 Ultimate Tips for Girl Travelers in South Africa...](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-south-africa/)
+- [7 Tips to Make the Most of Your Museum Trip](https://travel.allwomenstalk.com/tips-to-make-the-most-of-your-museum-trip/)
 - [quickest way to airport](https://travel.allwomenstalk.com/ways-to-get-through-the-airport-quickly-and-efficiently/)
-- [9 Valuable Pointers on Preparing for a Long Haul F...](https://travel.allwomenstalk.com/valuable-pointers-on-preparing-for-a-long-haul-flight/)
-- [9 Super Tips to Get through Airport Security Speed...](https://travel.allwomenstalk.com/super-tips-to-get-through-airport-security-speedily/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [9 Free Things at Airports That You'll Love for Sure](https://travel.allwomenstalk.com/free-things-at-airports-that-youll-love-for-sure/)
+- [9 Super Tips to Get through Airport Security Speedily](https://travel.allwomenstalk.com/super-tips-to-get-through-airport-security-speedily/)
+- [9 Valuable Pointers on Preparing for a Long Haul Flight](https://travel.allwomenstalk.com/valuable-pointers-on-preparing-for-a-long-haul-flight/)
+- [7 Ultimate Tips for Girl Travelers in South Africa](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-south-africa/)
+- [miss a plane](https://travel.allwomenstalk.com/common-mistakes-that-make-you-miss-a-flight/)
+- [things a girl should carry while travelling](https://travel.allwomenstalk.com/things-every-girl-should-bring-on-a-trip-with-her/)
+- [7 Ultimate Tips for Girl Travelers in Australia](https://travel.allwomenstalk.com/ultimate-tips-for-girl-travelers-in-australia/)
+- [loreal paris color riche stylo shadow unforgettable](https://travel.allwomenstalk.com/tips-on-how-to-plan-a-vacation-that-will-be-unforgettable/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 

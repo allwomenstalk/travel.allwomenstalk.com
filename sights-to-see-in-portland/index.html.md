@@ -1,12 +1,12 @@
 ---
-title: "7 Sights to See in Portland ..."
-description: "Lan Su Chinese Garden; Pittock Mansion; Portland Japanese Garden; Pioneer Square; International Rose Test Garden"
+title: "7 Sights to See in Portland"
+description: "There are so many fascinating sights to see in Portland, it is a city full of unique sights, smells and sounds that will have you never wanting to leave."
 url: "https://travel.allwomenstalk.com/sights-to-see-in-portland/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Sights to See in Portland ...
+# 7 Sights to See in Portland
 
 There are so many fascinating sights to see in Portland, it is a city full of unique sights, smells and sounds that will have you never wanting to leave. I have always loved to travel. By the time I graduated from high school I had visited 4 countries and I have since been to well over half of the states in the US. This week I’m on my way to Mexico with my husband. My point is I travel a LOT. It is by far my [favorite thing to do](https://lifestyle.allwomenstalk.com/of-my-favorite-things-to-do-in-summer/), but I have one very particular city that is my absolute favorite and that is Portland, Oregon. Every city is unique in its own way but the sights to see in Portland are different from those you will see anywhere else. One of my very best friends lives in Portland so I have been fortunate enough to have visited the city several times. If you are planning a trip sometime in the future, head to Portland!
 
@@ -56,18 +56,18 @@ Portland is a very busy city, it amazes me how much natural and man-made beauty 
 
 ## Related Posts
 
+- [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
 - [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
-- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
 - [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
+- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
 - [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
+- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
+- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
 - [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
-- [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
-- [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
-- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
 
 ## Site Information
 

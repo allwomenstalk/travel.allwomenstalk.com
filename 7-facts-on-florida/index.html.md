@@ -1,12 +1,12 @@
 ---
-title: "7 Facts on Florida ..."
-description: "Saint Augustine; Saint John's River; American Alligator; Miami; Same Name Rivers"
+title: "7 Facts on Florida"
+description: "Since I live in Florida, I enjoy writing facts on it. Florida is a beautiful sunshine state."
 url: "https://travel.allwomenstalk.com/7-facts-on-florida/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 7 Facts on Florida ...
+# 7 Facts on Florida
 
 Since I live in Florida, I enjoy writing facts on it. Florida is a beautiful sunshine state. The thing is, when people picture Florida, they tend to picture a hot beach full of sun. Well, that is not always so. While it does not snow here (it did snow once, when I was little and it actually stuck on the ground), it still freezes. This past winter, I have woken up to freezing morning so many times – I believe it's a record. Right now, I am going to give you 7 facts on Florida …
 
@@ -45,17 +45,17 @@ Top Photo Credit: [Singn4joy](https://web.archive.org/web/https://www.flickr.com
 ## Related Posts
 
 - [twilight superstitions](https://twilight.allwomenstalk.com/5-common-superstitions/)
-- [5 Ghostly Facts ...](https://twilight.allwomenstalk.com/5-ghostly-facts/)
-- [5 facts about ghosts](https://twilight.allwomenstalk.com/5-facts-on-ghosts/)
-- [mayan sparkler cookies](https://twilight.allwomenstalk.com/facts-on/)
-- [5 Facts on Aliens ...](https://twilight.allwomenstalk.com/5-facts-on-aliens/)
+- [5 Funny Superstitions](https://twilight.allwomenstalk.com/5-funny-superstitions/)
+- [5 sentences about squid](https://twilight.allwomenstalk.com/5-interesting-facts-on-squids/)
 - [how did jasper become a vampire](https://twilight.allwomenstalk.com/5-things-from-jaspers-biography-you-should-know/)
 - [facts on werewolves](https://twilight.allwomenstalk.com/5-facts-on-werewolves/)
+- [5 Facts on Aliens](https://twilight.allwomenstalk.com/5-facts-on-aliens/)
+- [5 Ghostly Facts](https://twilight.allwomenstalk.com/5-ghostly-facts/)
+- [mayan sparkler cookies](https://twilight.allwomenstalk.com/facts-on/)
 - [characteristics of blizzards](https://travel.allwomenstalk.com/7-facts-on-blizzards/)
-- [5 Funny Superstitions ...](https://twilight.allwomenstalk.com/5-funny-superstitions/)
-- [5 sentences about squid](https://twilight.allwomenstalk.com/5-interesting-facts-on-squids/)
-- [7 Facts on the United States ...](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
-- [5 Facts on Voodoo ...](https://twilight.allwomenstalk.com/5-facts-on-voodoo/)
+- [5 facts about ghosts](https://twilight.allwomenstalk.com/5-facts-on-ghosts/)
+- [7 Facts on the United States](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
+- [5 Facts on Voodoo](https://twilight.allwomenstalk.com/5-facts-on-voodoo/)
 
 ## Site Information
 

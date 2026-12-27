@@ -1,12 +1,12 @@
 ---
-title: "Go All the Way to Egypt to See Pyramids? No! Go to Mexico ..."
-description: "Coba Ruins, Nohoch Mul; Pyramid of the Magician, Uxmal; El Tajín and the Pyramid of the Niches; The Great Pyramid at Calakmul"
+title: "Go All the Way to Egypt to See Pyramids? No! Go to Mexico"
+description: "The Pyramids at Giza appear on many bucket lists. And rightly so because they are spectacular, and they’re also close to other magnificent ruins."
 url: "https://travel.allwomenstalk.com/go-all-the-way-to-egypt-to-see-pyramids-no-go-to-mexico/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# Go All the Way to Egypt to See Pyramids? No! Go to Mexico ...
+# Go All the Way to Egypt to See Pyramids? No! Go to Mexico
 
 The Pyramids at Giza appear on many bucket lists. And rightly so because they are spectacular, and they’re also close to other magnificent ruins. But it’s often forgotten that the Mayan peoples of Central America were also great builders and produced some very impressive pyramids. Mexico has a clutch that are easily accessible so if you have a hankering to ramble among ruins and peer from the top of a pyramid, get down south of the border.
 
@@ -54,18 +54,18 @@ Will you be calling in on Mexico’s Mayan ruins any time soon?
 
 ## Related Posts
 
-- [reality travel shows](https://travel.allwomenstalk.com/vacation-spots-youve-seen-on-reality-tv-that-you-should-visit-irl/)
-- [bargain all inclusive](https://travel.allwomenstalk.com/this-years-best-bargain-caribbean-all-inclusive-resorts/)
-- [chichilianne hotels](https://travel.allwomenstalk.com/places-where-you-can-really-escape-from-the-daily-grind/)
-- [bucket list trips you can afford](https://travel.allwomenstalk.com/think-you-cant-afford-a-bucket-list-try-these-fabulous-freebies-around-the-world/)
-- [meaning of immersive](https://travel.allwomenstalk.com/looking-for-travel-with-a-deeper-meaning-try-an-immersive-vacation/)
-- [fountain in rome to make a wish](https://travel.allwomenstalk.com/best-places-in-the-world-to-make-a-wish/)
-- [best vacations for friends](https://travel.allwomenstalk.com/the-best-vacations-for-bffs-to-dream-about-taking-together/)
-- [live life african safari getaways](https://travel.allwomenstalk.com/why-every-girl-should-include-an-african-safari-on-her-bucket-list/)
-- [water theme park uae](https://travel.allwomenstalk.com/make-a-splash-at-the-best-water-parks-in-the-world/)
 - [hobbit house usa](https://travel.allwomenstalk.com/take-a-journey-to-middle-earth-hobbit-houses-you-can-rent-for-vacation/)
-- [7 Wonders of Egypt ...](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [Grand Canyon National Park ...](https://allwomenstalk.com/grand-canyon-national-park/)
+- [meaning of immersive](https://travel.allwomenstalk.com/looking-for-travel-with-a-deeper-meaning-try-an-immersive-vacation/)
+- [bucket list trips you can afford](https://travel.allwomenstalk.com/think-you-cant-afford-a-bucket-list-try-these-fabulous-freebies-around-the-world/)
+- [bargain all inclusive](https://travel.allwomenstalk.com/this-years-best-bargain-caribbean-all-inclusive-resorts/)
+- [reality travel shows](https://travel.allwomenstalk.com/vacation-spots-youve-seen-on-reality-tv-that-you-should-visit-irl/)
+- [live life african safari getaways](https://travel.allwomenstalk.com/why-every-girl-should-include-an-african-safari-on-her-bucket-list/)
+- [fountain in rome to make a wish](https://travel.allwomenstalk.com/best-places-in-the-world-to-make-a-wish/)
+- [chichilianne hotels](https://travel.allwomenstalk.com/places-where-you-can-really-escape-from-the-daily-grind/)
+- [water theme park uae](https://travel.allwomenstalk.com/make-a-splash-at-the-best-water-parks-in-the-world/)
+- [best vacations for friends](https://travel.allwomenstalk.com/the-best-vacations-for-bffs-to-dream-about-taking-together/)
+- [7 Wonders of Egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [Grand Canyon National Park](https://allwomenstalk.com/grand-canyon-national-park/)
 
 ## Site Information
 

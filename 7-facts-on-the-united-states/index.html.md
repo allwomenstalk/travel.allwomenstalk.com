@@ -1,12 +1,12 @@
 ---
-title: "7 Facts on the United States ..."
-description: "Juneau is the Largest City; Disease Took out Most of the Soldiers in the Civil War; At Least 140 US Cities and Towns Have ‘Christmas’ in Their Names"
+title: "7 Facts on the United States"
+description: "These 7 facts on the United States are just a handful that I came across."
 url: "https://travel.allwomenstalk.com/7-facts-on-the-united-states/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Facts on the United States ...
+# 7 Facts on the United States
 
 These 7 facts on the United States are just a handful that I came across. There were tons and tons to choose from, but I felt this list includes the most interesting ones. I hope you have fun reading these and feel free to supply a few fun facts of your own that you might have, whether they are about the US or your country.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [freefotouk](https://www.flickr.com/photos/freefoto/2194433483
 
 ## Related Posts
 
-- [facts about chupacabras](https://twilight.allwomenstalk.com/5-facts-on-the-goat-sucker/)
-- [5 Facts on Dracula ...](https://twilight.allwomenstalk.com/5-facts-on-dracula/)
-- [5 Cool Facts on Bats ...](https://twilight.allwomenstalk.com/5-cool-facts-on-bats/)
-- [5 Things You Should Know about Vampires ...](https://twilight.allwomenstalk.com/5-things-you-should-know-about-vampires/)
-- [5 Cool Facts on Spiders ...](https://twilight.allwomenstalk.com/5-cool-facts-on-spiders/)
+- [5 Things You Should Know about Vampires](https://twilight.allwomenstalk.com/5-things-you-should-know-about-vampires/)
 - [facts about paganism](https://twilight.allwomenstalk.com/5-facts-on-pagans/)
-- [5 facts about spiders](https://twilight.allwomenstalk.com/5-facts-on-spiders/)
-- [5 Interesting Facts on Snakes ...](https://twilight.allwomenstalk.com/5-interesting-facts-on-snakes/)
 - [5 facts about witchcraft](https://twilight.allwomenstalk.com/5-facts-on-witchcraft/)
+- [5 Facts on Dracula](https://twilight.allwomenstalk.com/5-facts-on-dracula/)
+- [5 facts about spiders](https://twilight.allwomenstalk.com/5-facts-on-spiders/)
+- [5 Interesting Facts on Snakes](https://twilight.allwomenstalk.com/5-interesting-facts-on-snakes/)
 - [facts of salem witch trials](https://twilight.allwomenstalk.com/5-facts-on-salem-witch-trials/)
-- [7 Facts on Florida ...](https://travel.allwomenstalk.com/7-facts-on-florida/)
-- [7 Facts on Islam ...](https://travel.allwomenstalk.com/7-facts-on-islam/)
+- [facts about chupacabras](https://twilight.allwomenstalk.com/5-facts-on-the-goat-sucker/)
+- [5 Cool Facts on Bats](https://twilight.allwomenstalk.com/5-cool-facts-on-bats/)
+- [5 Cool Facts on Spiders](https://twilight.allwomenstalk.com/5-cool-facts-on-spiders/)
+- [7 Facts on Florida](https://travel.allwomenstalk.com/7-facts-on-florida/)
+- [7 Facts on Islam](https://travel.allwomenstalk.com/7-facts-on-islam/)
 
 ## Site Information
 

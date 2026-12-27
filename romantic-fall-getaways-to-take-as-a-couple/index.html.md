@@ -1,12 +1,12 @@
 ---
-title: "7 Romantic Fall Getaways to Take as a Couple ..."
-description: "Cooperstown, New York; Ivans, Utah; Jackson Hole, Wyoming; Natchez, Mississippi; Bristol, Rhode Island"
+title: "7 Romantic Fall Getaways to Take as a Couple"
+description: "If you want to spend quality time with your man on vacation, you need to pick the right spot to visit."
 url: "https://travel.allwomenstalk.com/romantic-fall-getaways-to-take-as-a-couple/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-10-25"
 ---
 
-# 7 Romantic Fall Getaways to Take as a Couple ...
+# 7 Romantic Fall Getaways to Take as a Couple
 
 If you want to spend quality time with your man on vacation, you need to pick the right spot to visit. [Redbook Mag](https://www.redbookmag.com/love-sex/relationships/g2916/romantic-fall-weekend-getaways/?slide=8) has some romantic ideas for you, and here they are:
 
@@ -56,18 +56,18 @@ Where would you love to go on vacation next?
 
 ## Related Posts
 
-- [A Valentine's Day Story for Singles ...](https://love.allwomenstalk.com/a-valentines-day-story-for-singles/)
-- [rick roll valentines card](https://love.allwomenstalk.com/funny-valentines-day-cards-for-your-sweetheart/)
-- [10 Ways to Show Your Boobs Some Major Love ...](https://health.allwomenstalk.com/ways-to-show-your-boobs-some-love/)
-- [How to Make Valentine's Day Special for Your Child...](https://parenting.allwomenstalk.com/how-to-make-valentines-day-special-for-your-children/)
 - [thanksgiving dinner date](https://love.allwomenstalk.com/short-story-thanksgiving-dinner-date/)
 - [christmas romance ideas](https://love.allwomenstalk.com/dates-to-go-on-around-the-holidays/)
-- [Short Story: Mistletoe Kisses ...](https://love.allwomenstalk.com/short-story-mistletoe-kisses/)
-- [Check out the Special Valentine's Menu at Starbuck...](https://food.allwomenstalk.com/the-secret-valentines-menu-at-starbucks/)
-- [How to Respond to 'I Love You' when You Don't Feel...](https://love.allwomenstalk.com/how-to-respond-to-i-love-you-when-you-dont-feel-the-same/)
-- [The Beautiful (and Sometimes Strange) Ways Love is...](https://love.allwomenstalk.com/the-beautiful-and-sometimes-strange-ways-love-is-celebrated-around-the-world/)
-- [7 Ideas for Romantic Vacations ...](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
-- [8 Romantic Ideas for Summer Dates ...](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
+- [Short Story: Mistletoe Kisses](https://love.allwomenstalk.com/short-story-mistletoe-kisses/)
+- [How to Respond to 'I Love You' when You Don't Feel the Same](https://love.allwomenstalk.com/how-to-respond-to-i-love-you-when-you-dont-feel-the-same/)
+- [The Beautiful (and Sometimes Strange) Ways Love is Celebrated around the World](https://love.allwomenstalk.com/the-beautiful-and-sometimes-strange-ways-love-is-celebrated-around-the-world/)
+- [A Valentine's Day Story for Singles](https://love.allwomenstalk.com/a-valentines-day-story-for-singles/)
+- [10 Ways to Show Your Boobs Some Major Love](https://health.allwomenstalk.com/ways-to-show-your-boobs-some-love/)
+- [rick roll valentines card](https://love.allwomenstalk.com/funny-valentines-day-cards-for-your-sweetheart/)
+- [How to Make Valentine's Day Special for Your Children](https://parenting.allwomenstalk.com/how-to-make-valentines-day-special-for-your-children/)
+- [Check out the Special Valentine's Menu at Starbucks](https://food.allwomenstalk.com/the-secret-valentines-menu-at-starbucks/)
+- [7 Ideas for Romantic Vacations](https://travel.allwomenstalk.com/7-ideas-for-romantic-vacations/)
+- [8 Romantic Ideas for Summer Dates](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
 
 ## Site Information
 

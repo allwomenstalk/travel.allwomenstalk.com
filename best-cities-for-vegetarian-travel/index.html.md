@@ -1,12 +1,12 @@
 ---
-title: "9 Best Cities for Vegetarian Travel ..."
-description: "Chiang Mai, Thailand; Vancouver, Canada; London, England; Bangalore, India; Sydney, Australia"
+title: "9 Best Cities for Vegetarian Travel"
+description: "Vegetarian travel used to be something we associated with hippies and bohos backpacking their way through India, Thailand and South America."
 url: "https://travel.allwomenstalk.com/best-cities-for-vegetarian-travel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Best Cities for Vegetarian Travel ...
+# 9 Best Cities for Vegetarian Travel
 
 Vegetarian travel used to be something we associated with hippies and bohos backpacking their way through India, Thailand and South America. How things have changed. As the world has embraced vegetarianism as a chosen way of life, so have all the things associated with not eating meat. In the past, finding vegetarian food in many locations around the world was something of a struggle with many people seeing vegetarianism as far from the norm but thankfully now, there are many vegetarian restaurants throughout the world with some excellent cuisine on offer so vegetarian travel is a great deal easier. Let’s take a short visit to the cities where the vegetable is king!
 
@@ -50,18 +50,18 @@ Vegetarian travel doesn’t have to be tricky and with careful selection, there 
 
 ## Related Posts
 
+- [10 Top Countries to Visit in 2013](https://travel.allwomenstalk.com/top-countries-to-visit-in/)
+- [8 Top US Destinations for 2013](https://travel.allwomenstalk.com/top-us-destinations-for/)
+- [7 Big Island Hawaiian Adventures](https://travel.allwomenstalk.com/big-island-hawaiian-adventures/)
 - [kid friendly travel destinations](https://travel.allwomenstalk.com/kid-friendly-vacations/)
-- [7 Big Island Hawaiian Adventures ...](https://travel.allwomenstalk.com/big-island-hawaiian-adventures/)
-- [8 Top US Destinations for 2013 ...](https://travel.allwomenstalk.com/top-us-destinations-for/)
-- [7 Races at Disney World ...](https://weightloss.allwomenstalk.com/races-at-disney-world/)
-- [20 Fabulous Beaches for 2013 ...](https://travel.allwomenstalk.com/fabulous-beaches-for/)
-- [loreal color riche le smoky unforgettable](https://travel.allwomenstalk.com/family-friendly-activities-in-hawaii/)
-- [10 Top Countries to Visit in 2013 ...](https://travel.allwomenstalk.com/top-countries-to-visit-in/)
-- [8 Terrific Travel Trips in Tasmania ...](https://travel.allwomenstalk.com/terrific-travel-trips-in-tasmania/)
+- [7 Races at Disney World](https://weightloss.allwomenstalk.com/races-at-disney-world/)
+- [20 Fabulous Beaches for 2013](https://travel.allwomenstalk.com/fabulous-beaches-for/)
 - [fun cruise](https://travel.allwomenstalk.com/fun-cruise-trips/)
+- [loreal color riche le smoky unforgettable](https://travel.allwomenstalk.com/family-friendly-activities-in-hawaii/)
+- [8 Terrific Travel Trips in Tasmania](https://travel.allwomenstalk.com/terrific-travel-trips-in-tasmania/)
 - [american islands](https://travel.allwomenstalk.com/american-islands-to-visit/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Most Expensive Cities in the World 2012 ..."
-description: "Melbourne, Australia; Sydney , Australia; Paris, France; Oslo, Norway; Osaka, Japan"
+title: "8 Most Expensive Cities in the World 2012"
+description: "Most of us have our own ideas on which of the most expensive cities but these are a personal point of view."
 url: "https://travel.allwomenstalk.com/most-expensive-cities-in-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Most Expensive Cities in the World 2012 ...
+# 8 Most Expensive Cities in the World 2012
 
 Most of us have our own ideas on which of the most expensive cities but these are a personal point of view. Every year various lists of the most expensive cities in the world are prepared by business publications, travel guides or economic institutions. These lists are compiled on various indices to allow a rational comparison. Although the most expensive cities may appear in a different order on the various lists, essentially the lists contain the same locations. Most of the entries on the lists are expected, but every now and then up pops a surprise. Here are 8 Most Expensive Cities in the World 2012.
 
@@ -58,22 +58,20 @@ Serene, beautiful Zurich tops the pile of our most expensive cities. Maybe it’
 
 There are many millions of people who live in these expensive cities. If you lived in one of the 8 Most Expensive Cities in the World 2012, how would you cope? If you are going to visit one of these cities why not check out the advice here [travel.allwomenstalk.com](https://travel.allwomenstalk.com/ways-to-visit-expensive-cities-on-a-budget/)
 
-Top Image Source: [flickr.com](https://farm5.static.flickr.com/4143/4744078205_dfbd913da9.jpg)
-
 ## Related Posts
 
-- [8 Best Shopping Experiences in Bangkok ...](https://travel.allwomenstalk.com/best-shopping-experiences-in-bangkok/)
-- [amazing things in california](https://travel.allwomenstalk.com/amazing-things-to-see-in-california/)
+- [7 Endangered American Landmarks](https://travel.allwomenstalk.com/endangered-american-landmarks/)
 - [caverns of sonora facts](https://travel.allwomenstalk.com/great-places-to-go-in-texas/)
-- [8 Terrific Reasons to Visit Tallinn ...](https://travel.allwomenstalk.com/terrific-reasons-to-visit-tallinn/)
+- [8 Simply Special Reasons to Visit South Africa](https://travel.allwomenstalk.com/simply-special-reasons-to-visit-south-africa/)
+- [8 Best Shopping Experiences in Bangkok](https://travel.allwomenstalk.com/best-shopping-experiences-in-bangkok/)
+- [8 Places to Enjoy the Wonderful Colors of Fall](https://travel.allwomenstalk.com/places-to-enjoy-the-wonderful-colors-of-fall/)
+- [7 Great Things to do in Tel Aviv](https://travel.allwomenstalk.com/great-things-to-do-in-tel-aviv/)
+- [amazing things in california](https://travel.allwomenstalk.com/amazing-things-to-see-in-california/)
 - [top destinations for guided tours](https://travel.allwomenstalk.com/world-famous-destinations-best-seen-on-a-guided-tour/)
-- [7 Great Things to do in Tel Aviv ...](https://travel.allwomenstalk.com/great-things-to-do-in-tel-aviv/)
-- [7 Endangered American Landmarks ...](https://travel.allwomenstalk.com/endangered-american-landmarks/)
-- [7 Fashion Museums from around the World ...](https://fashion.allwomenstalk.com/fashion-museums-from-around-the-world/)
-- [8 Places to Enjoy the Wonderful Colors of Fall ...](https://travel.allwomenstalk.com/places-to-enjoy-the-wonderful-colors-of-fall/)
-- [8 Simply Special Reasons to Visit South Africa ...](https://travel.allwomenstalk.com/simply-special-reasons-to-visit-south-africa/)
-- [10 Best Luxury Hotels in the World ...](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
-- [10 Best Budget Destinations for 2012 ...](https://travel.allwomenstalk.com/best-budget-destinations-for/)
+- [7 Fashion Museums from around the World](https://fashion.allwomenstalk.com/fashion-museums-from-around-the-world/)
+- [8 Terrific Reasons to Visit Tallinn](https://travel.allwomenstalk.com/terrific-reasons-to-visit-tallinn/)
+- [10 Best Luxury Hotels in the World](https://travel.allwomenstalk.com/best-luxury-hotels-in-the-world/)
+- [10 Best Budget Destinations for 2012](https://travel.allwomenstalk.com/best-budget-destinations-for/)
 
 ## Site Information
 

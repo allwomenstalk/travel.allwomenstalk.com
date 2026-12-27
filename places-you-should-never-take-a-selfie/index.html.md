@@ -1,12 +1,12 @@
 ---
-title: "9 Places You Should Never Take a Selfie ..."
-description: "Holocaust Memorials/Concentration Camps; 9/11 Memorial; Wild Animals; On the Move; Cliff Edges"
+title: "9 Places You Should Never Take a Selfie"
+description: "It’s become a worldwide obsession. Social media is full of selfies."
 url: "https://travel.allwomenstalk.com/places-you-should-never-take-a-selfie/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-02-23"
 ---
 
-# 9 Places You Should Never Take a Selfie ...
+# 9 Places You Should Never Take a Selfie
 
 It’s become a worldwide obsession. Social media is full of selfies. It seems like any time, any place, anywhere is an opportunity to take a photo of yourself. The thing about selfies for travel is that no longer do you have to rely on someone else snapping you in front of a great view or major attraction – enter the selfie stick! But despite their popularity and entrance to the mainstream, there is a matter of etiquette and that includes some places you should never take a selfie.
 
@@ -50,18 +50,18 @@ Want to know a secret? I have NEVER ever taken a selfie!
 
 ## Related Posts
 
-- [full figured woman](https://inspiration.allwomenstalk.com/never-say-these-things-to-full-figured-women/)
-- [zip mouth gif](https://love.allwomenstalk.com/things-to-keep-to-yourself-when-talking-to-a-bisexual-girl/)
 - [sleep on the wet spot](https://love.allwomenstalk.com/things-your-partner-never-ever-wants-you-to-do-in-bed/)
-- [do guys like virgins?](https://love.allwomenstalk.com/things-guys-shouldnt-say-to-girls-who-are-virgins/)
-- [i dont owe you an explanation](https://inspiration.allwomenstalk.com/heres-the-1-5-things-you-dont-owe-anyone-ever/)
+- [full figured woman](https://inspiration.allwomenstalk.com/never-say-these-things-to-full-figured-women/)
+- [17 Things You Should Never Say during Sex](https://love.allwomenstalk.com/things-you-should-never-say-during-sex/)
 - [things that happened in the 90s](https://lifestyle.allwomenstalk.com/things-that-were-acceptable-in-the-90s-but-arent-okay-today/)
-- [did i turn him off](https://love.allwomenstalk.com/small-things-youre-saying-that-are-turning-him-off/)
-- [17 Things You Should Never Say during Sex ...](https://love.allwomenstalk.com/things-you-should-never-say-during-sex/)
-- [things to do to annoy someone](https://lifestyle.allwomenstalk.com/things-you-do-that-utterly-and-completely-annoy-people-around-you/)
+- [do guys like virgins?](https://love.allwomenstalk.com/things-guys-shouldnt-say-to-girls-who-are-virgins/)
 - [turn off the bedroom](https://love.allwomenstalk.com/totally-turn-off-things-that-guys-should-never-see-in-your-bedroom-seriously/)
-- [7 Worst Tattoos That You Should Never Get ...](https://lifestyle.allwomenstalk.com/worst-tattoos-that-you-should-never-get/)
-- [10 Foods to Never Put in Your Mouth ...](https://allwomenstalk.com/10-foods-to-never-put-in-your-mouth/)
+- [things to do to annoy someone](https://lifestyle.allwomenstalk.com/things-you-do-that-utterly-and-completely-annoy-people-around-you/)
+- [i dont owe you an explanation](https://inspiration.allwomenstalk.com/heres-the-1-5-things-you-dont-owe-anyone-ever/)
+- [did i turn him off](https://love.allwomenstalk.com/small-things-youre-saying-that-are-turning-him-off/)
+- [zip mouth gif](https://love.allwomenstalk.com/things-to-keep-to-yourself-when-talking-to-a-bisexual-girl/)
+- [7 Worst Tattoos That You Should Never Get](https://lifestyle.allwomenstalk.com/worst-tattoos-that-you-should-never-get/)
+- [10 Foods to Never Put in Your Mouth](https://allwomenstalk.com/10-foods-to-never-put-in-your-mouth/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "25 Examples of Gothic Churches from around the World ..."
-description: "Look up; Washington National Cathedral; Light Show; The Cathedral of St. Peter; Cologne, Germany"
+title: "25 Examples of Gothic Churches from around the World"
+description: "Gothic churches are something you'll see all over the place in older parts of the world. That includes cities all over Europe."
 url: "https://travel.allwomenstalk.com/examples-of-gothic-churches-from-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 25 Examples of Gothic Churches from around the World ...
+# 25 Examples of Gothic Churches from around the World
 
 Gothic churches are something you'll see all over the place in older parts of the world. That includes cities all over Europe. What I love about them is the incredible amount of detail they contain. I mean, can you even imagine the time it would take to make something so gorgeous? Take a peek at these Gothic churches and you may just know where you want to go for your next vacation.
 
@@ -179,18 +179,18 @@ What's your favorite Gothic church? After my trip to Paris, I have to say that N
 
 ## Related Posts
 
-- [twilight poem 57](https://travel.allwomenstalk.com/sights-of-ireland-that-will-make-you-green-with-envy/)
 - [central perk cafe from friends](https://travel.allwomenstalk.com/tv-show-cafes-and-restaurants-you-can-actually-visit/)
-- [spiral floating staircase](https://lifestyle.allwomenstalk.com/amazing-staircases-youll-want-to-climb/)
-- [blue objects in nature](https://lifestyle.allwomenstalk.com/things-that-show-the-beauty-of-blue/)
+- [twilight poem 57](https://travel.allwomenstalk.com/sights-of-ireland-that-will-make-you-green-with-envy/)
 - [india beautiful pictures](https://travel.allwomenstalk.com/pictures-of-the-beautiful-and-colorful-people-of-india/)
-- [heart lake near me](https://travel.allwomenstalk.com/heart-shaped-lakes-around-the-world/)
 - [australia sights](https://travel.allwomenstalk.com/sights-of-australia-that-will-make-you-yearn-for-a-trip-down-under/)
 - [new england during fall](https://travel.allwomenstalk.com/breathtaking-examples-of-fall-in-new-england/)
+- [blue objects in nature](https://lifestyle.allwomenstalk.com/things-that-show-the-beauty-of-blue/)
+- [heart lake near me](https://travel.allwomenstalk.com/heart-shaped-lakes-around-the-world/)
+- [spiral floating staircase](https://lifestyle.allwomenstalk.com/amazing-staircases-youll-want-to-climb/)
 - [hipster stores](https://fashion.allwomenstalk.com/brilliant-hipster-vintage-shops-around-the-world/)
 - [san francisco sights](https://travel.allwomenstalk.com/sights-of-san-francisco-the-city-on-the-bay/)
-- [Old North Church in Boston ...](https://allwomenstalk.com/old-north-church-in-boston/)
-- [10 Beautifully Strange Buildings I Want to See ...](https://allwomenstalk.com/10-beautifully-strange-buildings-i-want-to-see/)
+- [Old North Church in Boston](https://allwomenstalk.com/old-north-church-in-boston/)
+- [10 Beautifully Strange Buildings I Want to See](https://allwomenstalk.com/10-beautifully-strange-buildings-i-want-to-see/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Essentials to Pack when Touring a New City ..."
-description: "Comfortable Shoes; A Cross-body Bag; Layers!; A Camera; Transitional Outfits"
+title: "7 Essentials to Pack when Touring a New City"
+description: "Whenever you're touring a new city, it's always super important to know the things you need to pack in order to have a comfortable and memorable…"
 url: "https://travel.allwomenstalk.com/essentials-to-pack-when-touring-a-new-city/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Essentials to Pack when Touring a New City ...
+# 7 Essentials to Pack when Touring a New City
 
 Whenever you're touring a new city, it's always super important to know the things you need to pack in order to have a comfortable and memorable experience! As I'm approaching my next trip (Washington DC), I've been thinking hard about what items are essential when touring a new city - especially when planning full days of adventure. I always tend to pack too light with inappropriate footwear, so this time around I'm doing some planning in advance! Here are some essential items you need to bring with you on your next vacation to a new city.
 
@@ -42,18 +42,18 @@ Traveling to a new city or location is always exciting and adventurous! Travelin
 
 ## Related Posts
 
-- [things to know before flying](https://travel.allwomenstalk.com/definitive-tips-on-flying-everyone-should-know/)
-- [trip with parents](https://travel.allwomenstalk.com/questions-your-parents-will-ask-when-you-tell-them-youre-taking-a-round-the-world-trip/)
-- [what's not allowed on carry on](https://travel.allwomenstalk.com/items-not-allowed-in-hand-luggage-and-carry-ons/)
-- [scoops ahoy coles](https://travel.allwomenstalk.com/must-haves-for-easy-travel/)
-- [take off one accessory before leaving the house](https://lifestyle.allwomenstalk.com/important-things-to-do-before-you-leave-the-house/)
-- [what do i do during a layover](https://travel.allwomenstalk.com/fine-ways-to-keep-yourself-busy-during-a-layover/)
-- [how to fulfill your wanderlust](https://travel.allwomenstalk.com/ways-to-feed-your-wanderlust/)
 - [top travel journals](https://travel.allwomenstalk.com/super-travel-journals-to-record-your-own-travelogues/)
-- [what should we do to visit another country](https://travel.allwomenstalk.com/things-you-must-do-when-visiting-another-country/)
+- [scoops ahoy coles](https://travel.allwomenstalk.com/must-haves-for-easy-travel/)
+- [things to know before flying](https://travel.allwomenstalk.com/definitive-tips-on-flying-everyone-should-know/)
+- [what's not allowed on carry on](https://travel.allwomenstalk.com/items-not-allowed-in-hand-luggage-and-carry-ons/)
 - [how do i travel with a group](https://travel.allwomenstalk.com/tips-for-travelling-in-a-group/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [trip with parents](https://travel.allwomenstalk.com/questions-your-parents-will-ask-when-you-tell-them-youre-taking-a-round-the-world-trip/)
+- [how to fulfill your wanderlust](https://travel.allwomenstalk.com/ways-to-feed-your-wanderlust/)
+- [what should we do to visit another country](https://travel.allwomenstalk.com/things-you-must-do-when-visiting-another-country/)
+- [what do i do during a layover](https://travel.allwomenstalk.com/fine-ways-to-keep-yourself-busy-during-a-layover/)
+- [take off one accessory before leaving the house](https://lifestyle.allwomenstalk.com/important-things-to-do-before-you-leave-the-house/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 

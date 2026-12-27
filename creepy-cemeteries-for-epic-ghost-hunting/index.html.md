@@ -1,12 +1,12 @@
 ---
-title: "7 Creepy Cemeteries for Epic Ghost Hunting ..."
-description: "Haworth Cemetery, England; St. Louis Cemetery #1, New Orleans; Western Burial Ground, Maryland; Père Lachaise, Paris; Resurrection Cemetery, Chicago"
+title: "7 Creepy Cemeteries for Epic Ghost Hunting"
+description: "Creepy cemeteries are all over the globe and if you’re into the paranormal, it can be really fun to check them out."
 url: "https://travel.allwomenstalk.com/creepy-cemeteries-for-epic-ghost-hunting/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-30"
 ---
 
-# 7 Creepy Cemeteries for Epic Ghost Hunting ...
+# 7 Creepy Cemeteries for Epic Ghost Hunting
 
 Creepy cemeteries are all over the globe and if you’re into the paranormal, it can be really fun to check them out. With all the new ghost hunting shows dominating television these days, it’s exciting to get in on the trend. If you’re also a world traveler, it’s a great way to explore places you might never think to otherwise. Check out this short list of creepy cemeteries to get yourself started with and then let me know if you have any other favorites.
 
@@ -56,18 +56,18 @@ Do you like to tour old cemeteries? I think it’s interesting to get a sense of
 
 ## Related Posts
 
-- [great rail travel](https://travel.allwomenstalk.com/great-rail-journeys-around-the-world/)
-- [marilyn monroe height and weight](https://travel.allwomenstalk.com/places-to-pay-homage-to-marilyn-monroe/)
 - [botswana places to visit](https://travel.allwomenstalk.com/places-to-visit-in-botswana/)
-- [canadian haunted house](https://travel.allwomenstalk.com/more-haunted-locations-in-canada/)
 - [best places to visit in zimbabwe](https://travel.allwomenstalk.com/top-attractions-of-zimbabwe/)
 - [places to visit in belgium](https://travel.allwomenstalk.com/amazing-places-to-visit-in-belgium/)
-- [🤔 which city is considered the country music capi...](https://travel.allwomenstalk.com/music-meccas-around-the-world/)
-- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
-- [darjeeling chowk bazar](https://travel.allwomenstalk.com/attractions-and-things-to-do-in-darjeeling/)
+- [🤔 which city is considered the country music capital of the world?](https://travel.allwomenstalk.com/music-meccas-around-the-world/)
+- [marilyn monroe height and weight](https://travel.allwomenstalk.com/places-to-pay-homage-to-marilyn-monroe/)
+- [canadian haunted house](https://travel.allwomenstalk.com/more-haunted-locations-in-canada/)
 - [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
-- [7 Most Haunted Hotels from around the World ...](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
-- [5 Most Haunted Places ...](https://twilight.allwomenstalk.com/5-most-haunted-places/)
+- [great rail travel](https://travel.allwomenstalk.com/great-rail-journeys-around-the-world/)
+- [darjeeling chowk bazar](https://travel.allwomenstalk.com/attractions-and-things-to-do-in-darjeeling/)
+- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
+- [7 Most Haunted Hotels from around the World](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
+- [5 Most Haunted Places](https://twilight.allwomenstalk.com/5-most-haunted-places/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Places in the World That Inspired Authors ..."
-description: "Washington, D.C; Edinburgh, Scotland; St. Petersburg, Russia; Paris, France; London, England"
+title: "7 Places in the World That Inspired Authors"
+description: "Creative muses come in many forms and that includes places that inspired authors."
 url: "https://travel.allwomenstalk.com/places-in-the-world-that-inspired-authors/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Places in the World That Inspired Authors ...
+# 7 Places in the World That Inspired Authors
 
 Creative muses come in many forms and that includes places that inspired authors. You might have already seen my article on places that inspired works of art, so I thought it would be just as fun to look at locations that prompted a writer to produce a literary tour de force. Excuse my little indulgence because although there are many, many places that inspired authors, these are some of my favorites – both in terms of location and writers/stories.
 
@@ -57,17 +57,17 @@ I could also have mentioned the gorgeous Greek island of Santorini (Lord Byron),
 ## Related Posts
 
 - [best things to do new york city](https://travel.allwomenstalk.com/touristy-things-to-do-in-new-york-city/)
+- [casual places for dinner](https://travel.allwomenstalk.com/of-americas-best-casual-restaurants/)
+- [carparthian](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-romania/)
 - [best small towns to visit in new england](https://travel.allwomenstalk.com/small-new-england-towns-that-you-must-visit/)
-- [things in india](https://travel.allwomenstalk.com/things-to-do-in-india-before-you-die/)
 - [sandeman tours london](https://travel.allwomenstalk.com/free-walking-tours-in-south-america/)
 - [dutch restaurant cape town](https://travel.allwomenstalk.com/awesome-restaurants-in-cape-town-for-a-taste-of-south-africa/)
-- [casual places for dinner](https://travel.allwomenstalk.com/of-americas-best-casual-restaurants/)
-- [most beautiful swimming pool in the world](https://travel.allwomenstalk.com/of-the-worlds-coolest-swimming-pools/)
 - [tours to south east asia](https://travel.allwomenstalk.com/free-walking-tours-in-south-east-asia/)
+- [things in india](https://travel.allwomenstalk.com/things-to-do-in-india-before-you-die/)
 - [family chain restaurants](https://parenting.allwomenstalk.com/super-kid-friendly-restaurant-chains-youll-feel-right-at-home-in/)
-- [carparthian](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-romania/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [10 Places to Visit in the World ...](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
+- [most beautiful swimming pool in the world](https://travel.allwomenstalk.com/of-the-worlds-coolest-swimming-pools/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [10 Places to Visit in the World](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
 
 ## Site Information
 

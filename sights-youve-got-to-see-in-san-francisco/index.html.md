@@ -1,12 +1,12 @@
 ---
-title: "7 Sights You've Got to See in San Francisco ..."
-description: "Golden Gate Bridge; Union Square; Fisherman's Wharf; Boudin Museum and Bakery; Lombard Street"
+title: "7 Sights You've Got to See in San Francisco"
+description: "If you have never visited the City by the Bay, these are some touristy sights in San Francisco you've got to see!"
 url: "https://travel.allwomenstalk.com/sights-youve-got-to-see-in-san-francisco/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Sights You've Got to See in San Francisco ...
+# 7 Sights You've Got to See in San Francisco
 
 If you have never visited the City by the Bay, these are some touristy sights in San Francisco you've got to see! The city of San Francisco as well as the surrounding areas (East Bay and beyond), all have some worthwhile attractions that any passing visitor should see, however, I am going to touch on just a few sights in San Francisco you've got to see.
 
@@ -44,16 +44,16 @@ If you haven't yet visited, definitely add San Francisco to your travel agenda. 
 
 - [haunted house scotland](https://travel.allwomenstalk.com/haunted-places-in-scotland-that-are-seriously-spooky/)
 - [kellys irish pub austin](https://travel.allwomenstalk.com/us-irish-pubs-to-celebrate-st-patricks-day/)
-- [places to visit in belgium](https://travel.allwomenstalk.com/amazing-places-to-visit-in-belgium/)
-- [best places to visit in zimbabwe](https://travel.allwomenstalk.com/top-attractions-of-zimbabwe/)
 - [haunted cemeteries in new orleans](https://travel.allwomenstalk.com/creepy-cemeteries-for-epic-ghost-hunting/)
-- [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
-- [canadian haunted house](https://travel.allwomenstalk.com/more-haunted-locations-in-canada/)
-- [marilyn monroe height and weight](https://travel.allwomenstalk.com/places-to-pay-homage-to-marilyn-monroe/)
 - [botswana places to visit](https://travel.allwomenstalk.com/places-to-visit-in-botswana/)
-- [🤔 which city is considered the country music capi...](https://travel.allwomenstalk.com/music-meccas-around-the-world/)
-- [7 Sights to See in Germany ...](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
-- [10 Things to See in Boston ...](https://travel.allwomenstalk.com/things-to-see-in-boston/)
+- [best places to visit in zimbabwe](https://travel.allwomenstalk.com/top-attractions-of-zimbabwe/)
+- [places to visit in belgium](https://travel.allwomenstalk.com/amazing-places-to-visit-in-belgium/)
+- [🤔 which city is considered the country music capital of the world?](https://travel.allwomenstalk.com/music-meccas-around-the-world/)
+- [marilyn monroe height and weight](https://travel.allwomenstalk.com/places-to-pay-homage-to-marilyn-monroe/)
+- [canadian haunted house](https://travel.allwomenstalk.com/more-haunted-locations-in-canada/)
+- [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
+- [7 Sights to See in Germany](https://travel.allwomenstalk.com/sights-to-see-in-germany/)
+- [10 Things to See in Boston](https://travel.allwomenstalk.com/things-to-see-in-boston/)
 
 ## Site Information
 

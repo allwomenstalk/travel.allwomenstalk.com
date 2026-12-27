@@ -1,12 +1,12 @@
 ---
-title: "7 Things to See and do in Antigua ..."
-description: "Stingray City; Donkey Sanctuary; Betty’s Hope; Devil’s Bridge; Shirley Heights"
+title: "7 Things to See and do in Antigua"
+description: "Stunning inland scenery, charming villages and glorious beaches – it’s no wonder that Antigua is a popular honeymoon destination."
 url: "https://travel.allwomenstalk.com/things-to-see-and-do-in-antigua/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Things to See and do in Antigua ...
+# 7 Things to See and do in Antigua
 
 Stunning inland scenery, charming villages and glorious beaches – it’s no wonder that Antigua is a popular honeymoon destination. It’s one of the most visited islands in the Caribbean because not only does it look gorgeous, there are plenty of great attractions and things to see and do in Antigua other than lying on the sand soaking up the tropical sun.
 
@@ -57,17 +57,17 @@ I bet you’re already browsing ticket sites to book you vacation to Antigua –
 ## Related Posts
 
 - [50 cities to visit in your lifetime](https://travel.allwomenstalk.com/here-are-the-cities-to-visit-before-you-die/)
-- [castles in disney movies](https://travel.allwomenstalk.com/gorgeous-castles-that-should-belong-in-disney-movies/)
 - [best food trucks in london](https://food.allwomenstalk.com/london-food-trucks-you-dont-want-to-miss/)
-- [wildlife parks in africa](https://travel.allwomenstalk.com/the-amazing-wildlife-of-africas-national-parks-and-game-reserves/)
-- [famous domes in rome](https://travel.allwomenstalk.com/of-the-most-magnificent-domes-in-the-world/)
-- [what to do in nova scotia](https://travel.allwomenstalk.com/here-are-the-best-places-to-visit-in-nova-scotia/)
 - [famous norwegian paintings](https://travel.allwomenstalk.com/of-the-worlds-most-famous-paintings-and-where-you-can-see-them/)
+- [what to do in nova scotia](https://travel.allwomenstalk.com/here-are-the-best-places-to-visit-in-nova-scotia/)
+- [world's largest lava lamp](https://travel.allwomenstalk.com/when-you-see-these-kitsch-roadside-attractions-youll-wonder-why-just-why/)
+- [famous domes in rome](https://travel.allwomenstalk.com/of-the-most-magnificent-domes-in-the-world/)
+- [wildlife parks in africa](https://travel.allwomenstalk.com/the-amazing-wildlife-of-africas-national-parks-and-game-reserves/)
+- [castles in disney movies](https://travel.allwomenstalk.com/gorgeous-castles-that-should-belong-in-disney-movies/)
 - [art colony grand marais](https://travel.allwomenstalk.com/indulge-your-muse-at-these-artist-colonies/)
 - [new york bird eye view](https://travel.allwomenstalk.com/birds-eye-views-that-will-leave-you-breathless/)
-- [world's largest lava lamp](https://travel.allwomenstalk.com/when-you-see-these-kitsch-roadside-attractions-youll-wonder-why-just-why/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
 
 ## Site Information
 

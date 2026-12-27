@@ -1,12 +1,12 @@
 ---
-title: "7 TV Show-Inspired Tours ..."
-description: "Game of Thrones; Girls; New Girl; Friends; Doctor Who"
+title: "7 TV Show-Inspired Tours"
+description: "If you can tear yourself away from the magic box in the corner, or your current marathon binge on Netflix, get out into the world on some TV…"
 url: "https://travel.allwomenstalk.com/tv-show-inspired-tours/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 TV Show\-Inspired Tours ...
+# 7 TV Show\-Inspired Tours
 
 If you can tear yourself away from the magic box in the corner, or your current marathon binge on Netflix, get out into the world on some TV show-inspired tours. Walk in the footsteps of your favorite characters and the places they frequent on the shows, or locations indelibly associated with them. I know you love to be holed up on your couch, watching your favorite progs, but getting out in the fresh air, taking one of the TV show-inspired tours, some of which will definitely call for a vacation, will do you a world of good. Your programs will still be there when you’ve finished your tour!
 
@@ -56,18 +56,18 @@ Does your favorite program feature here? Which shows do you think would make for
 
 ## Related Posts
 
-- [7 Things That Always Happen during a Season of Big...](https://movies.allwomenstalk.com/things-that-always-happen-during-a-season-of-big-brother/)
-- [american gothic someone's at the door](https://movies.allwomenstalk.com/super-scary-tv-series-you-will-love/)
-- [7 Memorable Moments from the Grey's Anatomy Season...](https://movies.allwomenstalk.com/memorable-moments-from-the-greys-anatomy-season-finale/)
-- [9 Utterly Awesome Parodies We Can't Get Enough of ...](https://funny.allwomenstalk.com/utterly-awesome-parodies-we-cant-get-enough-of/)
-- [vincent nigel-murray died](https://movies.allwomenstalk.com/tv-tragedies-that-had-us-all-in-tears/)
-- [7 Worst Saturday Night Live Hosts of All Time ...](https://7fun.net/worst-saturday-night-live-hosts-of-all-time/)
-- [funny ad campaigns](https://movies.allwomenstalk.com/funny-and-clever-ad-campaigns/)
-- [7 Bizarre Phenomena We May Never Be Able to Explai...](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
+- [7 Worst Saturday Night Live Hosts of All Time](https://7fun.net/worst-saturday-night-live-hosts-of-all-time/)
+- [9 Utterly Awesome Parodies We Can't Get Enough of](https://funny.allwomenstalk.com/utterly-awesome-parodies-we-cant-get-enough-of/)
+- [7 Things That Always Happen during a Season of Big Brother](https://movies.allwomenstalk.com/things-that-always-happen-during-a-season-of-big-brother/)
 - [shows about politics](https://movies.allwomenstalk.com/best-political-shows-to-be-watching/)
+- [funny ad campaigns](https://movies.allwomenstalk.com/funny-and-clever-ad-campaigns/)
+- [vincent nigel-murray died](https://movies.allwomenstalk.com/tv-tragedies-that-had-us-all-in-tears/)
+- [7 Memorable Moments from the Grey's Anatomy Season Finale](https://movies.allwomenstalk.com/memorable-moments-from-the-greys-anatomy-season-finale/)
+- [american gothic someone's at the door](https://movies.allwomenstalk.com/super-scary-tv-series-you-will-love/)
 - [who plays the thumb buddies on henry danger](https://movies.allwomenstalk.com/tv-shows-to-binge-watch-while-theyre-on-hiatus/)
-- [7 Adventure Holiday Ideas ...](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
-- [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
+- [7 Bizarre Phenomena We May Never Be Able to Explain](https://lifestyle.allwomenstalk.com/bizarre-phenomena-we-may-never-be-able-to-explain/)
+- [7 Adventure Holiday Ideas](https://travel.allwomenstalk.com/7-adventure-holiday-ideas/)
+- [Top 7 Vacation Spots](https://travel.allwomenstalk.com/top-7-vacation-spots/)
 
 ## Site Information
 

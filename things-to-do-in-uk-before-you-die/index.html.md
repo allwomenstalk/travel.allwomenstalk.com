@@ -1,12 +1,12 @@
 ---
-title: "29 Things to do in UK before You Die ..."
-description: "Visit London; Have a Cream Tea in Devon; Visit Blenheim Palace; Hunt the Loch Ness Monster; Go Punting in Cambridge"
+title: "29 Things to do in UK before You Die"
+description: "Just 29 things to do in the UK before you die? Yes I know!"
 url: "https://travel.allwomenstalk.com/things-to-do-in-uk-before-you-die/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 29 Things to do in UK before You Die ...
+# 29 Things to do in UK before You Die
 
 Just 29 things to do in the UK before you die? Yes I know! I could probably write 100 things to do in each of England, Scotland, Wales and Northern Ireland, but as you know, I like to tease you with just a flavour of what the world has in store for travellers. Check out the list of things to do in the UK before you die and at the end, I’d love to hear about the ones you think should be on the list. Happy reading!
 
@@ -188,18 +188,18 @@ I’ve reached the end of my list of things to do in the UK before you die and I
 
 ## Related Posts
 
-- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
-- [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
-- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
 - [british stores in america](https://travel.allwomenstalk.com/british-themed-shops-in-the-usa/)
-- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
+- [places to go before i die](https://travel.allwomenstalk.com/things-to-do-in-europe-before-you-die/)
+- [the strangest houses](https://lifestyle.allwomenstalk.com/strangest-houses-in-the-world/)
 - [fun things to do in finland](https://travel.allwomenstalk.com/fabulous-things-to-do-in-finland/)
+- [mississippi in the winter](https://travel.allwomenstalk.com/places-along-the-mississippi-river-worth-making-a-stop-at/)
 - [places of interest in stockholm](https://travel.allwomenstalk.com/places-to-visit-in-stockholm/)
-- [lavish locations](https://travel.allwomenstalk.com/of-the-most-lavish-prime-spots-to-visit-in-the-big-bad-world/)
+- [ghost tour eureka springs ar](https://travel.allwomenstalk.com/haunted-us-sites-which-one-will-you-choose/)
 - [best ethnic restaurants nyc](https://travel.allwomenstalk.com/best-ethnic-restaurants-in-new-york/)
 - [best places to meet new people](https://lifestyle.allwomenstalk.com/of-the-best-places-to-meet-new-people/)
-- [10 Trips to Take before You Die …](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
-- [7 Islands to See before You Die ...](https://travel.allwomenstalk.com/7-islands-to-see-before-you-die/)
+- [lavish locations](https://travel.allwomenstalk.com/of-the-most-lavish-prime-spots-to-visit-in-the-big-bad-world/)
+- [10 Trips to Take before You Die](https://travel.allwomenstalk.com/10-trips-to-take-before-you-die/)
+- [7 Islands to See before You Die](https://travel.allwomenstalk.com/7-islands-to-see-before-you-die/)
 
 ## Site Information
 

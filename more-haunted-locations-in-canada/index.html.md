@@ -1,12 +1,12 @@
 ---
-title: "7 More Haunted Locations in Canada ..."
-description: "Fairmont Empress Hotel, Victoria, British Columbia; Kingston Penitentiary, Kingston, Ontario; Ottawa Jail Hostel, Ottawa, Ontario"
+title: "7 More Haunted Locations in Canada"
+description: "Because we just can't get enough of those fantastic haunted locations in Canada, we are back with a second installment for your reading pleasure!"
 url: "https://travel.allwomenstalk.com/more-haunted-locations-in-canada/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 More Haunted Locations in Canada ...
+# 7 More Haunted Locations in Canada
 
 Because we just can't get enough of those fantastic haunted locations in Canada, we are back with a second installment for your reading pleasure! Seriously, who can resist a walk down spooky memory lane in a beautiful land that is steeped in such rich and diverse history? Nearly everywhere we look in Canada reveals a stony structure with n storied past and ghostly active present. And who doesn't love a spooky tale?! Take a moment to enjoy a tale or two about haunted locations in Canada!
 
@@ -56,18 +56,18 @@ Did any of these places give you the heebie-geebies? Have you visited any before
 
 ## Related Posts
 
-- [are music festivals worth it](https://music.allwomenstalk.com/music-festivals-worth-going-to-if-you-have-the-chance/)
-- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
-- [best italian castles](https://travel.allwomenstalk.com/italian-castles-youll-want-to-call-home/)
-- [darjeeling chowk bazar](https://travel.allwomenstalk.com/attractions-and-things-to-do-in-darjeeling/)
-- [great rail travel](https://travel.allwomenstalk.com/great-rail-journeys-around-the-world/)
 - [endangered forest species](https://travel.allwomenstalk.com/endangered-forests-around-the-world/)
-- [best places to get volunteer hours](https://teen.allwomenstalk.com/best-places-to-get-volunteer-hours/)
+- [great rail travel](https://travel.allwomenstalk.com/great-rail-journeys-around-the-world/)
+- [darjeeling chowk bazar](https://travel.allwomenstalk.com/attractions-and-things-to-do-in-darjeeling/)
+- [most fun cities to visit in the us](https://travel.allwomenstalk.com/cities-you-must-visit-in-the-united-states/)
+- [are music festivals worth it](https://music.allwomenstalk.com/music-festivals-worth-going-to-if-you-have-the-chance/)
+- [free walking tours washington dc](https://travel.allwomenstalk.com/free-walking-tours-in-north-america/)
 - [boulder sightseeing](https://travel.allwomenstalk.com/boldest-attractions-in-boulder-colorado/)
 - [spice lounge launceston](https://travel.allwomenstalk.com/hidden-gems-in-tasmania-australia/)
-- [free walking tours washington dc](https://travel.allwomenstalk.com/free-walking-tours-in-north-america/)
-- [7 Most Haunted Hotels from around the World ...](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
-- [5 Most Haunted Places ...](https://twilight.allwomenstalk.com/5-most-haunted-places/)
+- [best italian castles](https://travel.allwomenstalk.com/italian-castles-youll-want-to-call-home/)
+- [best places to get volunteer hours](https://teen.allwomenstalk.com/best-places-to-get-volunteer-hours/)
+- [7 Most Haunted Hotels from around the World](https://travel.allwomenstalk.com/most-haunted-hotels-from-around-the-world/)
+- [5 Most Haunted Places](https://twilight.allwomenstalk.com/5-most-haunted-places/)
 
 ## Site Information
 

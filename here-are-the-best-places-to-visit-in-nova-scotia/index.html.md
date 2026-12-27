@@ -1,12 +1,12 @@
 ---
-title: "Here Are the 9 Best Places to Visit in Nova Scotia ..."
-description: "Be Sure to Take Your Camera to Peggy's Cove; Follow the Cabot Trail; Sneak into Fortress of Louisbourg National Historic Site"
+title: "Here Are the 9 Best Places to Visit in Nova Scotia"
+description: "Did you know that Nova Scotia lies almost exactly halfway between the North Pole and the Equator?"
 url: "https://travel.allwomenstalk.com/here-are-the-best-places-to-visit-in-nova-scotia/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Here Are the 9 Best Places to Visit in Nova Scotia ...
+# Here Are the 9 Best Places to Visit in Nova Scotia
 
 Did you know that Nova Scotia lies almost exactly halfway between the North Pole and the Equator? One of Canada’s Maritime Provinces, Nova Scotia is a charming gem. Its landscape is rugged but gentle on the eyes. Its people are tough but welcoming. There are cities and tiny communities to explore, plenty of sights to see, and a slew of interesting things to do. Here’s some terrific places to visit in Nova Scotia:
 
@@ -68,18 +68,18 @@ The romantic in me has a yearning for the charm of Nova Scotia. Does it call to 
 
 ## Related Posts
 
+- [world's largest lava lamp](https://travel.allwomenstalk.com/when-you-see-these-kitsch-roadside-attractions-youll-wonder-why-just-why/)
+- [famous domes in rome](https://travel.allwomenstalk.com/of-the-most-magnificent-domes-in-the-world/)
+- [wildlife parks in africa](https://travel.allwomenstalk.com/the-amazing-wildlife-of-africas-national-parks-and-game-reserves/)
 - [castles in disney movies](https://travel.allwomenstalk.com/gorgeous-castles-that-should-belong-in-disney-movies/)
 - [art colony grand marais](https://travel.allwomenstalk.com/indulge-your-muse-at-these-artist-colonies/)
-- [world's largest lava lamp](https://travel.allwomenstalk.com/when-you-see-these-kitsch-roadside-attractions-youll-wonder-why-just-why/)
+- [new york bird eye view](https://travel.allwomenstalk.com/birds-eye-views-that-will-leave-you-breathless/)
+- [disney movie angkor wat](https://travel.allwomenstalk.com/do-you-recognise-these-real-places-that-inspired-disney-movies/)
+- [must see in boston ma](https://travel.allwomenstalk.com/your-sightseeing-checklist-for-boston/)
 - [norway frozen movie](https://travel.allwomenstalk.com/magical-places-in-norway-that-inspired-disneys-frozen/)
 - [the most beautiful coffee shop in the world](https://travel.allwomenstalk.com/of-the-most-beautiful-cafes-in-the-world-you-need-to-try-to-visit/)
-- [disney movie angkor wat](https://travel.allwomenstalk.com/do-you-recognise-these-real-places-that-inspired-disney-movies/)
-- [wildlife parks in africa](https://travel.allwomenstalk.com/the-amazing-wildlife-of-africas-national-parks-and-game-reserves/)
-- [must see in boston ma](https://travel.allwomenstalk.com/your-sightseeing-checklist-for-boston/)
-- [new york bird eye view](https://travel.allwomenstalk.com/birds-eye-views-that-will-leave-you-breathless/)
-- [famous domes in rome](https://travel.allwomenstalk.com/of-the-most-magnificent-domes-in-the-world/)
-- [8 Amazing Places to See in Australia ...](https://travel.allwomenstalk.com/8-amazing-places-to-see-in-australia/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [8 Amazing Places to See in Australia](https://travel.allwomenstalk.com/8-amazing-places-to-see-in-australia/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
 
 ## Site Information
 

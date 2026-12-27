@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Pass the Time on an 11 Hour Flight ..."
-description: "Read; Play Angry Birds; Make Friends; Take Advantage of the Complimentary Drink Menu; Listen to Music"
+title: "7 Ways to Pass the Time on an 11 Hour Flight"
+description: "If you’re ever lucky enough to find yourself traveling halfway round the world to some exotic location for what will hopefully be the vacation of a…"
 url: "https://travel.allwomenstalk.com/7-ways-to-pass-the-time-on-an-11-hour-flight/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 7 Ways to Pass the Time on an 11 Hour Flight ...
+# 7 Ways to Pass the Time on an 11 Hour Flight
 
 If you’re ever lucky enough to find yourself traveling halfway round the world to some exotic location for what will hopefully be the vacation of a lifetime, then you need to realize that the flight is the calm before the storm. It’s not easy to be confined to your home for a solid half day, and it’s even harder to be confined to a small seat next to strangers for that amount of time. Here are seven ways to kick back and pass time without counting the seconds.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [TommyOshima](https://www.flickr.com/photos/tommyoshima/296170
 
 ## Related Posts
 
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
-- [7 Awesome Ways to Travel on a Budget ...](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
-- [travel tips for packing light](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
-- [7 Tips for First-Time Backpacking ...](https://travel.allwomenstalk.com/tips-for-first-time-backpacking/)
-- [8 Tips for Coping with Plane Trips ...](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
-- [7 Essential Items to Carry when You Go Hiking ...](https://travel.allwomenstalk.com/essential-items-to-carry-when-you-go-hiking/)
-- [10 Ridiculously Outrageous Travel Costs to Avoid ....](https://travel.allwomenstalk.com/ridiculously-outrageous-travel-costs-to-avoid/)
-- [6 Essential Items for Him to Take on the Honeymoon...](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon_/)
-- [hotel evaluation](https://travel.allwomenstalk.com/ways-to-evaluate-a-good-hotel-for-a-vacation/)
+- [10 Ridiculously Outrageous Travel Costs to Avoid](https://travel.allwomenstalk.com/ridiculously-outrageous-travel-costs-to-avoid/)
+- [7 Essential Items to Carry when You Go Hiking](https://travel.allwomenstalk.com/essential-items-to-carry-when-you-go-hiking/)
 - [road trip planning tips](https://travel.allwomenstalk.com/planning-tips-for-your-next-road-trip/)
-- [7 Tips to Avoid Flight Sickness ...](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
-- [8 Tips to Survive a Long Plane Journey ...](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
+- [6 Essential Items for Him to Take on the Honeymoon](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon_/)
+- [8 Tips for Coping with Plane Trips](https://travel.allwomenstalk.com/8-tips-for-coping-with-plane-trips/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [travel tips for packing light](https://travel.allwomenstalk.com/7-tips-for-traveling-light/)
+- [hotel evaluation](https://travel.allwomenstalk.com/ways-to-evaluate-a-good-hotel-for-a-vacation/)
+- [7 Awesome Ways to Travel on a Budget](https://travel.allwomenstalk.com/awesome-ways-to-travel-on-a-budget/)
+- [7 Tips for First-Time Backpacking](https://travel.allwomenstalk.com/tips-for-first-time-backpacking/)
+- [7 Tips to Avoid Flight Sickness](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
+- [8 Tips to Survive a Long Plane Journey](https://travel.allwomenstalk.com/tips-to-survive-a-long-plane-journey/)
 
 ## Site Information
 

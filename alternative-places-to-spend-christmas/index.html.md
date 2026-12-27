@@ -1,12 +1,12 @@
 ---
-title: "Alternative Places to Spend Christmas ..."
-description: "Budapest, Hungary; San Cristobal De Las Casas, Mexico; Gramado, Brazil; Dubai, United Arab Emirates; Livingstone, Zambia"
+title: "Alternative Places to Spend Christmas"
+description: "There’s still time to make a getaway for Christmas and you don’t need the magic of Santa’s sleigh to do it."
 url: "https://travel.allwomenstalk.com/alternative-places-to-spend-christmas/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2025-11-03"
 ---
 
-# Alternative Places to Spend Christmas ...
+# Alternative Places to Spend Christmas
 
 There’s still time to make a getaway for Christmas and you don’t need the magic of Santa’s sleigh to do it. If you want something different this Christmas, there’s a seasonal welcome in these places.
 
@@ -116,18 +116,18 @@ Are you treating yourself to a trip this holiday?
 
 ## Related Posts
 
-- [oldest cities in germany](https://travel.allwomenstalk.com/secret-destinations-youll-really-want-to-visit/)
-- [things to do on january 1](https://travel.allwomenstalk.com/fabulous-places-to-spend-january-1st/)
-- [cheapest skiing in europe](https://travel.allwomenstalk.com/best-budget-ski-destinations-in-europe/)
-- [frozen church](https://travel.allwomenstalk.com/dreamy-disney-movie-locations-you-can-visit/)
-- [nashville lonely planet](https://travel.allwomenstalk.com/which-cities-does-lonely-planet-say-to-visit-in/)
-- [sleigh rides jackson nh](https://travel.allwomenstalk.com/best-places-to-hitch-a-ride-in-a-sleigh/)
-- [national geographic trips](https://travel.allwomenstalk.com/national-geographics-recommended-trips-for/)
-- [spring break trips](https://travel.allwomenstalk.com/spring-break-trips-for-fun-loving-girls/)
-- [eben ice caves photos](https://travel.allwomenstalk.com/pictures-of-paradise-that-will-give-you-travel-envy/)
 - [new year's ski resort](https://travel.allwomenstalk.com/the-best-ski-resorts-for-new-year-celebrations/)
-- [10 Fantastically Festive Places to Celebrate the N...](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
-- [10 Places to Escape to This Weekend ...](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
+- [sleigh rides jackson nh](https://travel.allwomenstalk.com/best-places-to-hitch-a-ride-in-a-sleigh/)
+- [frozen church](https://travel.allwomenstalk.com/dreamy-disney-movie-locations-you-can-visit/)
+- [things to do on january 1](https://travel.allwomenstalk.com/fabulous-places-to-spend-january-1st/)
+- [eben ice caves photos](https://travel.allwomenstalk.com/pictures-of-paradise-that-will-give-you-travel-envy/)
+- [cheapest skiing in europe](https://travel.allwomenstalk.com/best-budget-ski-destinations-in-europe/)
+- [oldest cities in germany](https://travel.allwomenstalk.com/secret-destinations-youll-really-want-to-visit/)
+- [national geographic trips](https://travel.allwomenstalk.com/national-geographics-recommended-trips-for/)
+- [nashville lonely planet](https://travel.allwomenstalk.com/which-cities-does-lonely-planet-say-to-visit-in/)
+- [spring break trips](https://travel.allwomenstalk.com/spring-break-trips-for-fun-loving-girls/)
+- [10 Fantastically Festive Places to Celebrate the New Year](https://travel.allwomenstalk.com/fantastically-festive-places-to-celebrate-the-new-year/)
+- [10 Places to Escape to This Weekend](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
 
 ## Site Information
 

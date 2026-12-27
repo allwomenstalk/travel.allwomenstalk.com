@@ -1,12 +1,12 @@
 ---
-title: "7 American Cities for a Great Cycle Trip ..."
-description: "Chicago, IL; Madison, WI; Tucson, AZ; Portland, or; Boulder, CO"
+title: "7 American Cities for a Great Cycle Trip"
+description: "City cycling is an under-rated vacation activity."
 url: "https://travel.allwomenstalk.com/american-cities-for-a-great-cycle-trip/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 American Cities for a Great Cycle Trip ...
+# 7 American Cities for a Great Cycle Trip
 
 **City cycling** is an under-rated vacation activity. Cycling is not often considered when thinking about the next vacation yet there are some terrific cycle trips to be had. Cycling trips don’t always have to be out in gorgeous countryside, up hill and down dale; city cycling trips are a great way to get about some fascinating places and see all the key sights of your destination. Plus, you get the added benefit of getting some good healthy exercise as well as having a good time. The USA has some marvelous destinations and here is my pick of 7 American Cities for a Great Cycle Trip:
 
@@ -40,22 +40,20 @@ What better way could there be to cross the Golden Gate Bridge on a cycling trip
 
 Cycling trips are a fun way to see a city. You don’t have to worry about the hassle of a rental car or finding your way around a complicated city transport network. You don’t have to worry about the cost of gas either. It does seem that many of the major US cities are waking up to the attraction of getting around on two wheels and bike lanes are starting to become a major feature in urban areas. Many are also making it easier for visitors to take cycling trips of the city by introducing easy-rent schemes. When you’re pondering your next vacation, you might want to consider these 7 American Cities for a Great Cycle Trip.
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/8655312)
-
 ## Related Posts
 
-- [8 Places to Explore in Africa ...](https://travel.allwomenstalk.com/places-to-explore-in-africa/)
-- [dandhi march](https://travel.allwomenstalk.com/inspiring-pilgrimages-to-emulate/)
-- [8 Brilliant Places to Visit in Bali ...](https://travel.allwomenstalk.com/brilliant-places-to-visit-in-bali/)
-- [cool things to do in hong kong](https://travel.allwomenstalk.com/cool-things-to-see-in-hong-kong/)
-- [places to go in morocco](https://travel.allwomenstalk.com/marvelous-places-to-go-in-morocco/)
+- [8 Places to Explore in Africa](https://travel.allwomenstalk.com/places-to-explore-in-africa/)
+- [8 Brilliant Places to Visit in Bali](https://travel.allwomenstalk.com/brilliant-places-to-visit-in-bali/)
 - [best place to celebrate easter](https://travel.allwomenstalk.com/places-to-celebrate-easter/)
-- [8 Truly Amazing Places to Visit in New Zealand ...](https://travel.allwomenstalk.com/truly-amazing-places-to-visit-in-new-zealand/)
-- [The 10 Best American Cities to Visit in Winter ...](https://travel.allwomenstalk.com/the10-best-american-cities-to-visit-in-winter/)
-- [8 Foreign Food Chains Every Traveler Should Know ....](https://travel.allwomenstalk.com/foreign-food-chains-every-traveler-should-know/)
-- [8 Winning Wine Regions ...](https://travel.allwomenstalk.com/winning-wine-regions/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 Amazing Places to Backpack in America ...](https://travel.allwomenstalk.com/7-amazing-places-to-backpack-in-america/)
+- [8 Truly Amazing Places to Visit in New Zealand](https://travel.allwomenstalk.com/truly-amazing-places-to-visit-in-new-zealand/)
+- [The 10 Best American Cities to Visit in Winter](https://travel.allwomenstalk.com/the10-best-american-cities-to-visit-in-winter/)
+- [8 Winning Wine Regions](https://travel.allwomenstalk.com/winning-wine-regions/)
+- [cool things to do in hong kong](https://travel.allwomenstalk.com/cool-things-to-see-in-hong-kong/)
+- [dandhi march](https://travel.allwomenstalk.com/inspiring-pilgrimages-to-emulate/)
+- [places to go in morocco](https://travel.allwomenstalk.com/marvelous-places-to-go-in-morocco/)
+- [8 Foreign Food Chains Every Traveler Should Know](https://travel.allwomenstalk.com/foreign-food-chains-every-traveler-should-know/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 Amazing Places to Backpack in America](https://travel.allwomenstalk.com/7-amazing-places-to-backpack-in-america/)
 
 ## Site Information
 

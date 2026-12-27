@@ -1,12 +1,12 @@
 ---
-title: "8 Wheelchair Friendly Things to do in London ..."
-description: "Take a Trip on the London Eye; Visit London Zoo; Tour Westminster Abbey; Spend Time in the Royal Parks; Take a City Cruise"
+title: "8 Wheelchair Friendly Things to do in London"
+description: "Since the UK Disability Discrimination Act, wheelchair users are able to enjoy better travel experiences but like so many cities, wheelchair friendly…"
 url: "https://travel.allwomenstalk.com/wheelchair-friendly-things-to-do-in-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Wheelchair Friendly Things to do in London ...
+# 8 Wheelchair Friendly Things to do in London
 
 Since the UK Disability Discrimination Act, wheelchair users are able to enjoy better travel experiences but like so many cities, wheelchair friendly London is a work in progress. Some of the top wheelchair friendly attractions in London have had to work hard at becoming so since they are just so ancient. The excellent news though, is most of the iconic sites are easily accessible to all. Here’s 8 Wheelchair Friendly Things to do in London:
 
@@ -60,22 +60,20 @@ It is quite an experience to go shopping in Oxford Street. The pavements are wid
 
 Wheelchair friendly London isn’t just about what attractions are accessible. It is also about getting around and comfort factors. Anyone intending to visit the wheelchair friendly attraction in London will find this website very useful [visitlondon.com](https://www.visitlondon.com/traveller-information/essential-information/accessible-london)
 
-Top Image Source: [hdrphoto.co.uk](http://hdrphoto.co.uk/2012/03/12/the-london-eye-hdr/)
-
 ## Related Posts
 
-- [tourist attraction in israel](https://travel.allwomenstalk.com/fabulous-places-to-visit-in-israel/)
-- [beijing places of interest](https://travel.allwomenstalk.com/must-see-places-in-beijing/)
-- [how to connect with nature](https://lifestyle.allwomenstalk.com/great-ways-to-connect-with-nature-in-the-city/)
-- [most fashionable cities](https://fashion.allwomenstalk.com/most-fashionable-cities-of-the-world/)
-- [paris la petite palette maximalist eyeshadow neon ...](https://travel.allwomenstalk.com/magnificent-sights-in-mexico/)
-- [unique places in the philippines](https://travel.allwomenstalk.com/must-visit-places-in-the-philippines/)
-- [cool rock formations](https://travel.allwomenstalk.com/fascinating-and-amazing-rock-formations-of-the-world/)
-- [monumental montreal event](https://travel.allwomenstalk.com/monumental-places-to-go-in-montreal/)
-- [ancient roman libraries](https://travel.allwomenstalk.com/fabulous-libraries-in-europe/)
 - [things to do in se](https://travel.allwomenstalk.com/coolest-things-to-do-in-south-east-asia/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [most fashionable cities](https://fashion.allwomenstalk.com/most-fashionable-cities-of-the-world/)
+- [how to connect with nature](https://lifestyle.allwomenstalk.com/great-ways-to-connect-with-nature-in-the-city/)
+- [beijing places of interest](https://travel.allwomenstalk.com/must-see-places-in-beijing/)
+- [tourist attraction in israel](https://travel.allwomenstalk.com/fabulous-places-to-visit-in-israel/)
+- [monumental montreal event](https://travel.allwomenstalk.com/monumental-places-to-go-in-montreal/)
+- [cool rock formations](https://travel.allwomenstalk.com/fascinating-and-amazing-rock-formations-of-the-world/)
+- [ancient roman libraries](https://travel.allwomenstalk.com/fabulous-libraries-in-europe/)
+- [unique places in the philippines](https://travel.allwomenstalk.com/must-visit-places-in-the-philippines/)
+- [paris la petite palette maximalist eyeshadow neon skirt](https://travel.allwomenstalk.com/magnificent-sights-in-mexico/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
 
 ## Site Information
 

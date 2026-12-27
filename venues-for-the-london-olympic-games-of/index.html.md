@@ -1,12 +1,12 @@
 ---
-title: "8 Venues for the London Olympic Games of 2012 ..."
-description: "The Olympic Stadium; Weymouth and Portland; Wimbledon; The Velodrome; Hyde Park"
+title: "8 Venues for the London Olympic Games of 2012"
+description: "The London Olympics venues are soon to be heaving with fans of sport and fans of theatre."
 url: "https://travel.allwomenstalk.com/venues-for-the-london-olympic-games-of/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Venues for the London Olympic Games of 2012 ...
+# 8 Venues for the London Olympic Games of 2012
 
 The London Olympics venues are soon to be heaving with fans of sport and fans of theatre. It doesn’t matter whether you love sport or not, when the Olympics are in your own country, you really, really just must go. It’s probably a once in a lifetime chance. Of course, if you’re in the UK, the London Olympic venues are easy to visit any time but why go when they are devoid of the roar of the crowd. As with most Olympiads, no major city has every venue right on hand and this is so with the London Olympics venues. Thankfully the UK is fairly small so they aren’t that far apart. Here’s 8 Venues for the London Olympic Games 2012:
 
@@ -44,22 +44,20 @@ Surely the most fantastic of the London Olympic venues is the city itself. The e
 
 The London Olympics venues are quite something and the fact they are in a magnificent city adds an extra frisson. Let’s hope the 2012 Olympic Games live up to their billing.
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/114490015497183124/)
-
 ## Related Posts
 
-- [places to go wheelchair friendly near me](https://travel.allwomenstalk.com/wheelchair-friendly-things-to-do-in-london/)
+- [venice sights](https://travel.allwomenstalk.com/venerable-sights-of-venice/)
+- [british seaside](https://travel.allwomenstalk.com/traditional-british-seaside-towns/)
+- [things to do in chilmark](https://travel.allwomenstalk.com/marvelous-things-to-do-in-marthas-vineyard/)
 - [los angeles hot spots](https://travel.allwomenstalk.com/must-see-hot-spots-in-la/)
 - [best restaurant columbus circle](https://travel.allwomenstalk.com/best-restaurants-in-nyc-youve-got-to-try/)
-- [most fashionable cities](https://fashion.allwomenstalk.com/most-fashionable-cities-of-the-world/)
-- [beijing places of interest](https://travel.allwomenstalk.com/must-see-places-in-beijing/)
-- [british seaside](https://travel.allwomenstalk.com/traditional-british-seaside-towns/)
-- [how to connect with nature](https://lifestyle.allwomenstalk.com/great-ways-to-connect-with-nature-in-the-city/)
-- [venice sights](https://travel.allwomenstalk.com/venerable-sights-of-venice/)
-- [things to do in chilmark](https://travel.allwomenstalk.com/marvelous-things-to-do-in-marthas-vineyard/)
+- [places to go wheelchair friendly near me](https://travel.allwomenstalk.com/wheelchair-friendly-things-to-do-in-london/)
 - [things to do in se](https://travel.allwomenstalk.com/coolest-things-to-do-in-south-east-asia/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [most fashionable cities](https://fashion.allwomenstalk.com/most-fashionable-cities-of-the-world/)
+- [how to connect with nature](https://lifestyle.allwomenstalk.com/great-ways-to-connect-with-nature-in-the-city/)
+- [beijing places of interest](https://travel.allwomenstalk.com/must-see-places-in-beijing/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
 
 ## Site Information
 

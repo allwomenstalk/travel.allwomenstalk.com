@@ -1,12 +1,12 @@
 ---
-title: "7 Tips to Avoid Vacation Food Poisoning ..."
-description: "Acclimatise; Follow the Crowd; Cleanliness; In the Know; Veggie is Best"
+title: "7 Tips to Avoid Vacation Food Poisoning"
+description: "When you go on vacation to a foreign country, the cuisine is so much part of the culture and unless you want to eat burger and fries every day, trying…"
 url: "https://travel.allwomenstalk.com/7-tips-to-avoid-vacation-food-poisoning/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Tips to Avoid Vacation Food Poisoning ...
+# 7 Tips to Avoid Vacation Food Poisoning
 
 When you go on vacation to a foreign country, the cuisine is so much part of the culture and unless you want to eat burger and fries every day, trying the local food is just part of the fun. I’m not being racist in any way when I say that taking a holiday in a place in Asia or the Middle East is fraught with more risk that a holiday in North America or Europe. It’s simply that the Western palate is tuned to a different way of eating and food preparation. A visit to India, China or South East Asia wouldn’t be the same unless you can sample the street food so here are 7 tips to avoid vacation [food poisoning](https://food.allwomenstalk.com/foods-most-likely-to-cause-food-poisoning/).
 
@@ -44,18 +44,18 @@ Top Photo Credit: [bass_nroll](https://www.flickr.com/photos/bass_nroll/32201799
 
 ## Related Posts
 
-- [7 Things to Remember about Serving Sizes ...](https://diet.allwomenstalk.com/things-to-remember-about-serving-sizes/)
-- [buddy weight loss](https://diet.allwomenstalk.com/tips-for-choosing-a-diet-buddy/)
-- [counting calories tips](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
-- [8 Tips on Dealing with a Picky Eater ...](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
-- [8 Sneaky Ways to Cheat on Your Diet and Stay on Tr...](https://diet.allwomenstalk.com/8-sneaky-ways-to-cheat-on-your-diet-and-stay-on-track/)
-- [8 Ways to Ensure Diet Success ...](https://diet.allwomenstalk.com/ways-to-ensure-diet-success/)
-- [7 Things to do if You've Slipped off Your Diet ...](https://weightloss.allwomenstalk.com/things-to-do-if-youve-slipped-off-your-diet/)
-- [how can i avoid the freshman 15](https://weightloss.allwomenstalk.com/ways-to-avoid-the-freshman-15/)
+- [7 Things to do if You've Slipped off Your Diet](https://weightloss.allwomenstalk.com/things-to-do-if-youve-slipped-off-your-diet/)
 - [eating five times a day](https://weightloss.allwomenstalk.com/how-to-eat-five-times-a-day/)
-- [8 Ways to Reward Yourself when on a Diet ...](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
-- [7 Ways to Prevent Food Poisoning ...](https://allwomenstalk.com/7-ways-to-prevent-food-poisoning/)
-- [7 Simple Ways to Prevent Food Poisoning ...](https://health.allwomenstalk.com/simple-ways-to-prevent-food-poisoning/)
+- [how can i avoid the freshman 15](https://weightloss.allwomenstalk.com/ways-to-avoid-the-freshman-15/)
+- [counting calories tips](https://weightloss.allwomenstalk.com/tips-for-counting-calories/)
+- [8 Ways to Reward Yourself when on a Diet](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
+- [8 Tips on Dealing with a Picky Eater](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
+- [7 Things to Remember about Serving Sizes](https://diet.allwomenstalk.com/things-to-remember-about-serving-sizes/)
+- [8 Ways to Ensure Diet Success](https://diet.allwomenstalk.com/ways-to-ensure-diet-success/)
+- [buddy weight loss](https://diet.allwomenstalk.com/tips-for-choosing-a-diet-buddy/)
+- [8 Sneaky Ways to Cheat on Your Diet and Stay on Track](https://diet.allwomenstalk.com/8-sneaky-ways-to-cheat-on-your-diet-and-stay-on-track/)
+- [7 Ways to Prevent Food Poisoning](https://allwomenstalk.com/7-ways-to-prevent-food-poisoning/)
+- [7 Simple Ways to Prevent Food Poisoning](https://health.allwomenstalk.com/simple-ways-to-prevent-food-poisoning/)
 
 ## Site Information
 

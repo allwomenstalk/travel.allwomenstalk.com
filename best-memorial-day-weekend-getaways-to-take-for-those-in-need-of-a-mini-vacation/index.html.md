@@ -1,12 +1,12 @@
 ---
-title: "15 Best Memorial Day Weekend Getaways to Take for Those in Need of a Mini-Vacation ..."
-description: "Miami, Florida; New Orleans, Louisiana; Honeyman Memorial State Park, Florence, Oregon; Catalina Island, California; Washington D.C"
+title: "15 Best Memorial Day Weekend Getaways to Take for Those in Need of a Mini-Vacation"
+description: "It’s not too late to book a Memorial Day Weekend getaway but where to go?"
 url: "https://travel.allwomenstalk.com/best-memorial-day-weekend-getaways-to-take-for-those-in-need-of-a-mini-vacation/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 15 Best Memorial Day Weekend Getaways to Take for Those in Need of a Mini\-Vacation ...
+# 15 Best Memorial Day Weekend Getaways to Take for Those in Need of a Mini\-Vacation
 
 It’s not too late to book a Memorial Day Weekend getaway but where to go? The weekend can be busy in some places but that means there’s plenty happening so you can choose somewhere quiet, off the beaten track for a tranquil break or somewhere with tons to see and do thanks to the weekend’s attractions. Tripstodiscover.com have helped us decide with a list of terrific Memorial Day weekend getaways.
 
@@ -133,18 +133,18 @@ From $408 at [booking.com](https://www.booking.com?ref=allwomenstalk.com)
 
 ## Related Posts
 
-- [where can i go tropical without a passport](https://travel.allwomenstalk.com/stunning-tropical-destinations-close-to-home-for-american-girls-without-a-passport/)
-- [las vegas girls night out](https://lifestyle.allwomenstalk.com/the-best-places-to-have-a-girls-night-out-in-the-usa/)
-- [best travel trips](https://travel.allwomenstalk.com/best-overland-trips-in-south-america/)
-- [best cities to celebrate 4th of july](https://travel.allwomenstalk.com/best-us-cities-for-girls-who-want-to-celebrate-4th-july-in-style/)
-- [best summer vacation in europe](https://travel.allwomenstalk.com/top-summer-travel-destinations-you-need-to-hit-up-in-europe/)
-- [coolworks international](https://money.allwomenstalk.com/websites-to-find-jobs-abroad/)
-- [young couples holiday](https://travel.allwomenstalk.com/best-destinations-for-young-couples/)
-- [walks near linlithgow](https://travel.allwomenstalk.com/best-hikes-in-scotland/)
-- [best us islands to visit in december](https://travel.allwomenstalk.com/us-islands-for-winter-sun-vacations/)
 - [orbitz cruises](https://travel.allwomenstalk.com/amazing-but-inexpensive-cruises-everyone-is-taking/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
-- [10 Places to Escape to This Weekend ...](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
+- [best summer vacation in europe](https://travel.allwomenstalk.com/top-summer-travel-destinations-you-need-to-hit-up-in-europe/)
+- [las vegas girls night out](https://lifestyle.allwomenstalk.com/the-best-places-to-have-a-girls-night-out-in-the-usa/)
+- [best cities to celebrate 4th of july](https://travel.allwomenstalk.com/best-us-cities-for-girls-who-want-to-celebrate-4th-july-in-style/)
+- [coolworks international](https://money.allwomenstalk.com/websites-to-find-jobs-abroad/)
+- [where can i go tropical without a passport](https://travel.allwomenstalk.com/stunning-tropical-destinations-close-to-home-for-american-girls-without-a-passport/)
+- [walks near linlithgow](https://travel.allwomenstalk.com/best-hikes-in-scotland/)
+- [young couples holiday](https://travel.allwomenstalk.com/best-destinations-for-young-couples/)
+- [best us islands to visit in december](https://travel.allwomenstalk.com/us-islands-for-winter-sun-vacations/)
+- [best travel trips](https://travel.allwomenstalk.com/best-overland-trips-in-south-america/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [10 Places to Escape to This Weekend](https://allwomenstalk.com/ten-places-to-escape-to-this-weekend/)
 
 ## Site Information
 

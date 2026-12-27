@@ -1,12 +1,12 @@
 ---
-title: "8 Things to do in Barcelona ..."
-description: "Visit the Sagrada Familia; Shop!; Hit the Beach; See Some Art; Go on Day Trips"
+title: "8 Things to do in Barcelona"
+description: "If you’re planning a city break to Barcelona, it can be difficult to decide what to do when you’re there because there’s simply so much happening."
 url: "https://travel.allwomenstalk.com/things-to-do-in-barcelona/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Things to do in Barcelona ...
+# 8 Things to do in Barcelona
 
 If you’re planning a city break to Barcelona, it can be difficult to decide what to do when you’re there because there’s simply so much happening. With the advent of cheap air travel it’s become an extremely popular weekend break destination. Easily one of the best places to visit in Europe, this city in Southern Spain has everything including fabulous Mediterranean weather. So here are 8 things to do in Barcelona that you really shouldn’t miss!
 
@@ -80,18 +80,18 @@ Top Photo Credit: [data.whicdn.com](http://data.whicdn.com/images/10795737/36748
 
 ## Related Posts
 
-- [7 Things to See in London ...](https://travel.allwomenstalk.com/things-to-see-in-london/)
-- [famous french chateau](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
-- [8 US Cities I'd like to Visit ...](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
-- [8 Things to See in Athens ...](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [8 Best and Wonderfully Pleasant Cities to Shop](https://travel.allwomenstalk.com/best-and-wonderfully-pleasant-cities-to-shop/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
 - [american towns with english names](https://travel.allwomenstalk.com/places-in-the-usa-named-after-british-towns/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [7 Most Amazing European Capitals ...](https://travel.allwomenstalk.com/most-amazing-european-capitals/)
-- [8 Best and Wonderfully Pleasant Cities to Shop ...](https://travel.allwomenstalk.com/best-and-wonderfully-pleasant-cities-to-shop/)
+- [8 Things to See in Athens](https://travel.allwomenstalk.com/things-to-see-in-athens/)
+- [7 Things to See in London](https://travel.allwomenstalk.com/things-to-see-in-london/)
 - [buddhist temples around the world](https://travel.allwomenstalk.com/amazing-and-revered-buddhist-temples/)
-- [8 Things I Want to See in Paris …](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
-- [8 Things to do in Boston ...](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
-- [10 Things to See in NYC ...](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
+- [famous french chateau](https://travel.allwomenstalk.com/7-magnificent-french-chateaux/)
+- [7 Most Amazing European Capitals](https://travel.allwomenstalk.com/most-amazing-european-capitals/)
+- [8 US Cities I'd like to Visit](https://travel.allwomenstalk.com/8-us-cities-id-like-to-visit/)
+- [8 Things I Want to See in Paris](https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/)
+- [8 Things to do in Boston](https://travel.allwomenstalk.com/things-to-do-in-boston-2/)
+- [10 Things to See in NYC](https://travel.allwomenstalk.com/things-to-see-in-nyc/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Newly Named UNESCO Sites to Add to Your Bucket List ..."
-description: "Singapore Botanic Gardens, Singapore; Al Maghtas, Jordan; Aqueduct of Padre Tembleque, Mexico; Champagne and Burgundy Regions, France"
+title: "Newly Named UNESCO Sites to Add to Your Bucket List"
+description: "I like to keep an eye on the new sites that UNESCO designates as World Heritage. My bucket list is so long a few more entries can’t harm it."
 url: "https://travel.allwomenstalk.com/newly-named-unesco-sites-to-add-to-your-bucket-list/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Newly Named UNESCO Sites to Add to Your Bucket List ...
+# Newly Named UNESCO Sites to Add to Your Bucket List
 
 I like to keep an eye on the new sites that UNESCO designates as World Heritage. My bucket list is so long a few more entries can’t harm it. The UNESCO World Heritage Sites combine my passions of travel and history so when there’s a new one named, I’m straight into the books to find out why and its significance. Here are some of the new ones for 2015 to learn about:
 
@@ -54,18 +54,18 @@ Which are going on your bucket list?
 
 ## Related Posts
 
-- [21 Famous Landmarks You Should See in Person ...](https://travel.allwomenstalk.com/famous-landmarks-you-should-see-in-person/)
-- [The Best Places to Drink Beer on St. Patrick's Day...](https://travel.allwomenstalk.com/the-best-places-to-drink-beer-on-st-patricks-day/)
-- [paris for art lovers](https://travel.allwomenstalk.com/places-in-paris-for-art-lovers-other-than-the-louvre/)
-- [The Best Places in the World for Runners to Hit th...](https://running.allwomenstalk.com/the-best-places-in-the-world-to-go-for-a-run/)
-- [The European Refugee Crisis in Pictures ...](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
-- [17 New Tourist Attractions for 2016 ...](https://travel.allwomenstalk.com/new-tourist-attractions-for/)
+- [21 Famous Landmarks You Should See in Person](https://travel.allwomenstalk.com/famous-landmarks-you-should-see-in-person/)
+- [#PrayForParis: 11 Ways to Show Your Support for Paris](https://lifestyle.allwomenstalk.com/prayforparis/)
+- [9 of the Best US Christmas Markets](https://travel.allwomenstalk.com/of-the-best-us-christmas-markets/)
+- [The Best Places in the World for Runners to Hit the Ground and See the Sights](https://running.allwomenstalk.com/the-best-places-in-the-world-to-go-for-a-run/)
+- [The Very Best Places to See in the New Year](https://travel.allwomenstalk.com/the-very-best-places-to-see-in-the-new-year/)
+- [17 New Tourist Attractions for 2016](https://travel.allwomenstalk.com/new-tourist-attractions-for/)
+- [The Best Places to Drink Beer on St. Patrick's Day](https://travel.allwomenstalk.com/the-best-places-to-drink-beer-on-st-patricks-day/)
 - [green landmarks](https://travel.allwomenstalk.com/iconic-landmarks-that-celebrate-st-patricks-day-by-going-green/)
-- [The Very Best Places to See in the New Year ...](https://travel.allwomenstalk.com/the-very-best-places-to-see-in-the-new-year/)
-- [#PrayForParis: 11 Ways to Show Your Support for Pa...](https://lifestyle.allwomenstalk.com/prayforparis/)
-- [9 of the Best US Christmas Markets ...](https://travel.allwomenstalk.com/of-the-best-us-christmas-markets/)
-- [10 Places to Visit in the World ...](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
-- [10 Historic Sites Everyone Should Visit ...](https://allwomenstalk.com/10-historic-sites-everyone-should-visit/)
+- [The European Refugee Crisis in Pictures](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
+- [paris for art lovers](https://travel.allwomenstalk.com/places-in-paris-for-art-lovers-other-than-the-louvre/)
+- [10 Places to Visit in the World](https://allwomenstalk.com/top-10-places-to-visit-in-the-world/)
+- [10 Historic Sites Everyone Should Visit](https://allwomenstalk.com/10-historic-sites-everyone-should-visit/)
 
 ## Site Information
 

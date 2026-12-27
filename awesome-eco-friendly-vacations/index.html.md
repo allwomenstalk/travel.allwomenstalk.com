@@ -1,12 +1,12 @@
 ---
-title: "8 Awesome Eco-Friendly Vacations ..."
-description: "Maya Pedal, Guatemala; Save Green Sea Turtles, Mexico; Penguin Conservation, South Africa; Building Restoration, France; General Helpers, the Cook Islands"
+title: "8 Awesome Eco-Friendly Vacations"
+description: "Eco-friendly vacations are becoming more popular."
 url: "https://travel.allwomenstalk.com/awesome-eco-friendly-vacations/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 8 Awesome Eco\-Friendly Vacations ...
+# 8 Awesome Eco\-Friendly Vacations
 
 **Eco-friendly vacations** are becoming more popular. Did you know that just between 2003 and 2007 alone, the number of voluntourism projects increased seven-fold? Voluntourism (volunteering whilst traveling) can take you all over the globe and an eco-friendly vacation can have you involved in anything from saving seals to digging wells. If you want to do something worthwhile that has a real sense of accomplishment as well as having an experience of a life time in an exceptional location, voluntourism is the new black of the holiday world. Here are 8 Awesome Eco-Friendly Vacations:
 
@@ -46,18 +46,18 @@ When we think of climate change we usually associate it with melting polar ice c
 
 ## Related Posts
 
-- [10 Great Budget Destinations for 2012 ...](https://travel.allwomenstalk.com/great-budget-destinations-for/)
-- [8 Eco-Friendly Vacation Pointers ...](https://travel.allwomenstalk.com/eco-friendly-vacation-pointers/)
-- [8 Top Wildlife Photos Every Traveler Should Take ....](https://travel.allwomenstalk.com/top-wildlife-photos-every-traveler-should-take/)
-- [8 Brilliant Travel Jobs ...](https://travel.allwomenstalk.com/brilliant-travel-jobs/)
-- [8 Incredible Species of African Wildlife to See on...](https://travel.allwomenstalk.com/incredible-species-of-african-wildlife-to-see-on-an-animal-adventure-vacation/)
+- [10 Great Budget Destinations for 2012](https://travel.allwomenstalk.com/great-budget-destinations-for/)
+- [8 Incredible Species of African Wildlife to See on an Animal Adventure Vacation](https://travel.allwomenstalk.com/incredible-species-of-african-wildlife-to-see-on-an-animal-adventure-vacation/)
+- [8 Eco-Friendly Vacation Pointers](https://travel.allwomenstalk.com/eco-friendly-vacation-pointers/)
+- [7 Fabulous US Day Trips by Train](https://travel.allwomenstalk.com/fabulous-us-day-trips-by-train/)
 - [best place in the world to surf](https://travel.allwomenstalk.com/best-places-to-surf-in-the-world/)
-- [7 Fabulous US Day Trips by Train ...](https://travel.allwomenstalk.com/fabulous-us-day-trips-by-train/)
-- [8 Top City Boat Trips ...](https://travel.allwomenstalk.com/top-city-boat-trips/)
-- [best place to visit during labor day weekend](https://travel.allwomenstalk.com/top-places-for-labor-day-weekend/)
 - [best european beach destinations](https://travel.allwomenstalk.com/top-european-beach-destinations/)
-- [8 Amazing Eco Friendly Hotels ...](https://travel.allwomenstalk.com/amazing-eco-friendly-hotels/)
-- [8 Perfect Vacation Spots for Children ...](https://allwomenstalk.com/8-perfect-vacation-spots-for-children/)
+- [8 Brilliant Travel Jobs](https://travel.allwomenstalk.com/brilliant-travel-jobs/)
+- [8 Top Wildlife Photos Every Traveler Should Take](https://travel.allwomenstalk.com/top-wildlife-photos-every-traveler-should-take/)
+- [8 Top City Boat Trips](https://travel.allwomenstalk.com/top-city-boat-trips/)
+- [best place to visit during labor day weekend](https://travel.allwomenstalk.com/top-places-for-labor-day-weekend/)
+- [8 Amazing Eco Friendly Hotels](https://travel.allwomenstalk.com/amazing-eco-friendly-hotels/)
+- [8 Perfect Vacation Spots for Children](https://allwomenstalk.com/8-perfect-vacation-spots-for-children/)
 
 ## Site Information
 

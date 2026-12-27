@@ -1,12 +1,12 @@
 ---
-title: "9 Travel Health Tips for Staying Safe Abroad ..."
-description: "Stay Hydrated; Wear Sunscreen; See What the CDC Has to Say; Be Cautious with Street Food; Be Malaria Savvy"
+title: "9 Travel Health Tips for Staying Safe Abroad"
+description: "If you are about to jet off to somewhere exotic, travel health tips can mean the difference between a trip that is fun and a vacation that is disastrous."
 url: "https://travel.allwomenstalk.com/travel-health-tips-for-staying-safe-abroad/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Travel Health Tips for Staying Safe Abroad ...
+# 9 Travel Health Tips for Staying Safe Abroad
 
 If you are about to jet off to somewhere exotic, travel health tips can mean the difference between a trip that is fun and a vacation that is disastrous. Depending on where in the world you are going, you need to exercise a little extra caution when it comes to your health. Travel health tips can prevent your from developing dangerous diseases, or they can simply save you from uncomfortable sunburn. Here are nine that will keep you healthy and safe!
 
@@ -50,18 +50,18 @@ The precautions you have to take when traveling really do depend on where you ar
 
 ## Related Posts
 
-- [7 Things to Have in Your Carry-on for Longer Fligh...](https://travel.allwomenstalk.com/things-to-have-in-your-carry-on-for-longer-flights/)
-- [7 Ways to Void Your Travel Insurance ...](https://travel.allwomenstalk.com/ways-to-void-your-travel-insurance/)
-- [9 Ways Traveling Makes You a Better Person ...](https://travel.allwomenstalk.com/ways-traveling-makes-you-a-better-person/)
+- [7 Things to Have in Your Carry-on for Longer Flights](https://travel.allwomenstalk.com/things-to-have-in-your-carry-on-for-longer-flights/)
+- [7 Best Ways to Use Carry-on Luggage](https://travel.allwomenstalk.com/ways-to-use-carry-on-luggage/)
+- [9 Ways to Get the Best Deal on Your Travel Money](https://travel.allwomenstalk.com/ways-to-get-the-best-deal-on-your-travel-money/)
 - [things to remember when traveling](https://travel.allwomenstalk.com/vital-things-to-remember-while-travelling/)
-- [7 Best Ways to Use Carry-on Luggage ...](https://travel.allwomenstalk.com/ways-to-use-carry-on-luggage/)
-- [9 Ways to Get the Best Deal on Your Travel Money ....](https://travel.allwomenstalk.com/ways-to-get-the-best-deal-on-your-travel-money/)
-- [7 Worst Case Travel Scenarios and How to Deal with...](https://travel.allwomenstalk.com/worst-case-travel-scenarios-and-how-to-deal-with-them/)
-- [9 Annoying Things at Airports We Wish They'd Chang...](https://travel.allwomenstalk.com/annoying-things-at-airports-we-wish-theyd-change/)
-- [Necessities to Budget for when You Travel ...](https://travel.allwomenstalk.com/things-to-budget-for-when-you-travel/)
+- [9 Ways Traveling Makes You a Better Person](https://travel.allwomenstalk.com/ways-traveling-makes-you-a-better-person/)
+- [7 Ways to Void Your Travel Insurance](https://travel.allwomenstalk.com/ways-to-void-your-travel-insurance/)
+- [7 Worst Case Travel Scenarios and How to Deal with Them](https://travel.allwomenstalk.com/worst-case-travel-scenarios-and-how-to-deal-with-them/)
 - [solo travel safety tips](https://travel.allwomenstalk.com/safety-tips-for-solo-traveling/)
-- [8 Tips to Stay Safe on Holiday ...](https://allwomenstalk.com/8-tips-to-stay-safe-on-holiday/)
-- [9 Useful Tips for Those Traveling to Other Countri...](https://allwomenstalk.com/9-useful-tips-for-those-traveling-to-other-countries/)
+- [Necessities to Budget for when You Travel](https://travel.allwomenstalk.com/things-to-budget-for-when-you-travel/)
+- [9 Annoying Things at Airports We Wish They'd Change](https://travel.allwomenstalk.com/annoying-things-at-airports-we-wish-theyd-change/)
+- [8 Tips to Stay Safe on Holiday](https://allwomenstalk.com/8-tips-to-stay-safe-on-holiday/)
+- [9 Useful Tips for Those Traveling to Other Countries](https://allwomenstalk.com/9-useful-tips-for-those-traveling-to-other-countries/)
 
 ## Site Information
 

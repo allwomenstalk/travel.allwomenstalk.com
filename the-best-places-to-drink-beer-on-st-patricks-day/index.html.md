@@ -1,12 +1,12 @@
 ---
-title: "The Best Places to Drink Beer on St. Patrick's Day ..."
-description: "Tir Na Nog, New York City, New York; The Palace Bar, Dublin, Ireland; The Black Rose, Boston, Massachusetts; Durty Nelly’s, Sydney, Australia"
+title: "The Best Places to Drink Beer on St. Patrick's Day"
+description: "St. Patrick’s Day isn’t too far off so you’re probably starting to think about how you’re going to spend the day."
 url: "https://travel.allwomenstalk.com/the-best-places-to-drink-beer-on-st-patricks-day/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-07-19"
 ---
 
-# The Best Places to Drink Beer on St. Patrick's Day ...
+# The Best Places to Drink Beer on St. Patrick's Day
 
 St. Patrick’s Day isn’t too far off so you’re probably starting to think about how you’re going to spend the day. Fortunately for you, there are virtually endless options, no matter where you happen to be this year. If you plan to travel this March 17th, here are the most epic places to visit. I promise it will be an experience you’ll never forget. St. Patrick’s Day doesn’t get better than it does in these places.
 
@@ -42,18 +42,18 @@ Where will you be drinking beer this St. Patrick’s Day?
 
 ## Related Posts
 
-- [Top 5 Delicious Restaurants for All Occasions of t...](https://food.allwomenstalk.com/restaurants-for-all-occasions/)
+- [green landmarks](https://travel.allwomenstalk.com/iconic-landmarks-that-celebrate-st-patricks-day-by-going-green/)
+- [The European Refugee Crisis in Pictures](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
 - [paris for art lovers](https://travel.allwomenstalk.com/places-in-paris-for-art-lovers-other-than-the-louvre/)
-- [The European Refugee Crisis in Pictures ...](https://lifestyle.allwomenstalk.com/the-european-refugee-crisis-in-pictures/)
-- [7 Green Places to Visit if You Want to Find Inner ...](https://inspiration.allwomenstalk.com/green-spaces-to-find-inner-peace/)
-- [museums around the world](https://travel.allwomenstalk.com/must-see-museums-around-the-world/)
 - [remarkable sculptures](https://travel.allwomenstalk.com/worlds-most-astonishing-sculptures-every-cultured-girl-must-see/)
 - [best places to watch solar eclipse](https://travel.allwomenstalk.com/of-the-best-places-in-america-to-watch-the-total-solar-eclipse-this-august/)
+- [7 Green Places to Visit if You Want to Find Inner Peace in Life](https://inspiration.allwomenstalk.com/green-spaces-to-find-inner-peace/)
 - [offbeat places in europe](https://travel.allwomenstalk.com/offbeat-places-in-europe-to-visit/)
-- [Top 11 Best Restaurants at Walt Disney World ...](https://travel.allwomenstalk.com/best-restaurants-at-walt-disney-world/)
-- [green landmarks](https://travel.allwomenstalk.com/iconic-landmarks-that-celebrate-st-patricks-day-by-going-green/)
-- [10 Reasons to Visit Ireland ...](https://travel.allwomenstalk.com/10-reasons-to-visit-ireland/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [Top 5 Delicious Restaurants for All Occasions of the Year](https://food.allwomenstalk.com/restaurants-for-all-occasions/)
+- [Top 11 Best Restaurants at Walt Disney World](https://travel.allwomenstalk.com/best-restaurants-at-walt-disney-world/)
+- [museums around the world](https://travel.allwomenstalk.com/must-see-museums-around-the-world/)
+- [10 Reasons to Visit Ireland](https://travel.allwomenstalk.com/10-reasons-to-visit-ireland/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
 
 ## Site Information
 

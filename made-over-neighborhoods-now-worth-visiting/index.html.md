@@ -1,12 +1,12 @@
 ---
-title: "7 Made-over Neighborhoods Now Worth Visiting ..."
-description: "Shoreditch, London, England; Naka-Meguro, Tokyo, Japan; Williamsburg, Brooklyn, New York, USA; CBD/Newtown, Johannesburg, South Africa"
+title: "7 Made-over Neighborhoods Now Worth Visiting"
+description: "Thanks to urban regeneration projects, there are neighborhoods that have had a makeover that are now very much worth visiting."
 url: "https://travel.allwomenstalk.com/made-over-neighborhoods-now-worth-visiting/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Made\-over Neighborhoods Now Worth Visiting ...
+# 7 Made\-over Neighborhoods Now Worth Visiting
 
 Thanks to urban regeneration projects, there are neighborhoods that have had a makeover that are now very much worth visiting. Such places were once way off the tourist radar, lacking appeal in every travel sense. With vision and creativity, the neighborhoods that have had a makeover now tell a different story. Like these …
 
@@ -56,18 +56,18 @@ Neighborhoods that have had a makeover make an interesting detour from a major c
 
 ## Related Posts
 
-- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
-- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
-- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
-- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
-- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
 - [book bench](https://books.allwomenstalk.com/brilliant-examples-of-the-london-book-benches/)
-- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
-- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
 - [lonely planet saudi arabia](https://travel.allwomenstalk.com/special-places-to-visit-in-saudi-arabia/)
+- [things to do in baku azerbaijan](https://travel.allwomenstalk.com/things-to-do-in-baku-azerbaijan/)
+- [carlsbad flower market](https://travel.allwomenstalk.com/best-blooming-flower-markets-around-the-world/)
+- [model billage](https://travel.allwomenstalk.com/model-villages-in-the-uk-for-a-fun-day-out/)
+- [thailand color festival](https://travel.allwomenstalk.com/thai-festivals-full-of-color-and-spectacle/)
 - [juices ghost town](https://travel.allwomenstalk.com/colorful-towns-that-will-get-your-wanderlust-juices-flowing/)
-- [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [most popular fair food](https://food.allwomenstalk.com/wild-and-crazy-state-fair-foods-youve-got-to-see-to-believe/)
+- [desert cities in the us](https://travel.allwomenstalk.com/deliciously-interesting-desert-towns-in-the-usa/)
+- [pretty college](https://teen.allwomenstalk.com/most-gorgeous-college-campuses/)
+- [Top 7 Vacation Spots](https://travel.allwomenstalk.com/top-7-vacation-spots/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Super Sailing Regattas around the World ..."
-description: "Volvo Ocean Race; Cowes Week; Fastnet Race; The World Match Racing Tour; Sydney-Hobart"
+title: "7 Super Sailing Regattas around the World"
+description: "As much as I love the ocean, sailing is one thing I’ve never tried, but that doesn’t prevent me enjoying some of the world’s great sailing regattas."
 url: "https://travel.allwomenstalk.com/super-sailing-regattas-around-the-world/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Super Sailing Regattas around the World ...
+# 7 Super Sailing Regattas around the World
 
 As much as I love the ocean, sailing is one thing I’ve never tried, but that doesn’t prevent me enjoying some of the world’s great sailing regattas. I also have to confess that I don’t understand the racing – if you’ve ever watched the Olympics sailing events, you’ll know it’s so much more than racing from point A to point B. Yet, the spectacle of all the boats speeding on the water, to me, is stunning. If you fancy something different for 2014 and something you may have never done before, how about attending one of the world’s greatest sailing regattas?
 
@@ -44,18 +44,18 @@ I wonder if you are as enthralled by yachts racing across the ocean as me? It’
 
 ## Related Posts
 
-- [unique trips in the us](https://travel.allwomenstalk.com/unique-trips-in-the-usa-to-consider-for/)
 - [friends trip](https://teen.allwomenstalk.com/trips-to-embark-on-with-your-friends/)
-- [latin word for seas](https://travel.allwomenstalk.com/seas-to-see-on-your-travels/)
-- [holiday punta cana](https://travel.allwomenstalk.com/reasons-to-visit-punta-cana-on-your-next-holiday/)
-- [9 Brilliant Travel Experiences to Have in Sikkim ....](https://travel.allwomenstalk.com/brilliant-travel-experiences-to-have-in-sikkim/)
-- [deer lake, minnesota](https://travel.allwomenstalk.com/lakes-to-visit-in-the-land-of-10000/)
 - [minecraft fishing village ideas](https://travel.allwomenstalk.com/gorgeous-fishing-villages-in-the-us/)
-- [virginia vacation ideas](https://travel.allwomenstalk.com/interesting-spots-in-virginia-to-visit-on-your-next-vacation/)
+- [9 Brilliant Travel Experiences to Have in Sikkim](https://travel.allwomenstalk.com/brilliant-travel-experiences-to-have-in-sikkim/)
+- [latin word for seas](https://travel.allwomenstalk.com/seas-to-see-on-your-travels/)
+- [unique trips in the us](https://travel.allwomenstalk.com/unique-trips-in-the-usa-to-consider-for/)
 - [best family holidays abroad 2014](https://travel.allwomenstalk.com/best-family-vacation-destinations-for/)
+- [deer lake, minnesota](https://travel.allwomenstalk.com/lakes-to-visit-in-the-land-of-10000/)
+- [virginia vacation ideas](https://travel.allwomenstalk.com/interesting-spots-in-virginia-to-visit-on-your-next-vacation/)
+- [holiday punta cana](https://travel.allwomenstalk.com/reasons-to-visit-punta-cana-on-your-next-holiday/)
 - [best holidays for teenage families](https://travel.allwomenstalk.com/best-holiday-destinations-for-teens/)
-- [7 Fun Places to Travel ...](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
-- [7 European Travel Destinations ...](https://travel.allwomenstalk.com/european-travel-destinations/)
+- [7 Fun Places to Travel](https://travel.allwomenstalk.com/7-fun-places-to-travel/)
+- [7 European Travel Destinations](https://travel.allwomenstalk.com/european-travel-destinations/)
 
 ## Site Information
 

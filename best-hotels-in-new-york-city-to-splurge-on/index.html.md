@@ -1,12 +1,12 @@
 ---
-title: "10 Best Hotels in New York City to Splurge on ..."
-description: "The Plaza; The Pierre; The Ritz-Carlton; The Peninsula New York; The St. Regis New York"
+title: "10 Best Hotels in New York City to Splurge on"
+description: "The best hotels in NYC are known for being completely luxurious."
 url: "https://travel.allwomenstalk.com/best-hotels-in-new-york-city-to-splurge-on/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Best Hotels in New York City to Splurge on ...
+# 10 Best Hotels in New York City to Splurge on
 
 The best hotels in NYC are known for being completely luxurious. You get more than the amenities; you get to feel exclusive, pampered, and incredibly rich – even if you're just splurging for a night or two. You might not be able to afford a week long stay, you might not be able to afford luxury hotels all of the time, but if there's any time to treat yourself, it's definitely while you're on vacation – especially if you happen to be visiting New York, one of the most exciting, glamorous cities in the whole world. There are lots of luxurious hotels in New York City to choose from, it all depends on where you want to stay and the kind of atmosphere you want to enjoy while you're there. So, take a look at some of the best NYC hotels and decide what's right for you when you want to indulge!
 
@@ -88,22 +88,20 @@ waldorfnewyork.com_
 
 As you can see, the best hotels in NYC come in all styles and all levels of luxury. From iconic hotels like the Plaza and the Waldorf-Astora to luxe themed hotels like the Mandarin Oriental and the Plaza Athenee, you'll definitely find something to fit your preferences and make you feel like royalty. What are your favorite luxurious hotels in New York City – or anywhere else in the world?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/23781361)
-
 ## Related Posts
 
-- [kid friendly flights](https://travel.allwomenstalk.com/child-friendly-airlines/)
 - [top 10 luxury trains in the world](https://travel.allwomenstalk.com/luxurious-train-trips/)
-- [simply rides](https://travel.allwomenstalk.com/simply-fabulous-hot-air-balloon-rides/)
-- [is it illegal to skinny dip](https://travel.allwomenstalk.com/places-to-go-skinny-dipping/)
-- [mini getaway](https://travel.allwomenstalk.com/fantastic-ideas-for-a-mini-getaway/)
-- [cyprus vacation ideas](https://travel.allwomenstalk.com/stimulating-reasons-to-visit-cyprus/)
 - [world luxury cruise ship](https://travel.allwomenstalk.com/most-luxurious-cruise-ships-in-the-world/)
-- [playa la ventanilla](https://travel.allwomenstalk.com/lesser-known-but-brilliant-beaches-of-mexico/)
-- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [kid friendly flights](https://travel.allwomenstalk.com/child-friendly-airlines/)
 - [great family resorts in the us](https://travel.allwomenstalk.com/top-us-family-resorts/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [best beaches in the europe](https://travel.allwomenstalk.com/top-beaches-in-europe/)
+- [mini getaway](https://travel.allwomenstalk.com/fantastic-ideas-for-a-mini-getaway/)
+- [is it illegal to skinny dip](https://travel.allwomenstalk.com/places-to-go-skinny-dipping/)
+- [playa la ventanilla](https://travel.allwomenstalk.com/lesser-known-but-brilliant-beaches-of-mexico/)
+- [simply rides](https://travel.allwomenstalk.com/simply-fabulous-hot-air-balloon-rides/)
+- [cyprus vacation ideas](https://travel.allwomenstalk.com/stimulating-reasons-to-visit-cyprus/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
 
 ## Site Information
 

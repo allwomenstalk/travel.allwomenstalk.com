@@ -1,12 +1,12 @@
 ---
-title: "21 Things You Should Never do on Public Transport ..."
-description: "Fail to Wash; Have Your Music Really Loud; Consistently Tap; Dance or Schmooze to Your Music; Hem People in"
+title: "21 Things You Should Never do on Public Transport"
+description: "Things you should never do on public transport is a topic I happen to think about every day."
 url: "https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 21 Things You Should Never do on Public Transport ...
+# 21 Things You Should Never do on Public Transport
 
 Things you should never do on public transport is a topic I happen to think about every day. This is because I get on the tube (London Underground) every day and it is absolutely filled with people who make me feel like my head is going to explode. I know I'm guilty of doing some of these things, too - only a few, mind you - but you don't tend to moan when you're the one doing it. And therein lies the problem. So, if any of you fellow commuters would like to avoid a subtle whack with someone's handbag, I have compiled a handy list of things you should never do on public transport.
 
@@ -98,18 +98,18 @@ I'm not sure how many of those things are uniquely British. Our reactions certai
 
 ## Related Posts
 
-- [what to say to a gurl](https://lifestyle.allwomenstalk.com/worst-things-a-girl-can-say-according-to-guys/)
-- [how to ruin a date in the first minute](https://funny.allwomenstalk.com/things-that-ruin-a-date-instantly/)
-- [lovepanky first date](https://love.allwomenstalk.com/annoying-girlfriend-habits-that-guys-dont-like/)
-- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
-- [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
+- [7 Hilariously Terrible Online Dating Photos Men Should Avoid](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
 - [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
-- [7 Hilariously Terrible Online Dating Photos Men Sh...](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
+- [why do i sneeze when cooking](https://food.allwomenstalk.com/things-you-should-not-do-while-cooking/)
+- [how to ruin a date in the first minute](https://funny.allwomenstalk.com/things-that-ruin-a-date-instantly/)
 - [how to lose weight as a stay at home mom](https://parenting.allwomenstalk.com/worst-things-to-say-to-a-stay-at-home-mom/)
+- [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
+- [what to say to a gurl](https://lifestyle.allwomenstalk.com/worst-things-a-girl-can-say-according-to-guys/)
+- [lovepanky first date](https://love.allwomenstalk.com/annoying-girlfriend-habits-that-guys-dont-like/)
 - [stage of crushing](https://funny.allwomenstalk.com/the-absolute-worst-phases-of-having-a-crush/)
 - [true friends don't](https://lifestyle.allwomenstalk.com/things-true-friends-dont-do/)
-- [8 Cars a Man Should Never, Ever Drive ...](https://lifestyle.allwomenstalk.com/cars-a-man-should-never-ever-drive/)
-- [10 Things You Should Never Admit to Anyone ...](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
+- [8 Cars a Man Should Never, Ever Drive](https://lifestyle.allwomenstalk.com/cars-a-man-should-never-ever-drive/)
+- [10 Things You Should Never Admit to Anyone](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
 
 ## Site Information
 

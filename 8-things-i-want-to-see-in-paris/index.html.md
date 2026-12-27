@@ -1,12 +1,12 @@
 ---
-title: "8 Things I Want to See in Paris …"
-description: "The Eiffel Tower; The Louvre; Montmartre; Cathedrale Notre-Dame; La Rive Gauche"
+title: "8 Things I Want to See in Paris"
+description: "Going to Paris is one of my ultimate dreams. I want to see lots of things in France, lots of things in Europe, in fact, but Paris is my A number one."
 url: "https://travel.allwomenstalk.com/8-things-i-want-to-see-in-paris/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 8 Things I Want to See in Paris …
+# 8 Things I Want to See in Paris
 
 Going to Paris is one of my ultimate dreams. I want to see lots of things in France, lots of things in Europe, in fact, but Paris is my A number one. I'm planning to go there on my honeymoon, and whenever that may happen, I am already starting to plan all the things I absolutely have to experience. So, here is my list of the 8 things I want to see in Paris. Maybe you want to see them too!
 
@@ -48,18 +48,18 @@ Top Photo Credit: [rbpdesigner](https://www.flickr.com/photos/rbpdesigner/409396
 
 ## Related Posts
 
-- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
+- [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
+- [7 wonders of egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
+- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [8 Places to Visit in the UK](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
+- [7 Places to Visit in Italy](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
+- [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
 - [sightseeing in upstate new york](https://travel.allwomenstalk.com/7-things-i-love-about-upstate-new-york/)
+- [mystical places to visit](https://travel.allwomenstalk.com/8-mystical-places/)
 - [lytle creek waterfalls](https://travel.allwomenstalk.com/amazing-and-lesser-known-waterfalls/)
 - [gloomiest](https://travel.allwomenstalk.com/gloomiest-tourist-attractions/)
-- [8 Places to Visit in the UK ...](https://travel.allwomenstalk.com/places-to-visit-in-the-uk/)
-- [placed in france](https://travel.allwomenstalk.com/places-to-visit-in-france/)
-- [7 Places to Visit in Italy ...](https://travel.allwomenstalk.com/places-to-visit-in-italy-2/)
-- [cool towns in america](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [7 wonders of egypt](https://travel.allwomenstalk.com/7-wonders-of-egypt/)
-- [notting hill oktoberfest](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
-- [7 Places to Visit in Paris ...](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
-- [7 Amazing Things to See in Rome ...](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
+- [7 Places to Visit in Paris](https://travel.allwomenstalk.com/places-to-visit-in-paris/)
+- [7 Amazing Things to See in Rome](https://travel.allwomenstalk.com/amazing-things-to-see-in-rome/)
 
 ## Site Information
 

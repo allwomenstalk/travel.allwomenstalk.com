@@ -1,12 +1,12 @@
 ---
-title: "8 Places outside of Spain Where They Speak Spanish ..."
-description: "Cuba; Ceuta and Melilla; Ecuador; Equatorial Guinea; Guatemala"
+title: "8 Places outside of Spain Where They Speak Spanish"
+description: "Did you know that more than 360 million people speak Spanish and they are scattered among a number of Spanish speaking countries."
 url: "https://travel.allwomenstalk.com/places-outside-of-spain-where-they-speak-spanish/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2013-01-25"
 ---
 
-# 8 Places outside of Spain Where They Speak Spanish ...
+# 8 Places outside of Spain Where They Speak Spanish
 
 Did you know that more than 360 million people speak Spanish and they are scattered among a number of Spanish speaking countries. If you assume that Spain makes up 48 million of the 360 million, that leaves a massive 312 million, which in fact makes Spanish the 2nd most natively spoken language in the world (after Mandarin Chinese). Maybe it’s not so surprising when we remember that Spain conquered the vast South American continent, but that isn’t where all the Spanish speaking countries are found. Let’s take a look at a few.
 
@@ -46,18 +46,18 @@ There are other Spanish speaking countries not in this list such as Mexico, whic
 
 ## Related Posts
 
-- [portland oregon sights](https://travel.allwomenstalk.com/sights-to-see-in-portland/)
-- [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
 - [city of dreams hotel price](https://travel.allwomenstalk.com/of-the-most-expensive-hotels-in-the-world/)
-- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
-- [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
 - [reasons to visit russia](https://travel.allwomenstalk.com/things-to-love-about-russia/)
 - [colorful city in the world](https://travel.allwomenstalk.com/wonderfully-colorful-cities/)
-- [chile things](https://travel.allwomenstalk.com/brilliant-things-to-do-in-chile/)
 - [best cities to visit in england besides london](https://travel.allwomenstalk.com/uk-cities-to-visit-besides-london/)
+- [chile things](https://travel.allwomenstalk.com/brilliant-things-to-do-in-chile/)
+- [portland oregon sights](https://travel.allwomenstalk.com/sights-to-see-in-portland/)
+- [list of the most peaceful countries in the world](https://travel.allwomenstalk.com/of-the-worlds-most-peaceful-countries/)
+- [mary shelley blue plaque](https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/)
+- [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
 - [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
-- [8 Mystical Places ...](https://travel.allwomenstalk.com/8-mystical-places/)
-- [8 Places to Visit in France ...](https://travel.allwomenstalk.com/places-to-visit-in-france/)
+- [8 Mystical Places](https://travel.allwomenstalk.com/8-mystical-places/)
+- [8 Places to Visit in France](https://travel.allwomenstalk.com/places-to-visit-in-france/)
 
 ## Site Information
 

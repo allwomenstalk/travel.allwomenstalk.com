@@ -1,12 +1,12 @@
 ---
-title: "7 Places That Have Inspired Works of Art ..."
-description: "The Church at Auvers; Nighthawks; Mont Sainte-Victoire; Giverny; The Island of La Grande Jatte"
+title: "7 Places That Have Inspired Works of Art"
+description: "It would be impossible to list all the places that have inspired works of art and it’s certainly not a task I would ever contemplate starting."
 url: "https://travel.allwomenstalk.com/places-that-have-inspired-works-of-art/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Places That Have Inspired Works of Art ...
+# 7 Places That Have Inspired Works of Art
 
 It would be impossible to list all the places that have inspired works of art and it’s certainly not a task I would ever contemplate starting. I am however, able to pick out a few of my favorites. If you choose to pay a visit to any of these, you won’t need me to amplify why they are places that have inspired works of art.
 
@@ -52,18 +52,18 @@ Now you know some of my favorite places that have inspired works of art, I’d l
 
 ## Related Posts
 
-- [7 Best Places for Cocktails in NYC ...](https://travel.allwomenstalk.com/best-places-for-cocktails-in-nyc/)
-- [9 Brilliant Hostels under $20/€15/£12 ...](https://travel.allwomenstalk.com/brilliant-hostels-under-20e1512/)
-- [7 of the Best 5ks to Run at Least Once in Your Lif...](https://running.allwomenstalk.com/of-the-best-5ks-to-run-at-least-once-in-your-lifetime/)
-- [7 Great Things to do in Ontario ...](https://travel.allwomenstalk.com/great-things-to-do-in-ontario/)
-- [7 Places That Will Put Spring in Your Step ...](https://travel.allwomenstalk.com/places-that-will-put-spring-in-your-step/)
+- [7 Top Touristy Things to do in Atlanta](https://travel.allwomenstalk.com/top-touristy-things-to-do-in-atlanta/)
+- [7 of the World's Most Spiritual Destinations](https://travel.allwomenstalk.com/of-the-worlds-most-spiritual-destinations/)
+- [7 Places to Stop to Enjoy the Best of the Blue Mountains of Australia](https://travel.allwomenstalk.com/places-to-stop-to-enjoy-the-best-of-the-blue-mountains-of-australia/)
+- [7 Superb Sights to See in San Diego for Free](https://travel.allwomenstalk.com/superb-sights-to-see-in-san-diego-for-free/)
+- [7 Places That Will Put Spring in Your Step](https://travel.allwomenstalk.com/places-that-will-put-spring-in-your-step/)
+- [7 Great Things to do in Ontario](https://travel.allwomenstalk.com/great-things-to-do-in-ontario/)
+- [7 Best Places for Cocktails in NYC](https://travel.allwomenstalk.com/best-places-for-cocktails-in-nyc/)
+- [7 of the Best 5ks to Run at Least Once in Your Lifetime](https://running.allwomenstalk.com/of-the-best-5ks-to-run-at-least-once-in-your-lifetime/)
 - [free walking tours in europe](https://travel.allwomenstalk.com/free-walking-tours-in-europe/)
-- [7 Superb Sights to See in San Diego for Free ...](https://travel.allwomenstalk.com/superb-sights-to-see-in-san-diego-for-free/)
-- [7 Places to Stop to Enjoy the Best of the Blue Mou...](https://travel.allwomenstalk.com/places-to-stop-to-enjoy-the-best-of-the-blue-mountains-of-australia/)
-- [7 of the World's Most Spiritual Destinations ...](https://travel.allwomenstalk.com/of-the-worlds-most-spiritual-destinations/)
-- [7 Top Touristy Things to do in Atlanta ...](https://travel.allwomenstalk.com/top-touristy-things-to-do-in-atlanta/)
-- [My Favourite 7 Fabulous Buildings ...](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
-- [7 Outstanding Museums ...](https://allwomenstalk.com/7-outstanding-museums/)
+- [9 Brilliant Hostels under $20/€15/£12](https://travel.allwomenstalk.com/brilliant-hostels-under-20e1512/)
+- [My Favourite 7 Fabulous Buildings](https://lifestyle.allwomenstalk.com/my-favourite-fabulous-buildings/)
+- [7 Outstanding Museums](https://allwomenstalk.com/7-outstanding-museums/)
 
 ## Site Information
 

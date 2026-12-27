@@ -1,12 +1,12 @@
 ---
-title: "9 Most Expensive Cities for a Club Sandwich ..."
-description: "Geneva, Switzerland ($30.45 USD); Paris, France ($27.45 USD); Oslo, Norway ($26.72 USD); Stockholm, Sweden ($23.12); Copenhagen, Denmark ($22.33)"
+title: "9 Most Expensive Cities for a Club Sandwich"
+description: "Why have I chosen to share with you the most expensive cities for a club sandwich? That’s a good question."
 url: "https://travel.allwomenstalk.com/most-expensive-cities-for-a-club-sandwich/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 9 Most Expensive Cities for a Club Sandwich ...
+# 9 Most Expensive Cities for a Club Sandwich
 
 Why have I chosen to share with you the most expensive cities for a club sandwich? That’s a good question. Economists and travel specialists alike quibble over figures and facts that relate to how expensive it is to live in or visit various cities around the world however, there is one key index that is more telling than all the others - The CSI. Also known as the Club Sandwich Index, it is made up of the average cost of the ubiquitous chicken, bacon, egg, lettuce and mayonnaise sandwich at hotels across a particular city. This is perhaps the best barometer for determining a city’s affordability and is a good reference for travelers to have on hand. To shed some light on what cities are the most burdensome on the pocketbook, take a look at the top 9 most expensive cities for a club sandwich.
 
@@ -70,18 +70,18 @@ I love that there is a list of most expensive cities in the world for a club san
 
 ## Related Posts
 
-- [mood relationship goals in bed](https://travel.allwomenstalk.com/hip-places-every-new-age-traveler-should-visit/)
-- [arctic char pronunciation](https://travel.allwomenstalk.com/glorious-places-to-visit-in-greenland/)
-- [fun tourist attractions](https://travel.allwomenstalk.com/fun-tourist-attractions-in-the-united-states/)
 - [farnhams furniture](https://travel.allwomenstalk.com/amazing-roadside-attractions-you-shouldnt-miss-for-the-world/)
-- [best california city to visit](https://travel.allwomenstalk.com/iconic-california-cities-you-must-visit-on-your-next-trip/)
-- [free things to do in austria](https://travel.allwomenstalk.com/best-things-to-do-in-austria/)
 - [beautiful places in ecuador](https://travel.allwomenstalk.com/of-the-top-attractions-in-ecuador-to-visit/)
+- [arctic char pronunciation](https://travel.allwomenstalk.com/glorious-places-to-visit-in-greenland/)
+- [mood relationship goals in bed](https://travel.allwomenstalk.com/hip-places-every-new-age-traveler-should-visit/)
 - [loreal paris color riche le smoky vegas](https://travel.allwomenstalk.com/hidden-gems-of-america-that-shouldnt-be-a-secret/)
+- [free things to do in austria](https://travel.allwomenstalk.com/best-things-to-do-in-austria/)
+- [best california city to visit](https://travel.allwomenstalk.com/iconic-california-cities-you-must-visit-on-your-next-trip/)
 - [best things to do buenos aires](https://travel.allwomenstalk.com/brilliant-things-to-do-in-buenos-aires/)
+- [fun tourist attractions](https://travel.allwomenstalk.com/fun-tourist-attractions-in-the-united-states/)
 - [festival marvelous](https://movies.allwomenstalk.com/marvelous-movie-festivals-around-the-world/)
-- [10 Cities to Visit This Year ...](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
-- [Top 10 Dessert Places in NYC ...](https://travel.allwomenstalk.com/top-dessert-places-in-nyc/)
+- [10 Cities to Visit This Year](https://travel.allwomenstalk.com/10-cities-to-visit-this-year/)
+- [Top 10 Dessert Places in NYC](https://travel.allwomenstalk.com/top-dessert-places-in-nyc/)
 
 ## Site Information
 

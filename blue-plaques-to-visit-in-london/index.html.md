@@ -1,12 +1,12 @@
 ---
-title: "10 Blue Plaques to Visit in London ..."
-description: "Charles Dickens; Lady Nancy Astor; JM Barrie; Emmeline Pankhurst; Benjamin Franklin"
+title: "10 Blue Plaques to Visit in London"
+description: "If you want to see Britain’s capital city from a different angle, making a tour of some of the Blue Plaques in London is an interesting way to make a…"
 url: "https://travel.allwomenstalk.com/blue-plaques-to-visit-in-london/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-05-09"
 ---
 
-# 10 Blue Plaques to Visit in London ...
+# 10 Blue Plaques to Visit in London
 
 If you want to see Britain’s capital city from a different angle, making a tour of some of the Blue Plaques in London is an interesting way to make a visit. What is a Blue Plaque? The scheme is run by English Heritage and a blue plaque is placed on the outside of a building to denote someone of significance lived there (or stayed for a long visit). The plaque contains the name of the person it commemorates, dates and the reason for its placement. A tour of the Blue Plaques in London can take you to some of London’s most interesting historical places.
 
@@ -74,18 +74,18 @@ All sorts of people have Blue Plaques in London, from politicians, reformers, ar
 
 ## Related Posts
 
-- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
-- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
-- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
-- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
-- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [asian wonders](https://travel.allwomenstalk.com/manmade-ancient-wonders-of-asia/)
 - [zepeto beach](https://travel.allwomenstalk.com/stunning-sceneries-of-new-zealand/)
 - [independence days in october](https://travel.allwomenstalk.com/national-and-independence-days-around-the-world/)
+- [traditional festivals around the world](https://travel.allwomenstalk.com/cultural-festivals-from-around-the-world/)
+- [garden route holiday destinations](https://travel.allwomenstalk.com/places-to-stop-on-south-africas-garden-route/)
 - [barcelona farmers market](https://travel.allwomenstalk.com/top-street-markets-around-the-world/)
 - [best destination to visit in kenya](https://travel.allwomenstalk.com/top-places-to-visit-in-kenya/)
-- [10 Famous British Pubs ...](https://travel.allwomenstalk.com/10-famous-british-pubs/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [european galleries feature mustsee](https://travel.allwomenstalk.com/must-see-art-galleries-in-europe/)
+- [quirky festivals](https://travel.allwomenstalk.com/bizarre-festivals-in-australia/)
+- [popular things in scotland](https://travel.allwomenstalk.com/top-tourist-attractions-in-scotland/)
+- [10 Famous British Pubs](https://travel.allwomenstalk.com/10-famous-british-pubs/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
 
 ## Site Information
 

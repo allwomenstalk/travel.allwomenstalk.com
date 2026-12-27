@@ -1,12 +1,12 @@
 ---
-title: "Taking a Covid-19 Travel Break Could Help Your Family ..."
-description: "Make Sure Your Teens Take Health (including STDs) Seriously; Have Family Discussions about Mental Health; Discuss the Importance of Financial Discipline"
+title: "Taking a Covid-19 Travel Break Could Help Your Family"
+description: "Due to the pandemic, most traveling is out of the question right now, especially international traveling. Not all of it is gone, of course."
 url: "https://travel.allwomenstalk.com/taking-a-covid-19-travel-break-could-help-your-family/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-04-09"
 ---
 
-# Taking a Covid\-19 Travel Break Could Help Your Family ...
+# Taking a Covid\-19 Travel Break Could Help Your Family
 
 Due to the pandemic, most traveling is out of the question right now, especially international traveling. Not all of it is gone, of course. Some countries are allowing American tourists, but in many cases, the mandates, restrictions, and quarantine timelines are so severe that it’s not worth the effort or the money.
 
@@ -42,18 +42,18 @@ Again, use this time to make lemonade out of lemons. We’re all in a tough situ
 
 ## Related Posts
 
+- [Booking Your Next Vacation Online? Here's What You Need to Know](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
+- [5 Financial Tips for Frequent Travelers](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
+- [How to Make Travel Less Stressful](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
 - [with your family](https://travel.allwomenstalk.com/how-to-keep-your-family-safe-when-traveling-this-holiday-season/)
-- [Booking Your Next Vacation Online? Here's What You...](https://travel.allwomenstalk.com/booking-your-next-vacation-online-heres-what-you-need-to-know/)
+- [A Guide To Planning A Luxurious Vacation](https://allwomenstalk.com/guide-to-planning-luxurious-vacation-2022/)
 - [tips on relocating to another state](https://allwomenstalk.com/ultimate-guide-state-to-state-movers/)
-- [Solo Travel Tips For Your Next Escapade to Capri …](https://allwomenstalk.com/capri-solo-travel-tips/)
-- [5 Financial Tips for Frequent Travelers ...](https://travel.allwomenstalk.com/financial-tips-for-frequent-travelers/)
-- [A Guide To Planning A Luxurious Vacation ...](https://allwomenstalk.com/guide-to-planning-luxurious-vacation-2022/)
-- [why did janni and jon break up](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon/)
 - [plan trip to rome](https://allwomenstalk.com/planning-trip-rome/)
 - [holiday travel hacks](https://travel.allwomenstalk.com/women-travel-holiday-tips/)
-- [How to Make Travel Less Stressful ...](https://travel.allwomenstalk.com/how-to-make-travel-less-stressful-in-2021/)
-- [How to Mentally Prepare for COVID-19 during Winter...](https://allwomenstalk.com/how-to-mentally-prepare-for-covid-19-during-winter/)
-- [Taking a Little Time to #TreatYourself ...](https://allwomenstalk.com/taking-a-little-time-to-treatyourself/)
+- [why did janni and jon break up](https://wedding.allwomenstalk.com/essential-items-for-him-to-take-on-the-honeymoon/)
+- [Solo Travel Tips For Your Next Escapade to Capri](https://allwomenstalk.com/capri-solo-travel-tips/)
+- [How to Mentally Prepare for COVID-19 during Winter](https://allwomenstalk.com/how-to-mentally-prepare-for-covid-19-during-winter/)
+- [Taking a Little Time to #TreatYourself](https://allwomenstalk.com/taking-a-little-time-to-treatyourself/)
 
 ## Site Information
 

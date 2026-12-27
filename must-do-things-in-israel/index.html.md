@@ -1,12 +1,12 @@
 ---
-title: "8 Must-do Things in Israel ..."
-description: "Hike Masada; Float in the Dead Sea; Visit Yad Vashem; Go out in Tel Aviv; Visit the Golan Heights"
+title: "8 Must-do Things in Israel"
+description: "So I recently took a trip to Israel and became well educated on the must do things in Israel."
 url: "https://travel.allwomenstalk.com/must-do-things-in-israel/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Must\-do Things in Israel ...
+# 8 Must\-do Things in Israel
 
 So I recently took a trip to Israel and became well educated on the must do things in Israel. Although it is a small country, Israel offers such a wide variety of things. Most people assume it is all religious stuff, but that is a huge misconception. So if you are planning on visiting the wonderful country of Israel anytime soon, make sure you check out these must do things in Israel.
 
@@ -46,18 +46,18 @@ Have you ever been to Israel? What was your favorite thing to do in Israel? What
 
 ## Related Posts
 
-- [10 Incredibly Interesting Restaurants ...](https://eatial.com/incredibly-interesting-restaurants/)
-- [world food markets](https://travel.allwomenstalk.com/fabulous-food-markets-around-the-world/)
+- [7 Top Places to Visit in Arizona](https://travel.allwomenstalk.com/top-places-to-visit-in-arizona/)
 - [attraction in iceland](https://travel.allwomenstalk.com/stunning-attractions-of-iceland/)
-- [places to visit in orlando besides theme parks](https://travel.allwomenstalk.com/things-to-do-in-orlando-besides-disney-world/)
-- [loreal la maximalist eyeshadow blinged brilliant](https://travel.allwomenstalk.com/most-visited-countries-in-the-world/)
-- [8 Tube Stops of London That Will Take You around t...](https://travel.allwomenstalk.com/tube-stops-of-london-that-will-take-you-around-the-world/)
-- [7 Top Places to Visit in Arizona ...](https://travel.allwomenstalk.com/top-places-to-visit-in-arizona/)
+- [10 Incredibly Interesting Restaurants](https://eatial.com/incredibly-interesting-restaurants/)
+- [world food markets](https://travel.allwomenstalk.com/fabulous-food-markets-around-the-world/)
+- [8 Beautiful Natural Sights That Will Blow Your Mind](https://travel.allwomenstalk.com/beautiful-natural-sights-that-will-blow-your-mind/)
 - [disneyland restaurants](https://food.allwomenstalk.com/delicious-disneyland-restaurants/)
-- [8 Beautiful Natural Sights That Will Blow Your Min...](https://travel.allwomenstalk.com/beautiful-natural-sights-that-will-blow-your-mind/)
-- [7 Haunted Places in the UK ...](https://paranormal.allwomenstalk.com/haunted-places-in-the-uk/)
-- [7 Unique Things to do at the Beach ...](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
-- [8 Things to do in Barcelona ...](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
+- [7 Haunted Places in the UK](https://paranormal.allwomenstalk.com/haunted-places-in-the-uk/)
+- [8 Tube Stops of London That Will Take You around the World](https://travel.allwomenstalk.com/tube-stops-of-london-that-will-take-you-around-the-world/)
+- [loreal la maximalist eyeshadow blinged brilliant](https://travel.allwomenstalk.com/most-visited-countries-in-the-world/)
+- [places to visit in orlando besides theme parks](https://travel.allwomenstalk.com/things-to-do-in-orlando-besides-disney-world/)
+- [7 Unique Things to do at the Beach](https://travel.allwomenstalk.com/7-unique-things-to-do-at-the-beach/)
+- [8 Things to do in Barcelona](https://travel.allwomenstalk.com/things-to-do-in-barcelona/)
 
 ## Site Information
 

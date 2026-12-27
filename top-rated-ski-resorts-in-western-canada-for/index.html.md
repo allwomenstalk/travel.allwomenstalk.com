@@ -1,12 +1,12 @@
 ---
-title: "7 Top Rated Ski Resorts in Western Canada for 2015 ..."
-description: "Revelstoke, British Columbia; Fernie, British Columbia; Sun Peaks, British Columbia; Big White, British Columbia; Whistler, British Columbia"
+title: "7 Top Rated Ski Resorts in Western Canada for 2015"
+description: "I love the time of year when all the travel industry experts, websites and bloggers make their predictions of the best destinations for the year."
 url: "https://travel.allwomenstalk.com/top-rated-ski-resorts-in-western-canada-for/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Top Rated Ski Resorts in Western Canada for 2015 ...
+# 7 Top Rated Ski Resorts in Western Canada for 2015
 
 I love the time of year when all the travel industry experts, websites and bloggers make their predictions of the best destinations for the year. It’s interesting to see which destinations they agree on and which crop up on just one list. There doesn’t seem to be much agreement on the top rated ski resorts in Canada – basically, because there are so many and most are pretty fabulous. So I trawled a few sites and lists and simply chose the ones that appealed to me most, and here they are. – West Canada ski resorts only (East Canada ski resorts coming next).
 
@@ -56,18 +56,18 @@ Canada is such a fabulous winter sports destination. There are just so many glor
 
 ## Related Posts
 
-- [valentines day getaway](https://travel.allwomenstalk.com/gorgeous-destinations-for-a-valentines-weekend-getaway/)
-- [travel trends 2015](https://travel.allwomenstalk.com/exciting-travel-trends-for/)
-- [maldives hammock over water](https://travel.allwomenstalk.com/reasons-the-maldives-is-paradise-on-earth/)
-- [hotel pools near me](https://travel.allwomenstalk.com/best-hotel-pools-in-los-angeles/)
-- [best massages in the world](https://travel.allwomenstalk.com/travel-around-the-world-for-different-massages/)
 - [beaten off the track](https://travel.allwomenstalk.com/off-the-beaten-tracks-places-to-visit-this-year/)
-- [sri lankan twinks](https://travel.allwomenstalk.com/adventures-this-is-what-to-see-and-do-in-sri-lanka/)
-- [alaska ice dragon](https://lifestyle.allwomenstalk.com/ice-sculptures-that-thrill-not-chill/)
+- [hotel pools near me](https://travel.allwomenstalk.com/best-hotel-pools-in-los-angeles/)
+- [maldives hammock over water](https://travel.allwomenstalk.com/reasons-the-maldives-is-paradise-on-earth/)
 - [lesser known travel destinations](https://travel.allwomenstalk.com/lesser-known-destinations-that-you-should-visit/)
 - [safe cities to travel alone](https://travel.allwomenstalk.com/of-the-safest-cities-for-women-to-travel-to-alone/)
-- [Top 7 Vacation Spots ...](https://travel.allwomenstalk.com/top-7-vacation-spots/)
-- [7 Top Ski Resorts ...](https://travel.allwomenstalk.com/top-ski-resorts/)
+- [valentines day getaway](https://travel.allwomenstalk.com/gorgeous-destinations-for-a-valentines-weekend-getaway/)
+- [travel trends 2015](https://travel.allwomenstalk.com/exciting-travel-trends-for/)
+- [alaska ice dragon](https://lifestyle.allwomenstalk.com/ice-sculptures-that-thrill-not-chill/)
+- [best massages in the world](https://travel.allwomenstalk.com/travel-around-the-world-for-different-massages/)
+- [sri lankan twinks](https://travel.allwomenstalk.com/adventures-this-is-what-to-see-and-do-in-sri-lanka/)
+- [Top 7 Vacation Spots](https://travel.allwomenstalk.com/top-7-vacation-spots/)
+- [7 Top Ski Resorts](https://travel.allwomenstalk.com/top-ski-resorts/)
 
 ## Site Information
 

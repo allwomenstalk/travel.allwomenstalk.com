@@ -1,12 +1,12 @@
 ---
-title: "7 Memorable London Markets You've Got to Visit at Least Once ..."
-description: "Borough Market; Greenwich Market; Camden Market; Piccadilly Market – St. James’s Church; Covent Garden Market"
+title: "7 Memorable London Markets You've Got to Visit at Least Once"
+description: "I love big cities for their large, unusual and memorable markets, and these London markets fit this category and are definitely worth a visit."
 url: "https://travel.allwomenstalk.com/memorable-london-markets-youve-got-to-visit-at-least-once/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Memorable London Markets You've Got to Visit at Least Once ...
+# 7 Memorable London Markets You've Got to Visit at Least Once
 
 I love big cities for their large, unusual and memorable markets, and these London markets fit this category and are definitely worth a visit. If you’ve never been to one of these markets before, you’re missing out! There are some great finds and you can literally spend hours, if not days perusing them all. Some specialize in food, antiques, clothing or art work, and the artists or vendors are typically available to talk to. If you’re ever visiting the capital city of England, make sure you check out these London markets.
 
@@ -56,18 +56,18 @@ There are at least twenty markets worth seeing in and around central London, so 
 
 ## Related Posts
 
-- [10 words to describe mumbai](https://travel.allwomenstalk.com/mesmerizing-reasons-to-visit-mumbai/)
-- [coromandel peninsula things to do](https://travel.allwomenstalk.com/places-of-beauty-and-attractions-of-the-coromandel-peninsula-nz/)
-- [the xianren bridge is located in guangxi province ...](https://travel.allwomenstalk.com/wondrous-natural-arches-around-the-world/)
 - [hidden things in disneyland](https://travel.allwomenstalk.com/secrets-of-disneyland/)
-- [seeing the world from a different angle](https://travel.allwomenstalk.com/ways-to-see-the-world-from-a-different-angle/)
-- [best place to visit cotswolds](https://travel.allwomenstalk.com/places-to-visit-in-the-cotswolds/)
-- [bizarre the coffee bar](https://travel.allwomenstalk.com/bizarre-bars-around-the-world-you-need-to-visit/)
+- [10 words to describe mumbai](https://travel.allwomenstalk.com/mesmerizing-reasons-to-visit-mumbai/)
 - [birds eye london](https://travel.allwomenstalk.com/places-for-the-best-birds-eye-view-of-london/)
+- [the xianren bridge is located in guangxi province china](https://travel.allwomenstalk.com/wondrous-natural-arches-around-the-world/)
+- [best place to visit cotswolds](https://travel.allwomenstalk.com/places-to-visit-in-the-cotswolds/)
 - [shoes in northampton](https://shoes.allwomenstalk.com/interesting-exhibits-at-the-northampton-shoe-museum/)
+- [seeing the world from a different angle](https://travel.allwomenstalk.com/ways-to-see-the-world-from-a-different-angle/)
 - [places to visit in harmony](https://travel.allwomenstalk.com/places-where-nature-and-spirituality-meet-in-harmony/)
-- [7 Best Places to Visit in the UK ...](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
-- [10 Free Entry Attractions in London ...](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
+- [bizarre the coffee bar](https://travel.allwomenstalk.com/bizarre-bars-around-the-world-you-need-to-visit/)
+- [coromandel peninsula things to do](https://travel.allwomenstalk.com/places-of-beauty-and-attractions-of-the-coromandel-peninsula-nz/)
+- [7 Best Places to Visit in the UK](https://travel.allwomenstalk.com/best-places-to-visit-in-the-uk/)
+- [10 Free Entry Attractions in London](https://travel.allwomenstalk.com/free-entry-attractions-in-london/)
 
 ## Site Information
 

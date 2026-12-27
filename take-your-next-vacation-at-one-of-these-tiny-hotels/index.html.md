@@ -1,12 +1,12 @@
 ---
-title: "Take Your Next Vacation at One of These Tiny Hotels ..."
-description: "Yotel in New York; Iniala Beach House in Phuket, Thailand; Rolling Huts in Winthrop, WA; Hotel Covell; No.5 Maddox St. in London"
+title: "Take Your Next Vacation at One of These Tiny Hotels"
+description: "I love the idea of tiny houses, even though I know I could never live with one, so I'm nurturing an obsession with the next best thing: tiny hotels."
 url: "https://travel.allwomenstalk.com/take-your-next-vacation-at-one-of-these-tiny-hotels/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# Take Your Next Vacation at One of These Tiny Hotels ...
+# Take Your Next Vacation at One of These Tiny Hotels
 
 I love the idea of tiny houses, even though I know I could never live with one, so I'm nurturing an obsession with the next best thing: tiny hotels. They allow you to stay in places you might not otherwise get to experience, they can sometimes – sometimes – be a bit cheaper. Sometimes. It depends on the location, really. You'll often find the price is worth it, however, because what these hotels lack in size, they more than make up for in design, aesthetic, and location.
 
@@ -116,18 +116,18 @@ Would you stay in a tiny hotel? Have you? Oh my god, tell us about it! Tell ME a
 
 ## Related Posts
 
-- [32 Places to Go on a Trip this year ...](https://travel.allwomenstalk.com/places-to-go-in/)
-- [vacation goo](https://travel.allwomenstalk.com/things-every-adult-secretly-wants-to-do-on-vacation/)
-- [breathtaking travel](https://travel.allwomenstalk.com/breathtaking-travel-photos-that-will-make-you-want-to-pack-up-your-bags-right-away/)
-- [thatve](https://travel.allwomenstalk.com/romantic-destinations-for-couples-thatve-been-together-for-5-years/)
+- [These Pictures of Paradise Will Give You #TravelGoals](https://travel.allwomenstalk.com/these-pictures-of-paradise-will-give-you-travelgoals/)
+- [This Tropical Destination is Closer than You Think](https://travel.allwomenstalk.com/this-tropical-destination-is-closer-than-you-think/)
+- [Alternative European Destinations You'll Want to Visit](https://travel.allwomenstalk.com/alternative-european-destinations-youll-want-to-visit/)
 - [alkobil ec 25](https://travel.allwomenstalk.com/these-places-should-be-on-every-womans-travel-list/)
-- [This Tropical Destination is Closer than You Think...](https://travel.allwomenstalk.com/this-tropical-destination-is-closer-than-you-think/)
-- [dreamy photoshoot](https://travel.allwomenstalk.com/dreamy-travel-photos-that-will-inspire-you-to-see-the-world/)
 - [relaxing destinations in usa](https://travel.allwomenstalk.com/the-most-relaxing-us-destinations-for-laid-back-girls/)
-- [These Pictures of Paradise Will Give You #TravelGo...](https://travel.allwomenstalk.com/these-pictures-of-paradise-will-give-you-travelgoals/)
-- [Alternative European Destinations You'll Want to V...](https://travel.allwomenstalk.com/alternative-european-destinations-youll-want-to-visit/)
-- [10 Really Cool Small Towns in America ...](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
-- [Travel Resources for Planning Your Next Trip ...](https://allwomenstalk.com/travel-resources-for-planning-your-next-trip/)
+- [thatve](https://travel.allwomenstalk.com/romantic-destinations-for-couples-thatve-been-together-for-5-years/)
+- [dreamy photoshoot](https://travel.allwomenstalk.com/dreamy-travel-photos-that-will-inspire-you-to-see-the-world/)
+- [breathtaking travel](https://travel.allwomenstalk.com/breathtaking-travel-photos-that-will-make-you-want-to-pack-up-your-bags-right-away/)
+- [32 Places to Go on a Trip this year](https://travel.allwomenstalk.com/places-to-go-in/)
+- [vacation goo](https://travel.allwomenstalk.com/things-every-adult-secretly-wants-to-do-on-vacation/)
+- [10 Really Cool Small Towns in America](https://travel.allwomenstalk.com/really-cool-small-towns-in-america/)
+- [Travel Resources for Planning Your Next Trip](https://allwomenstalk.com/travel-resources-for-planning-your-next-trip/)
 
 ## Site Information
 

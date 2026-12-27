@@ -1,12 +1,12 @@
 ---
-title: "9 Natural Remedies for Common Travel Ailments ..."
-description: "Jet Lag; Travel Anxiety; Motion Sickness; Traveller’s Diarrhea; Sunburn"
+title: "9 Natural Remedies for Common Travel Ailments"
+description: "Whether you only use natural remedies at home, or are unsure about using medication purchased in foreign countries, you’ll should know there are some…"
 url: "https://travel.allwomenstalk.com/natural-remedies-for-common-travel-ailments/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Natural Remedies for Common Travel Ailments ...
+# 9 Natural Remedies for Common Travel Ailments
 
 Whether you only use natural remedies at home, or are unsure about using medication purchased in foreign countries, you’ll should know there are some natural remedies for common travel ailments. These will hold you in good stead in most places you will travel to. Some you will have to take with you to be sure that you have it, others are common enough that you should be able to procure some in any destination. And like all natural medicines, the natural remedies for common travel ailments might not work for everyone but you won’t know until you give them a try.
 
@@ -50,18 +50,18 @@ If you use supplements or herbal medicines at home for similar problems you enco
 
 ## Related Posts
 
-- [7 Holistic Treatments for Common Childhood Illness...](https://health.allwomenstalk.com/holistic-treatments-for-common-childhood-illnesses/)
-- [7 Ways to Combat Insomnia with Traditional Medicin...](https://sleep.allwomenstalk.com/ways-to-combat-insomnia-with-traditional-medicine/)
-- [7 Excellent Ideas to Help You Recover from Surgery...](https://health.allwomenstalk.com/excellent-ideas-to-help-you-recover-from-surgery/)
-- [7 Natural Remedies for Better Health of Your Gums ...](https://health.allwomenstalk.com/natural-remedies-for-better-health-of-your-gums/)
-- [7 Ways to Reduce Your Risk of Alzheimer's Disease ...](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-alzheimers-disease/)
-- [7 Vitamins and Minerals to Fight the Flu ...](https://health.allwomenstalk.com/vitamins-and-minerals-to-fight-the-flu/)
-- [9 Helpful Tips to Balance Your Hormones Naturally ...](https://health.allwomenstalk.com/helpful-tips-to-balance-your-hormones-naturally/)
-- [7 Ways to Fight off the Top Three Causes of Death ...](https://health.allwomenstalk.com/ways-to-fight-off-the-top-three-causes-of-death-for-women/)
+- [9 Helpful Tips to Balance Your Hormones Naturally](https://health.allwomenstalk.com/helpful-tips-to-balance-your-hormones-naturally/)
 - [how to get rid of period bloating immediately](https://health.allwomenstalk.com/tips-for-getting-rid-of-pesky-bloating-during-your-period/)
-- [7 Natural Ways to Treat Sciatica That Might Help ....](https://health.allwomenstalk.com/natural-ways-to-treat-sciatica-that-you-should-know-of/)
-- [7 Cool Home Remedies You Should Know ...](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
-- [8 Remedies for Morning Sickness ...](https://allwomenstalk.com/8-remedies-for-morning-sickness/)
+- [7 Ways to Combat Insomnia with Traditional Medicine](https://sleep.allwomenstalk.com/ways-to-combat-insomnia-with-traditional-medicine/)
+- [7 Excellent Ideas to Help You Recover from Surgery](https://health.allwomenstalk.com/excellent-ideas-to-help-you-recover-from-surgery/)
+- [7 Ways to Reduce Your Risk of Alzheimer's Disease](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-alzheimers-disease/)
+- [7 Holistic Treatments for Common Childhood Illnesses](https://health.allwomenstalk.com/holistic-treatments-for-common-childhood-illnesses/)
+- [7 Natural Remedies for Better Health of Your Gums](https://health.allwomenstalk.com/natural-remedies-for-better-health-of-your-gums/)
+- [7 Natural Ways to Treat Sciatica That Might Help](https://health.allwomenstalk.com/natural-ways-to-treat-sciatica-that-you-should-know-of/)
+- [7 Ways to Fight off the Top Three Causes of Death for Women](https://health.allwomenstalk.com/ways-to-fight-off-the-top-three-causes-of-death-for-women/)
+- [7 Vitamins and Minerals to Fight the Flu](https://health.allwomenstalk.com/vitamins-and-minerals-to-fight-the-flu/)
+- [7 Cool Home Remedies You Should Know](https://allwomenstalk.com/7-cool-home-remedies-you-should-know/)
+- [8 Remedies for Morning Sickness](https://allwomenstalk.com/8-remedies-for-morning-sickness/)
 
 ## Site Information
 

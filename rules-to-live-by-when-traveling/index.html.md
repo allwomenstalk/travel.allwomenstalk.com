@@ -1,12 +1,12 @@
 ---
-title: "7 Rules to Live by when Traveling ..."
-description: "Show Some Respect; Don’t Become Lazy; Don’t Get Too Settled; Be More Outgoing; Make Time to Go within"
+title: "7 Rules to Live by when Traveling"
+description: "It may sound like spouting some rules to live by when traveling takes the fun out of your potential adventures."
 url: "https://travel.allwomenstalk.com/rules-to-live-by-when-traveling/"
 category: "travel"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Rules to Live by when Traveling ...
+# 7 Rules to Live by when Traveling
 
 It may sound like spouting some rules to live by when traveling takes the fun out of your potential adventures. That would be a wrong assumption to make though. Rules you set yourself - for anything - shouldn’t be dogmatic. Having a set of rules keeps you in control, focused and enables you to extract every last bit of benefit and enjoyment out of what you’re doing, but you also need to allow flexibility to expand the rule or narrow it when a situation calls for it. Rules to live by when traveling are, essentially, a set of personal standards that will hold you in good stead wherever your destination.
 
@@ -42,18 +42,18 @@ As you can see, the rules to live by aren’t onerous. They enhance your experie
 
 ## Related Posts
 
-- [7 Top Tips for Seeking out Local Treasures on Your...](https://travel.allwomenstalk.com/top-tips-for-seeking-out-local-treasures-on-your-travels/)
-- [which of the following is not one of the "four pil...](https://travel.allwomenstalk.com/skills-you-can-learn-on-your-travels/)
-- [7 Ways to Have a Smooth Sailing Holiday This Year ...](https://lifestyle.allwomenstalk.com/ways-to-have-a-smooth-sailing-holiday-this-year/)
-- [7 Things to Check about Your Arrival Airport befor...](https://travel.allwomenstalk.com/things-to-check-about-your-arrival-airport-before-you-travel/)
-- [7 Most Important Reasons to Take out Trip Insuranc...](https://travel.allwomenstalk.com/most-important-reasons-to-take-out-trip-insurance/)
-- [7 Ways to Use a Sarong on Your Travels ...](https://travel.allwomenstalk.com/ways-to-use-a-sarong-on-your-travels/)
-- [11 Road Trip Necessities ...](https://travel.allwomenstalk.com/road-trip-necessities/)
-- [7 Ways to Get through Long Haul Flights ...](https://travel.allwomenstalk.com/ways-to-get-through-long-haul-flights/)
-- [9 Surefire Ways to Ruin Your Vacation ...](https://travel.allwomenstalk.com/surefire-ways-to-ruin-your-vacation/)
-- [9 of the Most Important Terms in Trip Insurance .....](https://travel.allwomenstalk.com/of-the-most-important-terms-in-trip-insurance/)
-- [7 Tips for Travelling Solo ...](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
-- [7 Tips for Traveling ...](https://travel.allwomenstalk.com/7-tips-for-traveling/)
+- [7 Top Tips for Seeking out Local Treasures on Your Travels](https://travel.allwomenstalk.com/top-tips-for-seeking-out-local-treasures-on-your-travels/)
+- [11 Road Trip Necessities](https://travel.allwomenstalk.com/road-trip-necessities/)
+- [7 Ways to Get through Long Haul Flights](https://travel.allwomenstalk.com/ways-to-get-through-long-haul-flights/)
+- [7 Things to Check about Your Arrival Airport before You Travel](https://travel.allwomenstalk.com/things-to-check-about-your-arrival-airport-before-you-travel/)
+- [9 of the Most Important Terms in Trip Insurance](https://travel.allwomenstalk.com/of-the-most-important-terms-in-trip-insurance/)
+- [which of the following is not one of the "four pillars of mexican cuisine"?](https://travel.allwomenstalk.com/skills-you-can-learn-on-your-travels/)
+- [7 Ways to Use a Sarong on Your Travels](https://travel.allwomenstalk.com/ways-to-use-a-sarong-on-your-travels/)
+- [7 Most Important Reasons to Take out Trip Insurance](https://travel.allwomenstalk.com/most-important-reasons-to-take-out-trip-insurance/)
+- [9 Surefire Ways to Ruin Your Vacation](https://travel.allwomenstalk.com/surefire-ways-to-ruin-your-vacation/)
+- [7 Ways to Have a Smooth Sailing Holiday This Year](https://lifestyle.allwomenstalk.com/ways-to-have-a-smooth-sailing-holiday-this-year/)
+- [7 Tips for Travelling Solo](https://travel.allwomenstalk.com/7-tips-for-travelling-solo-3/)
+- [7 Tips for Traveling](https://travel.allwomenstalk.com/7-tips-for-traveling/)
 
 ## Site Information
 
